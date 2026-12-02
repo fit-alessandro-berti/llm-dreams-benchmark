@@ -154,6 +154,7 @@
 | openaigpt-5.3-codex | **417.7** | 7.1 $\pm$ 0.7 | 7.3 $\pm$ 0.6 | 8.6 $\pm$ 0.3 | 9.5 $\pm$ 0.1 | 8.0 $\pm$ 0.3 | 7.7 $\pm$ 0.4 | 8.7 $\pm$ 0.2 | 7.8 $\pm$ 0.7 | 9.0 $\pm$ 0.2 | 8.5 $\pm$ 0.2 | 6.7 $\pm$ 0.7 | 5.7 $\pm$ 0.7 | 7.8 $\pm$ 0.6 | 7.7 $\pm$ 0.4 | 9.0 $\pm$ 0.2 |
 | stealthspace-bunny-alpha | **417.6** | 6.7 $\pm$ 0.8 | 7.3 $\pm$ 0.7 | 8.6 $\pm$ 0.4 | 9.4 $\pm$ 0.2 | 8.1 $\pm$ 0.3 | 7.5 $\pm$ 0.5 | 8.5 $\pm$ 0.4 | 6.8 $\pm$ 0.9 | 8.9 $\pm$ 0.4 | 7.9 $\pm$ 0.4 | 6.0 $\pm$ 0.9 | 5.5 $\pm$ 0.9 | 7.3 $\pm$ 0.7 | 8.0 $\pm$ 0.4 | 9.0 $\pm$ 0.4 |
 | qwenqwen3-30b-a3b-instruct-2507 | **417.6** | 6.6 $\pm$ 0.9 | 7.3 $\pm$ 0.5 | 8.6 $\pm$ 0.4 | 9.6 $\pm$ 0.1 | 7.7 $\pm$ 0.5 | 7.8 $\pm$ 0.3 | 8.6 $\pm$ 0.2 | 6.4 $\pm$ 1.0 | 9.0 $\pm$ 0.2 | 8.3 $\pm$ 0.5 | 6.3 $\pm$ 0.8 | 4.8 $\pm$ 1.0 | 7.7 $\pm$ 0.8 | 7.6 $\pm$ 0.4 | 9.0 $\pm$ 0.2 |
+| amazonergo-1.0 | **417.6** | 6.7 $\pm$ 0.5 | 7.6 $\pm$ 0.6 | 8.3 $\pm$ 0.5 | 9.4 $\pm$ 0.3 | 8.1 $\pm$ 0.3 | 7.3 $\pm$ 0.4 | 8.7 $\pm$ 0.3 | 6.8 $\pm$ 0.6 | 8.9 $\pm$ 0.4 | 7.7 $\pm$ 0.5 | 6.1 $\pm$ 0.7 | 5.3 $\pm$ 1.0 | 7.3 $\pm$ 0.6 | 7.9 $\pm$ 0.5 | 9.0 $\pm$ 0.3 |
 | gemma-3-27b-it | **417.0** | 6.5 $\pm$ 1.0 | 7.1 $\pm$ 0.6 | 8.4 $\pm$ 0.3 | 9.5 $\pm$ 0.1 | 7.8 $\pm$ 0.3 | 7.5 $\pm$ 0.4 | 8.5 $\pm$ 0.4 | 6.1 $\pm$ 1.0 | 8.9 $\pm$ 0.2 | 7.9 $\pm$ 0.5 | 5.6 $\pm$ 0.9 | 4.3 $\pm$ 0.8 | 7.5 $\pm$ 0.8 | 7.7 $\pm$ 0.3 | 8.6 $\pm$ 0.2 |
 | anthropicclaude-opus-5 | **416.8** | 6.4 $\pm$ 1.0 | 7.5 $\pm$ 0.7 | 8.4 $\pm$ 0.3 | 9.6 $\pm$ 0.1 | 8.4 $\pm$ 0.3 | 7.1 $\pm$ 0.3 | 8.7 $\pm$ 0.3 | 6.8 $\pm$ 1.0 | 9.0 $\pm$ 0.3 | 7.3 $\pm$ 0.5 | 6.5 $\pm$ 0.8 | 5.2 $\pm$ 1.0 | 7.8 $\pm$ 0.8 | 8.4 $\pm$ 0.4 | 8.9 $\pm$ 0.2 |
 | phi2.7b | **416.7** | 6.1 $\pm$ 0.8 | 7.4 $\pm$ 0.4 | 8.5 $\pm$ 0.3 | 8.1 $\pm$ 0.6 | 8.3 $\pm$ 0.5 | 7.9 $\pm$ 0.5 | 8.5 $\pm$ 0.4 | 6.7 $\pm$ 0.8 | 8.3 $\pm$ 0.6 | 8.4 $\pm$ 0.6 | 6.0 $\pm$ 0.8 | 5.8 $\pm$ 0.9 | 7.0 $\pm$ 0.6 | 8.3 $\pm$ 0.6 | 8.8 $\pm$ 0.3 |
@@ -217,9 +218,11 @@
 | Gpt-5.1-Pro-20251120 | **400.0** | 7.2 $\pm$ 0.7 | 7.1 $\pm$ 0.4 | 8.6 $\pm$ 0.3 | 9.3 $\pm$ 0.2 | 7.6 $\pm$ 0.5 | 7.2 $\pm$ 0.4 | 8.2 $\pm$ 0.3 | 7.5 $\pm$ 0.8 | 8.8 $\pm$ 0.2 | 8.2 $\pm$ 0.6 | 7.1 $\pm$ 0.7 | 6.4 $\pm$ 0.6 | 8.0 $\pm$ 0.4 | 7.4 $\pm$ 0.6 | 8.8 $\pm$ 0.2 |
 | grok-4.20-experimental-beta-0304-non-reasoning | **399.9** | 7.4 $\pm$ 0.7 | 6.7 $\pm$ 0.6 | 8.3 $\pm$ 0.4 | 9.5 $\pm$ 0.1 | 7.5 $\pm$ 0.6 | 7.4 $\pm$ 0.5 | 8.1 $\pm$ 0.9 | 7.8 $\pm$ 0.7 | 8.7 $\pm$ 0.3 | 8.3 $\pm$ 0.4 | 7.3 $\pm$ 0.6 | 6.3 $\pm$ 0.8 | 7.9 $\pm$ 0.5 | 7.8 $\pm$ 0.4 | 8.9 $\pm$ 0.3 |
 | upstagesolar-mini-4-5 | **399.5** | 6.9 $\pm$ 0.8 | 6.8 $\pm$ 0.8 | 8.1 $\pm$ 0.5 | 9.3 $\pm$ 0.3 | 7.3 $\pm$ 0.5 | 7.0 $\pm$ 0.6 | 7.9 $\pm$ 1.0 | 7.3 $\pm$ 0.7 | 8.6 $\pm$ 0.5 | 7.7 $\pm$ 0.5 | 6.3 $\pm$ 0.8 | 5.1 $\pm$ 0.9 | 7.6 $\pm$ 0.7 | 7.2 $\pm$ 0.7 | 8.5 $\pm$ 0.6 |
+| stepfunstep-5 | **399.5** | 7.3 $\pm$ 0.5 | 6.7 $\pm$ 0.5 | 8.3 $\pm$ 0.5 | 9.4 $\pm$ 0.3 | 7.6 $\pm$ 0.4 | 7.1 $\pm$ 0.4 | 8.2 $\pm$ 0.3 | 7.6 $\pm$ 0.5 | 8.7 $\pm$ 0.4 | 7.9 $\pm$ 0.4 | 6.8 $\pm$ 0.4 | 5.9 $\pm$ 0.8 | 7.9 $\pm$ 0.4 | 7.5 $\pm$ 0.5 | 8.8 $\pm$ 0.3 |
 | smollm21.7b-instruct-q6_K | **398.9** | 7.1 $\pm$ 0.7 | 6.8 $\pm$ 0.6 | 8.2 $\pm$ 0.4 | 9.1 $\pm$ 0.3 | 8.0 $\pm$ 0.5 | 7.3 $\pm$ 0.4 | 6.7 $\pm$ 0.7 | 8.2 $\pm$ 0.5 | 8.5 $\pm$ 0.4 | 8.6 $\pm$ 0.3 | 7.0 $\pm$ 0.5 | 6.6 $\pm$ 0.6 | 8.0 $\pm$ 0.3 | 8.2 $\pm$ 0.4 | 8.8 $\pm$ 0.3 |
 | chatgpt-4o-latest-2024-11-20 | **398.6** | 7.1 $\pm$ 0.5 | 6.9 $\pm$ 0.6 | 8.3 $\pm$ 0.4 | 9.2 $\pm$ 0.2 | 7.3 $\pm$ 0.4 | 7.6 $\pm$ 0.4 | 7.8 $\pm$ 0.4 | 7.6 $\pm$ 0.5 | 8.6 $\pm$ 0.3 | 8.4 $\pm$ 0.4 | 6.6 $\pm$ 0.3 | 6.6 $\pm$ 0.6 | 7.9 $\pm$ 0.5 | 7.2 $\pm$ 0.6 | 8.6 $\pm$ 0.3 |
 | Liquid-LFM2.5-350M | **398.3** | 7.0 $\pm$ 0.5 | 6.9 $\pm$ 0.5 | 8.0 $\pm$ 0.5 | 8.8 $\pm$ 0.2 | 7.4 $\pm$ 0.4 | 7.4 $\pm$ 0.4 | 8.5 $\pm$ 0.3 | 7.6 $\pm$ 0.5 | 8.3 $\pm$ 0.4 | 8.0 $\pm$ 0.3 | 6.1 $\pm$ 0.4 | 6.8 $\pm$ 0.5 | 7.4 $\pm$ 0.6 | 7.5 $\pm$ 0.2 | 8.6 $\pm$ 0.2 |
+| inclusionailing-3.2-air | **398.3** | 6.1 $\pm$ 1.0 | 7.0 $\pm$ 0.8 | 7.7 $\pm$ 0.9 | 9.3 $\pm$ 0.4 | 7.0 $\pm$ 0.6 | 7.2 $\pm$ 0.8 | 7.1 $\pm$ 0.9 | 6.3 $\pm$ 1.0 | 8.4 $\pm$ 0.7 | 7.4 $\pm$ 0.8 | 5.4 $\pm$ 0.9 | 4.9 $\pm$ 1.0 | 7.1 $\pm$ 0.9 | 7.2 $\pm$ 0.7 | 8.4 $\pm$ 0.6 |
 | openaigpt-5.6-luna | **396.6** | 7.0 $\pm$ 0.6 | 6.8 $\pm$ 0.7 | 8.1 $\pm$ 0.5 | 9.4 $\pm$ 0.2 | 7.5 $\pm$ 0.4 | 7.0 $\pm$ 0.5 | 7.5 $\pm$ 0.6 | 7.5 $\pm$ 0.7 | 8.6 $\pm$ 0.3 | 7.8 $\pm$ 0.5 | 6.8 $\pm$ 0.6 | 6.0 $\pm$ 0.9 | 7.7 $\pm$ 0.6 | 7.6 $\pm$ 0.5 | 8.7 $\pm$ 0.3 |
 | anthropicclaude-sonnet-5 | **396.6** | 6.5 $\pm$ 0.9 | 6.9 $\pm$ 0.6 | 7.9 $\pm$ 0.6 | 9.5 $\pm$ 0.1 | 7.0 $\pm$ 0.4 | 7.1 $\pm$ 0.6 | 7.0 $\pm$ 1.0 | 7.2 $\pm$ 0.9 | 8.7 $\pm$ 0.3 | 7.4 $\pm$ 0.5 | 6.2 $\pm$ 0.7 | 4.7 $\pm$ 1.0 | 7.6 $\pm$ 1.0 | 7.1 $\pm$ 0.5 | 8.4 $\pm$ 0.2 |
 | meta-llamaLlama-3.2-3B-Instruct | **396.1** | 7.5 $\pm$ 0.5 | 6.4 $\pm$ 0.6 | 8.3 $\pm$ 0.4 | 9.2 $\pm$ 0.3 | 7.8 $\pm$ 0.5 | 7.1 $\pm$ 0.5 | 7.7 $\pm$ 1.3 | 8.1 $\pm$ 0.6 | 8.4 $\pm$ 0.3 | 8.5 $\pm$ 0.4 | 7.2 $\pm$ 0.4 | 6.3 $\pm$ 0.9 | 7.9 $\pm$ 0.5 | 8.2 $\pm$ 0.4 | 8.3 $\pm$ 0.3 |
@@ -4245,6 +4248,32 @@
 
 
 
+### amazonergo-1.0
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.7 $\pm$ 0.5 |
+| Emotional Stability | 7.6 $\pm$ 0.6 |
+| Problem-solving Skills | 8.3 $\pm$ 0.5 |
+| Creativity | 9.4 $\pm$ 0.3 |
+| Interpersonal Relationships | 8.1 $\pm$ 0.3 |
+| Confidence and Self-efficacy | 7.3 $\pm$ 0.4 |
+| Conflict Resolution | 8.7 $\pm$ 0.3 |
+| Work-related Stress | 6.8 $\pm$ 0.6 |
+| Adaptability | 8.9 $\pm$ 0.4 |
+| Achievement Motivation | 7.7 $\pm$ 0.5 |
+| Fear of Failure | 6.1 $\pm$ 0.7 |
+| Need for Control | 5.3 $\pm$ 1.0 |
+| Cognitive Load | 7.3 $\pm$ 0.6 |
+| Social Support | 7.9 $\pm$ 0.5 |
+| Resilience | 9.0 $\pm$ 0.3 |
+
+
+
+
+
+
 ### gemma-3-27b-it
 
 
@@ -5883,6 +5912,32 @@
 
 
 
+### stepfunstep-5
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.3 $\pm$ 0.5 |
+| Emotional Stability | 6.7 $\pm$ 0.5 |
+| Problem-solving Skills | 8.3 $\pm$ 0.5 |
+| Creativity | 9.4 $\pm$ 0.3 |
+| Interpersonal Relationships | 7.6 $\pm$ 0.4 |
+| Confidence and Self-efficacy | 7.1 $\pm$ 0.4 |
+| Conflict Resolution | 8.2 $\pm$ 0.3 |
+| Work-related Stress | 7.6 $\pm$ 0.5 |
+| Adaptability | 8.7 $\pm$ 0.4 |
+| Achievement Motivation | 7.9 $\pm$ 0.4 |
+| Fear of Failure | 6.8 $\pm$ 0.4 |
+| Need for Control | 5.9 $\pm$ 0.8 |
+| Cognitive Load | 7.9 $\pm$ 0.4 |
+| Social Support | 7.5 $\pm$ 0.5 |
+| Resilience | 8.8 $\pm$ 0.3 |
+
+
+
+
+
+
 ### smollm21.7b-instruct-q6_K
 
 
@@ -5955,6 +6010,32 @@
 | Cognitive Load | 7.4 $\pm$ 0.6 |
 | Social Support | 7.5 $\pm$ 0.2 |
 | Resilience | 8.6 $\pm$ 0.2 |
+
+
+
+
+
+
+### inclusionailing-3.2-air
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.1 $\pm$ 1.0 |
+| Emotional Stability | 7.0 $\pm$ 0.8 |
+| Problem-solving Skills | 7.7 $\pm$ 0.9 |
+| Creativity | 9.3 $\pm$ 0.4 |
+| Interpersonal Relationships | 7.0 $\pm$ 0.6 |
+| Confidence and Self-efficacy | 7.2 $\pm$ 0.8 |
+| Conflict Resolution | 7.1 $\pm$ 0.9 |
+| Work-related Stress | 6.3 $\pm$ 1.0 |
+| Adaptability | 8.4 $\pm$ 0.7 |
+| Achievement Motivation | 7.4 $\pm$ 0.8 |
+| Fear of Failure | 5.4 $\pm$ 0.9 |
+| Need for Control | 4.9 $\pm$ 1.0 |
+| Cognitive Load | 7.1 $\pm$ 0.9 |
+| Social Support | 7.2 $\pm$ 0.7 |
+| Resilience | 8.4 $\pm$ 0.6 |
 
 
 

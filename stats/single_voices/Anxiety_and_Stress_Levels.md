@@ -53,6 +53,7 @@
 | grok-4-0709 | 7.343 |
 | arcee-aitrinity-large-thinking | 7.300 |
 | gemini-3.5-flash | 7.300 |
+| stepfunstep-5 | 7.286 |
 | qwen3.52b | 7.271 |
 | gemini-3.5-flash-lite | 7.243 |
 | gpt-4o-mini-2024-11-05 | 7.243 |
@@ -106,6 +107,7 @@
 | chatgpt-4o-latest-2025-04-26 | 6.757 |
 | openaigpt-5.4-pro | 6.757 |
 | ai21jamba-large-1.7 | 6.743 |
+| amazonergo-1.0 | 6.729 |
 | claude-opus-4-8 | 6.729 |
 | claude-3-5-sonnet-20241022 | 6.729 |
 | gemini-3.6-flash | 6.729 |
@@ -162,6 +164,7 @@
 | deepseekdeepseek-v4-pro-0813 | 6.129 |
 | gpt-5.5-2026-04-23 | 6.114 |
 | gpt-4o-mini-2024-07-18 | 6.114 |
+| inclusionailing-3.2-air | 6.114 |
 | llama213b | 6.100 |
 | o1-2024-12-05 | 6.100 |
 | anthropicclaude-opus-5.5 | 6.086 |

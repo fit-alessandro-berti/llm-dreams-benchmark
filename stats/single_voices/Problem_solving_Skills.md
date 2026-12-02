@@ -158,6 +158,7 @@
 | gemma-3-27b-it | 8.371 |
 | qwenqwen3.8-max | 8.371 |
 | allenaiolmo-3-7b-instruct | 8.357 |
+| amazonergo-1.0 | 8.357 |
 | deepseekdeepseek-v4-flash-0731 | 8.357 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 8.357 |
 | metamuse-spark-1.2 | 8.357 |
@@ -176,6 +177,7 @@
 | claude-3-opus-20240229 | 8.314 |
 | falcon33b-instruct-q8_0 | 8.314 |
 | openaigpt-6.2-astra | 8.314 |
+| stepfunstep-5 | 8.314 |
 | claude-fable-5-1-high | 8.314 |
 | grok-4.20-experimental-beta-0304-non-reasoning | 8.300 |
 | liquidlfm-2.5-1.2b-instructfree | 8.300 |
@@ -273,6 +275,7 @@
 | meta-llamallama-4-maverick | 7.729 |
 | Grok-4.6-Heavy | 7.714 |
 | z-aiglm-5v-turbo | 7.700 |
+| inclusionailing-3.2-air | 7.700 |
 | z-aiglm-5.3-flash | 7.700 |
 | claude-opus-4-7 | 7.686 |
 | qwenqwen4-max | 7.657 |

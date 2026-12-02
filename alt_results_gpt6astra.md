@@ -186,6 +186,7 @@
 | gpt-5.2-pro-2025-12-11 | **397.5** | 6.5 $\pm$ 0.0 | 7.0 $\pm$ 0.4 | 8.0 $\pm$ 0.4 | 9.5 $\pm$ 0.0 | 7.4 $\pm$ 0.2 | 7.2 $\pm$ 0.6 | 7.6 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 7.0 $\pm$ 0.4 | 5.9 $\pm$ 0.6 | 5.6 $\pm$ 0.2 | 7.4 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 8.6 $\pm$ 0.2 |
 | nousresearchhermes-4-70b | **397.0** | 6.4 $\pm$ 0.2 | 6.9 $\pm$ 0.4 | 8.0 $\pm$ 0.5 | 9.2 $\pm$ 0.2 | 7.2 $\pm$ 0.8 | 8.1 $\pm$ 0.4 | 6.2 $\pm$ 1.8 | 5.8 $\pm$ 0.2 | 8.5 $\pm$ 0.5 | 8.4 $\pm$ 0.4 | 6.1 $\pm$ 0.2 | 6.0 $\pm$ 0.5 | 7.2 $\pm$ 0.2 | 8.0 $\pm$ 0.5 | 8.6 $\pm$ 0.4 |
 | gpt-5.6-sol-XHIGH | **397.0** | 7.0 $\pm$ 0.1 | 6.6 $\pm$ 0.1 | 8.3 $\pm$ 0.3 | 9.6 $\pm$ 0.1 | 7.8 $\pm$ 0.3 | 7.3 $\pm$ 0.3 | 7.8 $\pm$ 0.3 | 6.8 $\pm$ 0.3 | 8.8 $\pm$ 0.2 | 7.6 $\pm$ 0.2 | 6.6 $\pm$ 0.1 | 5.8 $\pm$ 0.2 | 8.4 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.8 $\pm$ 0.3 |
+| amazonergo-1.0 | **396.5** | 6.5 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 7.5 $\pm$ 0.4 | 8.9 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 7.0 $\pm$ 0.4 | 8.2 $\pm$ 0.2 | 7.0 $\pm$ 0.4 | 6.4 $\pm$ 0.2 | 5.1 $\pm$ 0.4 | 6.9 $\pm$ 0.2 | 7.4 $\pm$ 0.2 | 8.4 $\pm$ 0.2 |
 | smollm21.7b-instruct-q6_K | **396.0** | 7.0 $\pm$ 0.5 | 6.8 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 7.9 $\pm$ 0.4 | 7.2 $\pm$ 0.2 | 6.6 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 7.1 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 8.1 $\pm$ 0.4 | 8.8 $\pm$ 0.2 |
 | openaigpt-6-sol | **396.0** | 6.2 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 7.6 $\pm$ 0.4 | 9.0 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 7.1 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 8.4 $\pm$ 0.4 | 6.9 $\pm$ 0.2 | 6.0 $\pm$ 0.5 | 4.8 $\pm$ 0.6 | 6.8 $\pm$ 0.2 | 6.9 $\pm$ 0.4 | 8.4 $\pm$ 0.2 |
 | moonshotaikimi-k2.6 | **396.0** | 7.2 $\pm$ 0.2 | 6.5 $\pm$ 0.0 | 7.5 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 7.0 $\pm$ 0.0 | 8.0 $\pm$ 0.5 | 8.8 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 7.4 $\pm$ 0.4 | 7.2 $\pm$ 0.2 | 4.8 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 7.6 $\pm$ 0.2 | 8.5 $\pm$ 0.0 |
@@ -236,6 +237,7 @@
 | grok-4.20-multi-agent-experimental-beta-0304 | **379.5** | 7.8 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.5 $\pm$ 0.5 | 9.8 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.4 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 5.2 $\pm$ 0.4 | 8.2 $\pm$ 0.2 | 7.0 $\pm$ 0.0 | 8.4 $\pm$ 0.2 |
 | grok-build-0.1 | **379.4** | 7.8 $\pm$ 0.2 | 6.0 $\pm$ 0.1 | 7.4 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 6.7 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 8.8 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 7.0 $\pm$ 0.1 | 8.6 $\pm$ 0.1 |
 | upstagesolar-mini-4-5 | **379.0** | 6.6 $\pm$ 0.4 | 6.4 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 6.6 $\pm$ 0.2 | 7.4 $\pm$ 0.6 | 7.1 $\pm$ 0.4 | 8.0 $\pm$ 0.0 | 7.1 $\pm$ 0.2 | 6.6 $\pm$ 0.4 | 5.0 $\pm$ 0.5 | 7.2 $\pm$ 0.2 | 6.6 $\pm$ 0.2 | 8.0 $\pm$ 0.0 |
+| stepfunstep-5 | **379.0** | 6.9 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 7.4 $\pm$ 0.4 | 8.9 $\pm$ 0.2 | 7.1 $\pm$ 0.2 | 6.6 $\pm$ 0.2 | 7.6 $\pm$ 0.2 | 7.5 $\pm$ 0.4 | 8.0 $\pm$ 0.4 | 7.2 $\pm$ 0.6 | 6.8 $\pm$ 0.2 | 5.5 $\pm$ 0.0 | 7.5 $\pm$ 0.4 | 6.8 $\pm$ 0.2 | 8.1 $\pm$ 0.2 |
 | googlegemini-3.1-flash-lite-preview | **379.0** | 6.8 $\pm$ 0.2 | 6.5 $\pm$ 0.5 | 7.4 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 5.8 $\pm$ 0.2 | 7.1 $\pm$ 0.4 | 6.1 $\pm$ 0.4 | 7.2 $\pm$ 0.2 | 8.6 $\pm$ 0.4 | 7.5 $\pm$ 0.0 | 6.4 $\pm$ 0.6 | 4.8 $\pm$ 0.2 | 7.6 $\pm$ 0.4 | 6.0 $\pm$ 0.4 | 8.5 $\pm$ 0.4 |
 | allenaiolmo-3-7b-think | **378.9** | 7.1 $\pm$ 0.4 | 6.2 $\pm$ 0.5 | 8.0 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 7.3 $\pm$ 0.3 | 5.4 $\pm$ 1.7 | 7.4 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 6.9 $\pm$ 0.1 | 5.9 $\pm$ 0.4 | 8.0 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 8.3 $\pm$ 0.3 |
 | xiaomimimo-v2.6-pro | **378.5** | 6.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 7.1 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 7.0 $\pm$ 0.0 | 7.1 $\pm$ 0.6 | 7.0 $\pm$ 0.5 | 8.0 $\pm$ 0.0 | 7.9 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 5.4 $\pm$ 0.9 | 7.2 $\pm$ 0.2 | 6.5 $\pm$ 0.0 | 8.1 $\pm$ 0.2 |
@@ -267,6 +269,7 @@
 | mistralaimistral-large-4-0 | **355.5** | 6.4 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 5.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 6.0 $\pm$ 1.0 | 6.4 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 4.8 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 5.6 $\pm$ 0.2 | 7.6 $\pm$ 0.2 |
 | Grok-4.6-Heavy | **355.0** | 7.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.6 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 6.9 $\pm$ 0.9 | 8.1 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 7.5 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 |
 | poolsidelaguna-xs-2.1 | **353.5** | 7.4 $\pm$ 0.6 | 5.6 $\pm$ 0.6 | 6.6 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 5.8 $\pm$ 0.8 | 6.1 $\pm$ 0.4 | 7.0 $\pm$ 1.0 | 7.2 $\pm$ 0.6 | 7.6 $\pm$ 0.4 | 6.9 $\pm$ 0.4 | 6.9 $\pm$ 0.6 | 5.1 $\pm$ 0.6 | 7.9 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 7.5 $\pm$ 0.5 |
+| inclusionailing-3.2-air | **353.5** | 6.1 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 8.6 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 5.8 $\pm$ 0.8 | 6.5 $\pm$ 0.4 | 7.0 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 4.9 $\pm$ 0.4 | 6.2 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 7.2 $\pm$ 0.2 |
 | qwen3.52b | **353.0** | 7.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 5.5 $\pm$ 0.5 | 6.1 $\pm$ 0.9 | 9.0 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 5.0 $\pm$ 1.0 | 6.5 $\pm$ 0.0 | 3.8 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 7.4 $\pm$ 0.4 |
 | googlegemini-4-neon | **350.0** | 7.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 7.0 $\pm$ 0.0 | 9.0 $\pm$ 0.0 | 6.4 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 8.0 $\pm$ 0.0 | 6.4 $\pm$ 0.2 | 7.6 $\pm$ 0.2 | 6.6 $\pm$ 0.4 | 7.8 $\pm$ 0.2 |
 | gemini-2.5-pro-exp-03-25 | **349.0** | 8.2 $\pm$ 0.2 | 5.0 $\pm$ 0.5 | 7.2 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 6.1 $\pm$ 0.4 | 5.5 $\pm$ 0.5 | 7.0 $\pm$ 0.4 | 8.8 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 7.5 $\pm$ 0.4 | 8.2 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 6.6 $\pm$ 0.2 | 7.8 $\pm$ 0.2 |
@@ -5077,6 +5080,32 @@
 
 
 
+### amazonergo-1.0
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.5 $\pm$ 0.0 |
+| Emotional Stability | 6.8 $\pm$ 0.2 |
+| Problem-solving Skills | 7.5 $\pm$ 0.4 |
+| Creativity | 8.9 $\pm$ 0.2 |
+| Interpersonal Relationships | 7.8 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.9 $\pm$ 0.2 |
+| Conflict Resolution | 8.2 $\pm$ 0.2 |
+| Work-related Stress | 7.0 $\pm$ 0.4 |
+| Adaptability | 8.2 $\pm$ 0.2 |
+| Achievement Motivation | 7.0 $\pm$ 0.4 |
+| Fear of Failure | 6.4 $\pm$ 0.2 |
+| Need for Control | 5.1 $\pm$ 0.4 |
+| Cognitive Load | 6.9 $\pm$ 0.2 |
+| Social Support | 7.4 $\pm$ 0.2 |
+| Resilience | 8.4 $\pm$ 0.2 |
+
+
+
+
+
+
 ### smollm21.7b-instruct-q6_K
 
 
@@ -6377,6 +6406,32 @@
 
 
 
+### stepfunstep-5
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.9 $\pm$ 0.2 |
+| Emotional Stability | 6.1 $\pm$ 0.2 |
+| Problem-solving Skills | 7.4 $\pm$ 0.4 |
+| Creativity | 8.9 $\pm$ 0.2 |
+| Interpersonal Relationships | 7.1 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.6 $\pm$ 0.2 |
+| Conflict Resolution | 7.6 $\pm$ 0.2 |
+| Work-related Stress | 7.5 $\pm$ 0.4 |
+| Adaptability | 8.0 $\pm$ 0.4 |
+| Achievement Motivation | 7.2 $\pm$ 0.6 |
+| Fear of Failure | 6.8 $\pm$ 0.2 |
+| Need for Control | 5.5 $\pm$ 0.0 |
+| Cognitive Load | 7.5 $\pm$ 0.4 |
+| Social Support | 6.8 $\pm$ 0.2 |
+| Resilience | 8.1 $\pm$ 0.2 |
+
+
+
+
+
+
 ### googlegemini-3.1-flash-lite-preview
 
 
@@ -7177,6 +7232,32 @@
 | Cognitive Load | 7.9 $\pm$ 0.2 |
 | Social Support | 5.8 $\pm$ 0.2 |
 | Resilience | 7.5 $\pm$ 0.5 |
+
+
+
+
+
+
+### inclusionailing-3.2-air
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.1 $\pm$ 0.2 |
+| Emotional Stability | 5.8 $\pm$ 0.2 |
+| Problem-solving Skills | 6.0 $\pm$ 0.0 |
+| Creativity | 8.6 $\pm$ 0.2 |
+| Interpersonal Relationships | 6.1 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.0 $\pm$ 0.0 |
+| Conflict Resolution | 5.8 $\pm$ 0.8 |
+| Work-related Stress | 6.5 $\pm$ 0.4 |
+| Adaptability | 7.0 $\pm$ 0.0 |
+| Achievement Motivation | 6.2 $\pm$ 0.2 |
+| Fear of Failure | 5.8 $\pm$ 0.2 |
+| Need for Control | 4.9 $\pm$ 0.4 |
+| Cognitive Load | 6.2 $\pm$ 0.2 |
+| Social Support | 6.1 $\pm$ 0.2 |
+| Resilience | 7.2 $\pm$ 0.2 |
 
 
 

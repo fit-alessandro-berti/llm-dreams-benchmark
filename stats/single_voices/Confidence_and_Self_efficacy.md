@@ -212,9 +212,11 @@
 | z-aiglm-5.2 | 7.343 |
 | gemini-2.5-pro-preview-05-06 | 7.343 |
 | grok-4.20-experimental-beta-0304-non-reasoning | 7.343 |
+| amazonergo-1.0 | 7.300 |
 | gemini-2.0-pro-exp-02-05 | 7.257 |
 | thinkingmachinesinkling-2-mini | 7.257 |
 | GPT-5.6-Sol-Pro-20260825 | 7.229 |
+| inclusionailing-3.2-air | 7.214 |
 | grok-4-0709 | 7.214 |
 | Gemini-1.5-Pro-Exp-0827 | 7.200 |
 | Gpt-5.1-Pro-20251120 | 7.186 |
@@ -224,6 +226,7 @@
 | openaigpt-5.3-chat | 7.143 |
 | minimaxminimax-m3 | 7.129 |
 | openaigpt-6.1-terra | 7.129 |
+| stepfunstep-5 | 7.114 |
 | anthropicclaude-sonnet-5 | 7.114 |
 | prime-intellectintellect-3 | 7.114 |
 | z-aiglm-5.1 | 7.114 |

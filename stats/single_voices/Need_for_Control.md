@@ -92,6 +92,7 @@
 | ministral-8b-2512 | 5.900 |
 | gemini-2.0-pro-exp-02-05 | 5.900 |
 | falcon33b-instruct-q8_0 | 5.886 |
+| stepfunstep-5 | 5.886 |
 | googlegemini-4-carbon | 5.871 |
 | gpt-4o-mini-2024-07-18 | 5.871 |
 | stepfunstep-3.7-flash | 5.871 |
@@ -157,6 +158,7 @@
 | gemma4e2b | 5.286 |
 | gpt-5-chat-latest-2025-08-19 | 5.286 |
 | x-aigrok-4.6 | 5.286 |
+| amazonergo-1.0 | 5.257 |
 | qwenqwen3-max | 5.257 |
 | anthropicclaude-opus-5 | 5.243 |
 | metamuse-spark-1.3 | 5.243 |
@@ -201,6 +203,7 @@
 | gpt-4-turbo-2024-04-09 | 4.914 |
 | anthropicclaude-fable-5 | 4.900 |
 | openaigpt-6-sol | 4.886 |
+| inclusionailing-3.2-air | 4.871 |
 | anthropicclaude-haiku-5.5 | 4.843 |
 | granite4.130b | 4.829 |
 | gpt-4o-2024-08-06 | 4.800 |

@@ -189,6 +189,7 @@
 | gpt-5.2-2025-12-11 | 7.929 |
 | nvidianemotron-3-ultra-550b-a55bfree | 7.929 |
 | qwenqwen3.8-flash | 7.929 |
+| stepfunstep-5 | 7.929 |
 | x-aigrok-4.7 | 7.929 |
 | gemini-3-flash-preview | 7.914 |
 | deepseekdeepseek-v4-flash-0731 | 7.914 |
@@ -239,6 +240,7 @@
 | qwenqwen3-next-80b-a3b-instruct | 7.729 |
 | qwenqwen3.5-35b-a3b | 7.729 |
 | anthropicclaude-fable-5 | 7.700 |
+| amazonergo-1.0 | 7.686 |
 | qwenqwen3.8-27b | 7.686 |
 | qwenqwen3.7-plus | 7.671 |
 | z-aiglm-5.1 | 7.671 |
@@ -263,6 +265,7 @@
 | thinkingmachinesinkling-2-mini | 7.457 |
 | metamuse-glimmer-30b | 7.443 |
 | anthropicclaude-sonnet-5 | 7.429 |
+| inclusionailing-3.2-air | 7.414 |
 | openaigpt-6-sol | 7.414 |
 | z-aiglm-5.3-flash | 7.400 |
 | stepfunstep-3.7-flash | 7.343 |

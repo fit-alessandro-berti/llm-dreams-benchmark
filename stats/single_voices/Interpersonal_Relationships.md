@@ -78,6 +78,7 @@
 | o1-2024-12-17 | 8.171 |
 | qwenqwen3-next-80b-a3b-instruct | 8.171 |
 | x-aigrok-4.7 | 8.157 |
+| amazonergo-1.0 | 8.157 |
 | gemini-1.5-flash-002 | 8.157 |
 | gpt-4-1106-preview | 8.157 |
 | Grok-4.5-Heavy-20260720 | 8.143 |
@@ -177,6 +178,7 @@
 | liquidlfm-2.5-24b-a2b | 7.614 |
 | mistral-medium-2508 | 7.600 |
 | moonshotaikimi-k2.6 | 7.600 |
+| stepfunstep-5 | 7.600 |
 | anthropicclaude-opus-4.1 | 7.557 |
 | Gpt-5.1-Pro-20251120 | 7.557 |
 | prime-intellectintellect-3 | 7.557 |
@@ -241,6 +243,7 @@
 | openaigpt-5.6-terra | 7.086 |
 | qwenqwen3.8-27b | 7.086 |
 | stealthox-alpha | 7.029 |
+| inclusionailing-3.2-air | 7.014 |
 | gemini-3.5-flash-lite | 7.014 |
 | grok-4-0709 | 7.000 |
 | minimaxminimax-m3 | 7.000 |

@@ -170,6 +170,7 @@
 | metamuse-wonder | 9.443 |
 | poolsidelaguna-xs.2free | 9.443 |
 | quasar-438b | 9.443 |
+| amazonergo-1.0 | 9.429 |
 | anthropicclaude-haiku-5.5 | 9.429 |
 | anthropicclaude-sonnet-5.5 | 9.429 |
 | baiduernie-4.5-300b-a47b | 9.429 |
@@ -190,6 +191,7 @@
 | openrouterowl-alpha | 9.414 |
 | phi3.53.8b-mini-instruct-fp16 | 9.414 |
 | stealthspace-bunny-alpha | 9.414 |
+| stepfunstep-5 | 9.414 |
 | allenaiolmo-3-7b-think | 9.400 |
 | amazonnova-2-lite-v1 | 9.400 |
 | o1-pro-2024-12-05 | 9.400 |
@@ -241,6 +243,7 @@
 | mistral-small-2603 | 9.314 |
 | grok-2-1212 | 9.300 |
 | inceptionmercury | 9.300 |
+| inclusionailing-3.2-air | 9.300 |
 | liquidlfm-2-24b-a2b | 9.300 |
 | mistral-large-2512 | 9.300 |
 | phi4-reasoning | 9.300 |

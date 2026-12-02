@@ -64,6 +64,7 @@
 | grok-4-1-fast-reasoning | 6.914 |
 | minimaxminimax-m3.1-flash | 6.886 |
 | z-aiglm-5.3 | 6.886 |
+| stepfunstep-5 | 6.843 |
 | qwenqwen3.7-max | 6.829 |
 | arcee-aitrinity-large-thinking | 6.800 |
 | openaigpt-5.4 | 6.786 |
@@ -123,6 +124,7 @@
 | upstagesolar-mini-4-5 | 6.243 |
 | gemini-1.5-flash-002 | 6.186 |
 | chatgpt-4o-latest-2025-03-26 | 6.157 |
+| amazonergo-1.0 | 6.157 |
 | openaigpt-6.1-sol | 6.129 |
 | xiaomimimo-v2.6-pro | 6.129 |
 | amazonnova-2-lite-v1 | 6.114 |
@@ -172,6 +174,7 @@
 | liquidlfm-2.5-1.2b-thinkingfree | 5.457 |
 | claude-opus-4-5-20251101 | 5.414 |
 | granite4.13b | 5.414 |
+| inclusionailing-3.2-air | 5.414 |
 | arcee-aitrinity-large-previewfree | 5.400 |
 | ChatGPT-5.1-Instant-20251113 | 5.386 |
 | Qwen-3.6-Max-Preview | 5.386 |

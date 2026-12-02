@@ -69,6 +69,7 @@
 | grok-4.20-experimental-beta-0304-non-reasoning | 7.929 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 7.929 |
 | claude-3-opus-20240229 | 7.914 |
+| stepfunstep-5 | 7.914 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.900 |
 | z-aiglm-5 | 7.886 |
 | chatgpt-4o-latest-2024-11-20 | 7.871 |
@@ -168,6 +169,7 @@
 | stealthspace-bunny-alpha | 7.329 |
 | ibm-granitegranite-4.1-8b | 7.314 |
 | phi3.53.8b-mini-instruct-fp16 | 7.271 |
+| amazonergo-1.0 | 7.257 |
 | qwenqwen3.8-flash | 7.257 |
 | Grok-4.5-Heavy-20260720 | 7.243 |
 | xiaomimimo-v2.6-flash | 7.229 |
@@ -190,6 +192,7 @@
 | liquidlfm-2.2-6b | 7.100 |
 | claude-opus-4-5-20251101 | 7.100 |
 | allenaiolmo-3.1-32b-instruct | 7.086 |
+| inclusionailing-3.2-air | 7.086 |
 | ministral-3b-2410 | 7.086 |
 | deepseekdeepseek-v4.1-flash | 7.057 |
 | phi33.8b | 7.057 |

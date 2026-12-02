@@ -126,6 +126,7 @@
 | gemini-2.0-flash-exp | 7.643 |
 | nousresearchhermes-4-405b | 7.643 |
 | anthropicclaude-opus-5.5 | 7.629 |
+| amazonergo-1.0 | 7.614 |
 | openaigpt-6-sol | 7.600 |
 | openrouterowl-alpha | 7.600 |
 | xiaomimimo-v2.6-flash | 7.586 |
@@ -199,6 +200,7 @@
 | deepseekdeepseek-v4-flash | 7.043 |
 | nousresearchhermes-4-70b | 7.043 |
 | qwenqwen3.5-35b-a3b | 7.014 |
+| inclusionailing-3.2-air | 7.000 |
 | llama213b | 6.986 |
 | chatgpt-4o-latest-2025-04-26 | 6.986 |
 | openaigpt-5.6-terra | 6.986 |
@@ -231,6 +233,7 @@
 | gpt-5.2-pro-2025-12-11 | 6.757 |
 | openaigpt-5.3-chat | 6.743 |
 | minimaxminimax-m3.1-flash | 6.714 |
+| stepfunstep-5 | 6.700 |
 | z-aiglm-5.1 | 6.700 |
 | Grok-4.1-20251118 | 6.686 |
 | gpt-5.2-2025-12-11 | 6.671 |

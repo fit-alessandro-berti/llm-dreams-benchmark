@@ -108,6 +108,7 @@
 | openaigpt-5.4-pro | 9.014 |
 | qwen3.59b | 9.014 |
 | gpt-5.5-2026-04-23 | 9.000 |
+| amazonergo-1.0 | 8.986 |
 | o1-2024-12-17 | 8.986 |
 | thinkingmachinesinkling-small | 8.986 |
 | metamuse-spark-1.3 | 8.986 |
@@ -185,6 +186,7 @@
 | qwenqwen3.7-max | 8.786 |
 | chatgpt-4o-latest-2025-03-26 | 8.786 |
 | gemini-2.5-pro-preview-05-06 | 8.786 |
+| stepfunstep-5 | 8.771 |
 | openaigpt-6.1-sol | 8.757 |
 | anthropicclaude-haiku-5.5 | 8.743 |
 | ministral-3b-2410 | 8.743 |
@@ -252,6 +254,7 @@
 | Grok-4.6-Heavy | 8.414 |
 | minimaxminimax-m3 | 8.414 |
 | tencenthy3-previewfree | 8.414 |
+| inclusionailing-3.2-air | 8.400 |
 | anthropicclaude-sonnet-5 | 8.386 |
 | poolsidelaguna-xs.2free | 8.386 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 8.371 |

@@ -161,6 +161,7 @@
 | poolsidelaguna-m.1free | 8.871 |
 | anthropicclaude-fable-5 | 8.871 |
 | anthropicclaude-opus-4.1 | 8.871 |
+| amazonergo-1.0 | 8.857 |
 | ChatGPT-5.1-Instant-20251113 | 8.857 |
 | deepseekdeepseek-v4.1-flash | 8.857 |
 | gemma-4-26b-a4b-it | 8.857 |
@@ -226,6 +227,7 @@
 | liquidlfm-2.5-1.2b-thinkingfree | 8.657 |
 | llama213b | 8.657 |
 | minimaxminimax-m3.1-flash | 8.657 |
+| stepfunstep-5 | 8.657 |
 | chatgpt-4o-latest-2024-11-20 | 8.643 |
 | aion-labsaion-3.5 | 8.643 |
 | nousresearchhermes-4-70b | 8.643 |
@@ -259,6 +261,7 @@
 | gpt-4o-mini-2024-11-05 | 8.429 |
 | meta-llamaLlama-3.2-3B-Instruct | 8.400 |
 | gemma4e4b | 8.386 |
+| inclusionailing-3.2-air | 8.386 |
 | phi2.7b | 8.343 |
 | z-aiglm-5.3-flash | 8.329 |
 | claude-opus-4-7 | 8.300 |

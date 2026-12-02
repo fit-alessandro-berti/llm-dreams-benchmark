@@ -127,6 +127,7 @@
 | stealthspace-bunny-alpha | 7.957 |
 | deepseekdeepseek-v3.2 | 7.957 |
 | qwenqwen3.8-2.4t-a95b | 7.957 |
+| amazonergo-1.0 | 7.943 |
 | grok-4-1-fast-reasoning | 7.943 |
 | inclusionailing-2.6-1tfree | 7.929 |
 | openaigpt-5.4 | 7.929 |
@@ -191,6 +192,7 @@
 | x-aigrok-4.6 | 7.543 |
 | googlegemini-3.8-flash | 7.529 |
 | anthropicclaude-opus-4.1 | 7.529 |
+| stepfunstep-5 | 7.529 |
 | GPT-5.6-Sol-Pro-20260825 | 7.514 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 7.514 |
 | Liquid-LFM2.5-350M | 7.500 |
@@ -228,6 +230,7 @@
 | gemini-3-flash-preview | 7.200 |
 | googlegemini-3.1-pro-preview | 7.200 |
 | allenaiolmo-3-7b-think | 7.186 |
+| inclusionailing-3.2-air | 7.186 |
 | deepseekdeepseek-v4-flash | 7.186 |
 | gpt-5.2-2025-12-11 | 7.157 |
 | deepseekdeepseek-v3.2-speciale | 7.143 |

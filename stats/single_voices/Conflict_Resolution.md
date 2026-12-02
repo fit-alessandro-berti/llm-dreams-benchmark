@@ -61,6 +61,7 @@
 | googlegemini-3.1-pro-preview | 8.729 |
 | qwenqwen3-max | 8.729 |
 | ai21jamba-large-1.7 | 8.729 |
+| amazonergo-1.0 | 8.714 |
 | moonshotaikimi-k3.1-pro | 8.714 |
 | deepseekdeepseek-v4.1-flash | 8.714 |
 | inclusionailing-2.6-1tfree | 8.714 |
@@ -164,6 +165,7 @@
 | moonshotaikimi-k2.6 | 8.257 |
 | openaigpt-5.4-nano | 8.257 |
 | mistral-medium-3.5 | 8.243 |
+| stepfunstep-5 | 8.243 |
 | anthropicclaude-opus-4.6 | 8.229 |
 | gemini-3-flash-preview | 8.229 |
 | qwen3.59b | 8.229 |
@@ -240,6 +242,7 @@
 | mistralaimistral-large-4-0 | 7.229 |
 | ibmgranite41b-h | 7.171 |
 | z-aiglm-5.3 | 7.157 |
+| inclusionailing-3.2-air | 7.143 |
 | gemini-2.5-pro-exp-03-25 | 7.143 |
 | qwenqwen4-max | 7.129 |
 | googlegemini-3.1-flash-lite-preview | 7.114 |

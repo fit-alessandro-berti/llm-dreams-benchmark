@@ -76,6 +76,7 @@
 | tencenthy4-flash | 7.629 |
 | minimaxminimax-m3.1-flash | 7.629 |
 | qwenqwen3.7-max | 7.571 |
+| stepfunstep-5 | 7.571 |
 | arcee-aitrinity-large-thinking | 7.557 |
 | Liquid-LFM2.5-350M | 7.557 |
 | Grok-3-beta-thinking-20250303 | 7.543 |
@@ -149,6 +150,7 @@
 | allenaiolmo-3-7b-instruct | 6.786 |
 | gpt-4o-mini-2024-07-18 | 6.786 |
 | stealthspace-bunny-alpha | 6.786 |
+| amazonergo-1.0 | 6.771 |
 | Grok-4-fast-20251111 | 6.771 |
 | moonshotaikimi-k3.1-pro | 6.771 |
 | gemma-4-31b-it | 6.757 |
@@ -185,6 +187,7 @@
 | gpt-5.5-2026-04-23 | 6.314 |
 | meituanlongcat-2.0 | 6.286 |
 | bytedance-seedseed-2.0-mini | 6.271 |
+| inclusionailing-3.2-air | 6.257 |
 | ministral-3b-2410 | 6.257 |
 | thinkingmachinesinkling-2-mini | 6.257 |
 | moonshotaikimi-k2.7-code | 6.229 |

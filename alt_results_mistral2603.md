@@ -257,6 +257,7 @@
 | meta-llamaMeta-Llama-3.1-70B-Instruct | **380.0** | 8.5 $\pm$ 0.0 | 5.8 $\pm$ 0.4 | 8.8 $\pm$ 0.4 | 9.5 $\pm$ 0.0 | 7.4 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 7.5 $\pm$ 0.6 | 8.8 $\pm$ 0.4 | 9.1 $\pm$ 0.4 | 9.4 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 7.6 $\pm$ 0.4 | 9.1 $\pm$ 0.2 | 6.6 $\pm$ 0.4 | 8.4 $\pm$ 0.5 |
 | anthropicclaude-sonnet-5 | **379.0** | 8.0 $\pm$ 0.5 | 6.0 $\pm$ 0.0 | 8.8 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 7.0 $\pm$ 0.6 | 8.0 $\pm$ 0.0 | 9.0 $\pm$ 0.0 | 8.2 $\pm$ 0.4 | 6.9 $\pm$ 0.5 | 6.8 $\pm$ 1.3 | 9.0 $\pm$ 0.4 | 6.5 $\pm$ 0.4 | 8.4 $\pm$ 0.2 |
 | moonshotaikimi-k2.6 | **377.5** | 8.2 $\pm$ 0.4 | 4.8 $\pm$ 0.8 | 9.0 $\pm$ 0.0 | 9.6 $\pm$ 0.2 | 7.4 $\pm$ 0.4 | 6.9 $\pm$ 0.6 | 7.4 $\pm$ 0.4 | 8.6 $\pm$ 0.5 | 9.0 $\pm$ 0.0 | 8.6 $\pm$ 0.5 | 7.5 $\pm$ 0.6 | 6.6 $\pm$ 0.6 | 9.2 $\pm$ 0.2 | 6.5 $\pm$ 0.8 | 8.2 $\pm$ 0.2 |
+| z-aiglm-5.4 | **376.5** | 7.8 $\pm$ 0.4 | 6.1 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.1 $\pm$ 0.2 | 6.4 $\pm$ 0.2 | 5.9 $\pm$ 0.6 | 8.0 $\pm$ 0.0 | 9.0 $\pm$ 0.0 | 8.5 $\pm$ 0.0 | 7.0 $\pm$ 0.0 | 6.1 $\pm$ 0.2 | 9.1 $\pm$ 0.2 | 6.6 $\pm$ 1.2 | 8.4 $\pm$ 0.2 |
 | openaigpt-5.3-chat | **376.0** | 8.5 $\pm$ 0.0 | 5.8 $\pm$ 0.4 | 9.0 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 7.4 $\pm$ 0.2 | 6.8 $\pm$ 0.4 | 7.2 $\pm$ 0.6 | 8.2 $\pm$ 0.4 | 9.2 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 7.6 $\pm$ 0.6 | 9.2 $\pm$ 0.2 | 6.5 $\pm$ 0.6 | 8.5 $\pm$ 0.4 |
 | googlegemini-4-argon | **376.0** | 8.8 $\pm$ 0.8 | 5.1 $\pm$ 1.1 | 8.9 $\pm$ 0.2 | 9.7 $\pm$ 0.2 | 7.0 $\pm$ 0.4 | 7.0 $\pm$ 1.4 | 7.4 $\pm$ 0.4 | 8.6 $\pm$ 0.4 | 9.1 $\pm$ 0.3 | 9.2 $\pm$ 0.4 | 7.2 $\pm$ 0.8 | 7.9 $\pm$ 0.4 | 9.0 $\pm$ 0.4 | 6.4 $\pm$ 0.4 | 8.6 $\pm$ 0.5 |
 | quasar-438b | **375.5** | 8.0 $\pm$ 0.5 | 5.6 $\pm$ 1.0 | 9.0 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 7.1 $\pm$ 0.2 | 7.4 $\pm$ 0.6 | 6.0 $\pm$ 0.6 | 7.9 $\pm$ 0.5 | 9.0 $\pm$ 0.0 | 8.8 $\pm$ 0.4 | 6.2 $\pm$ 1.2 | 7.9 $\pm$ 0.2 | 8.9 $\pm$ 0.4 | 6.4 $\pm$ 0.4 | 8.2 $\pm$ 0.6 |
@@ -6920,6 +6921,32 @@
 | Cognitive Load | 9.2 $\pm$ 0.2 |
 | Social Support | 6.5 $\pm$ 0.8 |
 | Resilience | 8.2 $\pm$ 0.2 |
+
+
+
+
+
+
+### z-aiglm-5.4
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.8 $\pm$ 0.4 |
+| Emotional Stability | 6.1 $\pm$ 0.2 |
+| Problem-solving Skills | 8.6 $\pm$ 0.2 |
+| Creativity | 9.5 $\pm$ 0.0 |
+| Interpersonal Relationships | 7.1 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.4 $\pm$ 0.2 |
+| Conflict Resolution | 5.9 $\pm$ 0.6 |
+| Work-related Stress | 8.0 $\pm$ 0.0 |
+| Adaptability | 9.0 $\pm$ 0.0 |
+| Achievement Motivation | 8.5 $\pm$ 0.0 |
+| Fear of Failure | 7.0 $\pm$ 0.0 |
+| Need for Control | 6.1 $\pm$ 0.2 |
+| Cognitive Load | 9.1 $\pm$ 0.2 |
+| Social Support | 6.6 $\pm$ 1.2 |
+| Resilience | 8.4 $\pm$ 0.2 |
 
 
 

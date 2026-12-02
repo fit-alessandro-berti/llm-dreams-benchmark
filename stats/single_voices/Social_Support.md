@@ -223,6 +223,7 @@
 | Grok-4.1-20251118 | 7.257 |
 | mistral-medium-3.5 | 7.257 |
 | chatgpt-4o-latest-2024-11-20 | 7.243 |
+| z-aiglm-5.4 | 7.229 |
 | stealthox-alpha | 7.214 |
 | meta-llamallama-4-maverick | 7.214 |
 | upstagesolar-mini-4-5 | 7.214 |

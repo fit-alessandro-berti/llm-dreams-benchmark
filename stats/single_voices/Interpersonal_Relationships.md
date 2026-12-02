@@ -257,6 +257,7 @@
 | gpt-4o-mini-2024-11-05 | 6.929 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 6.914 |
 | z-aiglm-5 | 6.914 |
+| z-aiglm-5.4 | 6.914 |
 | qwenqwen3.5-122b-a10b | 6.900 |
 | qwenqwen3.5-35b-a3b | 6.843 |
 | aion-labsaion-3.5-mini | 6.829 |

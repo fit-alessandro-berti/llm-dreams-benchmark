@@ -282,6 +282,7 @@
 | nvidianemotron-3-ultra-550b-a55bfree | 7.643 |
 | googlegemini-4-hydrogen | 7.600 |
 | aion-labsaion-3.5-mini | 7.586 |
+| z-aiglm-5.4 | 7.557 |
 | mistral-large-2512 | 7.500 |
 | llama27b | 7.471 |
 | ministral-3b-2512 | 7.371 |

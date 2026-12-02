@@ -259,6 +259,7 @@
 | gemini-3-pro-preview | 8.457 |
 | tencenthy3-previewfree | 8.443 |
 | gpt-4o-mini-2024-11-05 | 8.429 |
+| z-aiglm-5.4 | 8.414 |
 | meta-llamaLlama-3.2-3B-Instruct | 8.400 |
 | gemma4e4b | 8.386 |
 | inclusionailing-3.2-air | 8.386 |

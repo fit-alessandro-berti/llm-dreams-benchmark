@@ -204,6 +204,7 @@
 | openaigpt-5.3-chat | 9.400 |
 | openaigpt-5.6-luna | 9.400 |
 | tencenthy3-previewfree | 9.400 |
+| z-aiglm-5.4 | 9.400 |
 | aion-labsaion-3.5-mini | 9.386 |
 | claude-3-7-sonnet-20250219 | 9.386 |
 | ibm-granitegranite-4.1-8b | 9.386 |

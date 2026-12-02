@@ -74,6 +74,7 @@
 | z-aiglm-5 | 7.886 |
 | chatgpt-4o-latest-2024-11-20 | 7.871 |
 | Gemini-1.5-Pro-Exp-0827 | 7.871 |
+| z-aiglm-5.4 | 7.871 |
 | aion-labsaion-3.5 | 7.857 |
 | gemini-3.5-flash | 7.857 |
 | z-aiglm-5.2 | 7.857 |

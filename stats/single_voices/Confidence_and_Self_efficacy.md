@@ -283,6 +283,7 @@
 | meta-llamallama-4-maverick | 6.186 |
 | anthropicclaude-sonnet-4.5 | 6.100 |
 | z-aiglm-5v-turbo | 6.100 |
+| z-aiglm-5.4 | 6.014 |
 | ministral-3b-2512 | 6.000 |
 | qwen3.54b | 5.943 |
 | qwenqwen4-max | 5.943 |

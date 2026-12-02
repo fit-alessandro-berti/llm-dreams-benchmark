@@ -258,6 +258,7 @@
 | Gemini-1.5-Pro-Exp-0827 | 6.243 |
 | mistral-medium-2508 | 6.243 |
 | qwen3.52b | 6.186 |
+| z-aiglm-5.4 | 6.186 |
 | qwenqwen4-max | 6.186 |
 | grok-4.20-multi-agent-experimental-beta-0304 | 6.157 |
 | ministral-14b-2512 | 6.157 |

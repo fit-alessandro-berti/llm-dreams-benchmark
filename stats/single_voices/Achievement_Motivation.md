@@ -273,6 +273,7 @@
 | claude-fable-5-1-high | 7.300 |
 | qwenqwen3.5-397b-a17b | 7.300 |
 | qwenqwen3.5-27b | 7.271 |
+| z-aiglm-5.4 | 7.229 |
 | anthropicclaude-opus-5.5 | 7.214 |
 | qwenqwen4-max | 7.200 |
 | qwenqwen3.5-122b-a10b | 7.171 |

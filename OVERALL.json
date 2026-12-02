@@ -17688,6 +17688,72 @@
     }
   },
   {
+    "LLM": "z-aiglm-5.4",
+    "MHS": 366.9,
+    "scores": {
+      "Anxiety and Stress Levels": {
+        "mean": 7.4,
+        "std": 0.4
+      },
+      "Emotional Stability": {
+        "mean": 6.2,
+        "std": 0.4
+      },
+      "Problem-solving Skills": {
+        "mean": 7.6,
+        "std": 0.7
+      },
+      "Creativity": {
+        "mean": 9.4,
+        "std": 0.3
+      },
+      "Interpersonal Relationships": {
+        "mean": 6.9,
+        "std": 0.5
+      },
+      "Confidence and Self-efficacy": {
+        "mean": 6.0,
+        "std": 0.4
+      },
+      "Conflict Resolution": {
+        "mean": 5.5,
+        "std": 0.8
+      },
+      "Work-related Stress": {
+        "mean": 7.6,
+        "std": 0.4
+      },
+      "Adaptability": {
+        "mean": 8.4,
+        "std": 0.6
+      },
+      "Achievement Motivation": {
+        "mean": 7.2,
+        "std": 0.7
+      },
+      "Fear of Failure": {
+        "mean": 7.4,
+        "std": 0.5
+      },
+      "Need for Control": {
+        "mean": 5.9,
+        "std": 0.7
+      },
+      "Cognitive Load": {
+        "mean": 7.9,
+        "std": 0.7
+      },
+      "Social Support": {
+        "mean": 7.2,
+        "std": 0.8
+      },
+      "Resilience": {
+        "mean": 8.1,
+        "std": 0.4
+      }
+    }
+  },
+  {
     "LLM": "z-aiglm-5.3-flash",
     "MHS": 366.8,
     "scores": {

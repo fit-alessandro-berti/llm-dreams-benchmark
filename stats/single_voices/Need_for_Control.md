@@ -99,6 +99,7 @@
 | microsoftPhi-3-medium-4k-instruct | 5.871 |
 | grok-4-fast-reasoning | 5.857 |
 | poolsidelaguna-xs-2.1 | 5.857 |
+| z-aiglm-5.4 | 5.857 |
 | quasar-438b | 5.814 |
 | aion-labsaion-3.5 | 5.800 |
 | claude-3-7-sonnet-20250219 | 5.771 |

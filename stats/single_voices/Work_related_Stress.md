@@ -72,6 +72,7 @@
 | inclusionailing-2.6-1tfree | 7.657 |
 | chatgpt-4o-latest-2024-11-20 | 7.643 |
 | grok-4-0709 | 7.643 |
+| z-aiglm-5.4 | 7.643 |
 | aion-labsaion-3.5 | 7.629 |
 | tencenthy4-flash | 7.629 |
 | minimaxminimax-m3.1-flash | 7.629 |

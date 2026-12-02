@@ -268,6 +268,7 @@
 | googlegemini-4-neon | 8.229 |
 | aion-labsaion-3.5-mini | 8.157 |
 | ministral-14b-2512 | 8.157 |
+| z-aiglm-5.4 | 8.143 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 8.129 |
 | gemini-3-pro-preview | 8.100 |
 | qwen3.52b | 8.100 |

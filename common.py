@@ -4,7 +4,7 @@ from pathlib import Path
 from file_utils import read_file_with_fallback
 
 
-ANSWERING_MODEL_NAME = "inclusionai/ling-3.2-air"
+ANSWERING_MODEL_NAME = "z-ai/glm-5.4"
 EVALUATING_MODEL_NAME = "gpt-6-astra"
 
 

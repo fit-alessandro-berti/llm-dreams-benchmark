@@ -45,6 +45,7 @@
 | Grok-4.1-20251118 | 7.457 |
 | gpt-5.2-pro-2025-12-11 | 7.429 |
 | claude-fable-5-1-high | 7.429 |
+| z-aiglm-5.4 | 7.429 |
 | grok-4.20-experimental-beta-0304-non-reasoning | 7.400 |
 | z-aiglm-5 | 7.400 |
 | minimaxminimax-m3.1-flash | 7.386 |

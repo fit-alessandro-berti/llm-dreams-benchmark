@@ -285,6 +285,7 @@
 | gemma-4-26b-a4b-it | 5.557 |
 | mistral-large-2512 | 5.500 |
 | qwen3.54b | 5.500 |
+| z-aiglm-5.4 | 5.486 |
 | llama27b | 5.329 |
 | liquidlfm-2-24b-a2b | 5.329 |
 | qwen3.50.8b | 5.200 |

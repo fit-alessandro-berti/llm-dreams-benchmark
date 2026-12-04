@@ -41,6 +41,7 @@
 | z-aiglm-5.3-flash | 6.500 |
 | ai21jamba-large-1.7 | 6.471 |
 | ministral-3b-2512 | 6.457 |
+| minimaxminimax-m4 | 6.429 |
 | openaigpt-5.4-nano | 6.414 |
 | Gpt-5.1-Pro-20251120 | 6.414 |
 | grok-4-1-fast-non-reasoning | 6.371 |
@@ -74,6 +75,7 @@
 | grok-4-0709 | 6.071 |
 | qwen2.5-7b-instruct | 6.057 |
 | Grok-4.1-20251118 | 6.043 |
+| qwen4-35b-a3b | 6.029 |
 | talkie-1930-13b-it | 6.029 |
 | gpt-4.1-nano-2025-04-14 | 6.014 |
 | z-aiglm-5 | 5.986 |

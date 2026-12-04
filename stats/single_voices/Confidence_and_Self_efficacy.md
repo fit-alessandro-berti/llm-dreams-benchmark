@@ -257,6 +257,7 @@
 | openaigpt-6.1-sol | 6.914 |
 | aion-labsaion-3.5 | 6.886 |
 | gpt-5.2-pro-2025-12-11 | 6.871 |
+| minimaxminimax-m4 | 6.857 |
 | openaigpt-6.2-sol | 6.829 |
 | mistral-medium-2508 | 6.829 |
 | ministral-14b-2512 | 6.800 |
@@ -270,6 +271,7 @@
 | meta-llamallama-4-scout | 6.643 |
 | ministral-8b-2512 | 6.643 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 6.571 |
+| qwen4-35b-a3b | 6.500 |
 | gemma4e4b | 6.386 |
 | gemini-3-pro-preview | 6.343 |
 | Grok-4.6-Heavy | 6.329 |

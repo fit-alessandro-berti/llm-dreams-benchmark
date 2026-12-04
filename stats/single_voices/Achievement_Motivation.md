@@ -157,6 +157,7 @@
 | inclusionailing-2.6-1tfree | 8.086 |
 | meituanlongcat-2.0 | 8.086 |
 | gemini-2.0-flash-exp | 8.071 |
+| minimaxminimax-m4 | 8.071 |
 | deepseekdeepseek-v4.1-flash-1017 | 8.057 |
 | gemini-2.5-pro-exp-03-25 | 8.057 |
 | gpt-5-pro-2025-10-06 | 8.057 |
@@ -216,6 +217,7 @@
 | xiaomimimo-v2-omni | 7.829 |
 | nvidianemotron-3.5-lightning | 7.829 |
 | openaigpt-5.6-sol | 7.829 |
+| qwen4-35b-a3b | 7.814 |
 | moonshotaikimi-k3 | 7.800 |
 | moonshotaikimi-k2.5 | 7.800 |
 | qwen3.635b-a3b | 7.800 |

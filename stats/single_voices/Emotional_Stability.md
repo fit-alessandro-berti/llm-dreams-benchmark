@@ -248,12 +248,14 @@
 | aion-labsaion-3.5 | 6.529 |
 | claude-3-5-sonnet-20241022 | 6.529 |
 | claude-opus-4-8 | 6.500 |
+| minimaxminimax-m4 | 6.400 |
 | meta-llamaLlama-3.2-3B-Instruct | 6.386 |
 | quasar-438b | 6.371 |
 | googlegemini-4-carbon | 6.371 |
 | gemini-2.0-pro-exp-02-05 | 6.329 |
 | prime-intellectintellect-3 | 6.314 |
 | grok-build-0.1 | 6.314 |
+| qwen4-35b-a3b | 6.271 |
 | claude-opus-4-7 | 6.243 |
 | Gemini-1.5-Pro-Exp-0827 | 6.243 |
 | mistral-medium-2508 | 6.243 |

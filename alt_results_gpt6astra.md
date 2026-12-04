@@ -254,6 +254,7 @@
 | gpt-5.2-2025-12-11 | **370.0** | 7.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 6.6 $\pm$ 0.2 | 7.4 $\pm$ 0.4 | 7.2 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 7.5 $\pm$ 0.5 | 8.2 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 8.5 $\pm$ 0.0 |
 | tencenthy3-previewfree | **367.5** | 7.9 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.0 $\pm$ 0.5 | 6.6 $\pm$ 0.2 | 7.4 $\pm$ 0.9 | 8.9 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 8.4 $\pm$ 0.2 | 7.0 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 7.1 $\pm$ 0.2 | 8.2 $\pm$ 0.2 |
 | minimaxminimax-m3.1-flash | **367.5** | 7.6 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 7.4 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 6.9 $\pm$ 0.4 | 6.4 $\pm$ 0.2 | 7.9 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.1 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 7.6 $\pm$ 0.2 | 6.5 $\pm$ 0.0 | 8.1 $\pm$ 0.2 | 6.1 $\pm$ 0.6 | 8.4 $\pm$ 0.2 |
+| minimaxminimax-m4 | **367.0** | 7.2 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.0 $\pm$ 0.0 | 9.0 $\pm$ 0.0 | 6.5 $\pm$ 0.0 | 6.5 $\pm$ 0.0 | 7.6 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.5 $\pm$ 0.5 | 7.4 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 |
 | quasar-438b | **366.3** | 6.9 $\pm$ 0.9 | 6.0 $\pm$ 0.5 | 7.0 $\pm$ 0.5 | 9.5 $\pm$ 0.0 | 5.9 $\pm$ 0.4 | 6.6 $\pm$ 0.4 | 5.8 $\pm$ 0.2 | 7.3 $\pm$ 0.8 | 8.1 $\pm$ 0.4 | 7.4 $\pm$ 0.1 | 6.4 $\pm$ 1.1 | 5.2 $\pm$ 0.7 | 8.0 $\pm$ 0.5 | 6.6 $\pm$ 0.6 | 7.9 $\pm$ 0.4 |
 | meta-llamallama-4-scout | **366.0** | 7.8 $\pm$ 0.2 | 5.4 $\pm$ 0.4 | 7.5 $\pm$ 0.0 | 9.2 $\pm$ 0.2 | 7.1 $\pm$ 0.6 | 6.2 $\pm$ 0.6 | 5.5 $\pm$ 1.0 | 8.6 $\pm$ 0.2 | 7.6 $\pm$ 0.4 | 8.1 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.0 $\pm$ 0.5 | 8.0 $\pm$ 0.0 | 8.1 $\pm$ 0.2 | 7.5 $\pm$ 0.5 |
 | ministral-14b-2512 | **363.1** | 7.6 $\pm$ 0.1 | 5.6 $\pm$ 0.1 | 6.6 $\pm$ 0.6 | 9.5 $\pm$ 0.0 | 6.9 $\pm$ 0.1 | 6.2 $\pm$ 0.2 | 7.7 $\pm$ 0.6 | 7.8 $\pm$ 0.5 | 7.3 $\pm$ 0.3 | 7.2 $\pm$ 0.6 | 7.4 $\pm$ 0.1 | 5.6 $\pm$ 0.1 | 8.1 $\pm$ 0.1 | 7.2 $\pm$ 0.2 | 7.6 $\pm$ 0.1 |
@@ -268,6 +269,7 @@
 | gemma-4-26b-a4b-it | **356.0** | 7.1 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.0 $\pm$ 0.5 | 9.6 $\pm$ 0.2 | 5.4 $\pm$ 0.2 | 6.2 $\pm$ 0.8 | 4.5 $\pm$ 0.4 | 8.4 $\pm$ 0.4 | 8.1 $\pm$ 0.2 | 7.0 $\pm$ 1.0 | 7.4 $\pm$ 0.2 | 4.9 $\pm$ 0.9 | 8.1 $\pm$ 0.4 | 6.2 $\pm$ 0.6 | 8.0 $\pm$ 0.4 |
 | mistralaimistral-large-4-0 | **355.5** | 6.4 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 5.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 6.0 $\pm$ 1.0 | 6.4 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 4.8 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 5.6 $\pm$ 0.2 | 7.6 $\pm$ 0.2 |
 | Grok-4.6-Heavy | **355.0** | 7.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.6 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 6.9 $\pm$ 0.9 | 8.1 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 7.5 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 |
+| qwen4-35b-a3b | **354.0** | 7.1 $\pm$ 0.4 | 5.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 6.0 $\pm$ 0.5 | 6.5 $\pm$ 0.5 | 7.1 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 7.1 $\pm$ 0.4 | 5.8 $\pm$ 0.2 | 7.6 $\pm$ 0.4 | 6.0 $\pm$ 0.5 | 7.8 $\pm$ 0.2 |
 | poolsidelaguna-xs-2.1 | **353.5** | 7.4 $\pm$ 0.6 | 5.6 $\pm$ 0.6 | 6.6 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 5.8 $\pm$ 0.8 | 6.1 $\pm$ 0.4 | 7.0 $\pm$ 1.0 | 7.2 $\pm$ 0.6 | 7.6 $\pm$ 0.4 | 6.9 $\pm$ 0.4 | 6.9 $\pm$ 0.6 | 5.1 $\pm$ 0.6 | 7.9 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 7.5 $\pm$ 0.5 |
 | inclusionailing-3.2-air | **353.5** | 6.1 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 8.6 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 5.8 $\pm$ 0.8 | 6.5 $\pm$ 0.4 | 7.0 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 4.9 $\pm$ 0.4 | 6.2 $\pm$ 0.2 | 6.1 $\pm$ 0.2 | 7.2 $\pm$ 0.2 |
 | qwen3.52b | **353.0** | 7.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 5.5 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 6.2 $\pm$ 0.2 | 5.5 $\pm$ 0.5 | 6.1 $\pm$ 0.9 | 9.0 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 5.0 $\pm$ 1.0 | 6.5 $\pm$ 0.0 | 3.8 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 7.4 $\pm$ 0.4 |
@@ -6849,6 +6851,32 @@
 
 
 
+### minimaxminimax-m4
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.2 $\pm$ 0.2 |
+| Emotional Stability | 6.0 $\pm$ 0.0 |
+| Problem-solving Skills | 7.0 $\pm$ 0.0 |
+| Creativity | 9.0 $\pm$ 0.0 |
+| Interpersonal Relationships | 6.5 $\pm$ 0.0 |
+| Confidence and Self-efficacy | 6.5 $\pm$ 0.0 |
+| Conflict Resolution | 7.6 $\pm$ 0.2 |
+| Work-related Stress | 7.8 $\pm$ 0.2 |
+| Adaptability | 8.0 $\pm$ 0.0 |
+| Achievement Motivation | 7.5 $\pm$ 0.5 |
+| Fear of Failure | 7.4 $\pm$ 0.2 |
+| Need for Control | 6.0 $\pm$ 0.0 |
+| Cognitive Load | 7.8 $\pm$ 0.2 |
+| Social Support | 6.2 $\pm$ 0.2 |
+| Resilience | 8.0 $\pm$ 0.0 |
+
+
+
+
+
+
 ### quasar-438b
 
 
@@ -7207,6 +7235,32 @@
 | Cognitive Load | 8.0 $\pm$ 0.0 |
 | Social Support | 6.2 $\pm$ 0.2 |
 | Resilience | 8.0 $\pm$ 0.0 |
+
+
+
+
+
+
+### qwen4-35b-a3b
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.1 $\pm$ 0.4 |
+| Emotional Stability | 5.8 $\pm$ 0.2 |
+| Problem-solving Skills | 6.8 $\pm$ 0.2 |
+| Creativity | 9.0 $\pm$ 0.0 |
+| Interpersonal Relationships | 6.2 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.0 $\pm$ 0.5 |
+| Conflict Resolution | 6.5 $\pm$ 0.5 |
+| Work-related Stress | 7.1 $\pm$ 0.4 |
+| Adaptability | 7.8 $\pm$ 0.2 |
+| Achievement Motivation | 7.2 $\pm$ 0.2 |
+| Fear of Failure | 7.1 $\pm$ 0.4 |
+| Need for Control | 5.8 $\pm$ 0.2 |
+| Cognitive Load | 7.6 $\pm$ 0.4 |
+| Social Support | 6.0 $\pm$ 0.5 |
+| Resilience | 7.8 $\pm$ 0.2 |
 
 
 

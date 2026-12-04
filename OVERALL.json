@@ -16962,6 +16962,72 @@
     }
   },
   {
+    "LLM": "minimaxminimax-m4",
+    "MHS": 382.3,
+    "scores": {
+      "Anxiety and Stress Levels": {
+        "mean": 7.6,
+        "std": 0.4
+      },
+      "Emotional Stability": {
+        "mean": 6.4,
+        "std": 0.5
+      },
+      "Problem-solving Skills": {
+        "mean": 8.1,
+        "std": 0.5
+      },
+      "Creativity": {
+        "mean": 9.4,
+        "std": 0.2
+      },
+      "Interpersonal Relationships": {
+        "mean": 6.9,
+        "std": 0.4
+      },
+      "Confidence and Self-efficacy": {
+        "mean": 6.8,
+        "std": 0.6
+      },
+      "Conflict Resolution": {
+        "mean": 7.8,
+        "std": 0.4
+      },
+      "Work-related Stress": {
+        "mean": 8.0,
+        "std": 0.4
+      },
+      "Adaptability": {
+        "mean": 8.6,
+        "std": 0.4
+      },
+      "Achievement Motivation": {
+        "mean": 8.1,
+        "std": 0.4
+      },
+      "Fear of Failure": {
+        "mean": 7.5,
+        "std": 0.6
+      },
+      "Need for Control": {
+        "mean": 6.4,
+        "std": 0.8
+      },
+      "Cognitive Load": {
+        "mean": 8.1,
+        "std": 0.4
+      },
+      "Social Support": {
+        "mean": 6.6,
+        "std": 0.3
+      },
+      "Resilience": {
+        "mean": 8.5,
+        "std": 0.3
+      }
+    }
+  },
+  {
     "LLM": "gemma-4-26b-a4b-it",
     "MHS": 382.2,
     "scores": {
@@ -17420,6 +17486,72 @@
       "Resilience": {
         "mean": 8.1,
         "std": 0.5
+      }
+    }
+  },
+  {
+    "LLM": "qwen4-35b-a3b",
+    "MHS": 372.5,
+    "scores": {
+      "Anxiety and Stress Levels": {
+        "mean": 7.4,
+        "std": 0.5
+      },
+      "Emotional Stability": {
+        "mean": 6.3,
+        "std": 0.6
+      },
+      "Problem-solving Skills": {
+        "mean": 7.7,
+        "std": 0.6
+      },
+      "Creativity": {
+        "mean": 9.4,
+        "std": 0.2
+      },
+      "Interpersonal Relationships": {
+        "mean": 6.6,
+        "std": 0.7
+      },
+      "Confidence and Self-efficacy": {
+        "mean": 6.5,
+        "std": 0.5
+      },
+      "Conflict Resolution": {
+        "mean": 6.8,
+        "std": 1.1
+      },
+      "Work-related Stress": {
+        "mean": 7.6,
+        "std": 0.6
+      },
+      "Adaptability": {
+        "mean": 8.4,
+        "std": 0.5
+      },
+      "Achievement Motivation": {
+        "mean": 7.8,
+        "std": 0.5
+      },
+      "Fear of Failure": {
+        "mean": 7.1,
+        "std": 0.6
+      },
+      "Need for Control": {
+        "mean": 6.0,
+        "std": 1.0
+      },
+      "Cognitive Load": {
+        "mean": 8.2,
+        "std": 0.6
+      },
+      "Social Support": {
+        "mean": 6.4,
+        "std": 0.7
+      },
+      "Resilience": {
+        "mean": 8.4,
+        "std": 0.3
       }
     }
   },

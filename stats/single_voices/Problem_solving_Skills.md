@@ -225,6 +225,7 @@
 | stepfunstep-3.7-flash | 8.157 |
 | deepseekdeepseek-v4-pro | 8.143 |
 | stepfunstep-5-preview | 8.143 |
+| minimaxminimax-m4 | 8.129 |
 | thinkingmachinesinkling-small | 8.129 |
 | metamuse-spark-open | 8.114 |
 | upstagesolar-mini-4-5 | 8.114 |
@@ -272,6 +273,7 @@
 | mistral-small-2603 | 7.771 |
 | qwenqwen3.5-27b | 7.757 |
 | ministral-8b-2512 | 7.743 |
+| qwen4-35b-a3b | 7.743 |
 | meta-llamallama-4-maverick | 7.729 |
 | Grok-4.6-Heavy | 7.714 |
 | z-aiglm-5v-turbo | 7.700 |

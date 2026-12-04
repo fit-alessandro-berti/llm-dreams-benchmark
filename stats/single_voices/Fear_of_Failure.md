@@ -32,6 +32,7 @@
 | googlegemini-4-argon | 7.614 |
 | grok-build-0.1 | 7.500 |
 | googlegemini-4-carbon | 7.471 |
+| minimaxminimax-m4 | 7.471 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 7.443 |
 | llama27b | 7.429 |
 | ministral-14b-2512 | 7.429 |
@@ -52,6 +53,7 @@
 | gemini-3.5-flash-lite | 7.143 |
 | gpt-4o-mini-2024-11-05 | 7.114 |
 | GPT-5.6-Sol-Pro-20260825 | 7.114 |
+| qwen4-35b-a3b | 7.114 |
 | poolsidelaguna-xs-2.1 | 7.114 |
 | qwen3.50.8b | 7.100 |
 | aion-labsaion-3.5 | 7.086 |

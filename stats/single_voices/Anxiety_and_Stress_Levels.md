@@ -37,6 +37,7 @@
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 7.657 |
 | grok-build-0.1 | 7.657 |
 | claude-3-opus-20240229 | 7.629 |
+| minimaxminimax-m4 | 7.614 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 7.557 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 7.557 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.500 |
@@ -46,6 +47,7 @@
 | gpt-5.2-pro-2025-12-11 | 7.429 |
 | claude-fable-5-1-high | 7.429 |
 | z-aiglm-5.4 | 7.429 |
+| qwen4-35b-a3b | 7.429 |
 | grok-4.20-experimental-beta-0304-non-reasoning | 7.400 |
 | z-aiglm-5 | 7.400 |
 | minimaxminimax-m3.1-flash | 7.386 |

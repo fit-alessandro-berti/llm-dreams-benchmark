@@ -212,6 +212,7 @@
 | chatgpt-4o-latest-2024-11-20 | 7.829 |
 | xiaomimimo-v2.6-flash | 7.829 |
 | ministral-14b-2512 | 7.786 |
+| minimaxminimax-m4 | 7.771 |
 | gpt-5.6-sol-XHIGH | 7.757 |
 | qwenqwen3.5-35b-a3b | 7.757 |
 | qwenqwen3.7-plus | 7.743 |
@@ -256,6 +257,7 @@
 | gemma4e4b | 6.914 |
 | qwen3.52b | 6.914 |
 | llama213b | 6.843 |
+| qwen4-35b-a3b | 6.829 |
 | claude-opus-4-7 | 6.757 |
 | claude-3-5-sonnet-20241022 | 6.743 |
 | smollm21.7b-instruct-q6_K | 6.729 |

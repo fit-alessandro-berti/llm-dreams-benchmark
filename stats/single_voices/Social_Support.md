@@ -271,6 +271,7 @@
 | claude-opus-4-8 | 6.629 |
 | qwenqwen3.5-397b-a17b | 6.600 |
 | ministral-8b-2512 | 6.600 |
+| minimaxminimax-m4 | 6.586 |
 | quasar-438b | 6.514 |
 | Grok-4.6-Heavy | 6.500 |
 | anthropicclaude-sonnet-4.5 | 6.500 |
@@ -278,6 +279,7 @@
 | claude-opus-4-7 | 6.500 |
 | ministral-3b-2512 | 6.471 |
 | googlegemini-4-hydrogen | 6.414 |
+| qwen4-35b-a3b | 6.386 |
 | llama27b | 6.257 |
 | googlegemini-3.1-flash-lite-preview | 6.243 |
 | gemini-2.5-pro-exp-03-25 | 6.243 |

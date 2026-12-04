@@ -34,12 +34,14 @@
 | poolsidelaguna-xs-2.1 | 8.186 |
 | meta-llamallama-4-maverick | 8.171 |
 | ministral-14b-2512 | 8.157 |
+| qwen4-35b-a3b | 8.157 |
 | claude-opus-4-7 | 8.143 |
 | Grok-4.1-20251118 | 8.143 |
 | moonshotaikimi-k2.6 | 8.143 |
 | qwenqwen3.7-max | 8.114 |
 | gpt-5.2-pro-2025-12-11 | 8.086 |
 | minimaxminimax-m3.1-flash | 8.086 |
+| minimaxminimax-m4 | 8.086 |
 | stepfunstep-5-preview | 8.086 |
 | gemini-1.5-flash-8b | 8.071 |
 | allenaiolmo-3-7b-think | 8.057 |

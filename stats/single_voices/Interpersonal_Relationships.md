@@ -259,6 +259,7 @@
 | z-aiglm-5 | 6.914 |
 | z-aiglm-5.4 | 6.914 |
 | qwenqwen3.5-122b-a10b | 6.900 |
+| minimaxminimax-m4 | 6.886 |
 | qwenqwen3.5-35b-a3b | 6.843 |
 | aion-labsaion-3.5-mini | 6.829 |
 | deepseekdeepseek-v3.2-speciale | 6.800 |
@@ -267,6 +268,7 @@
 | z-aiglm-5.1 | 6.700 |
 | mistralaimistral-large-4-0 | 6.657 |
 | googlegemini-4-argon | 6.643 |
+| qwen4-35b-a3b | 6.571 |
 | qwen3.52b | 6.514 |
 | gemma4e2b | 6.514 |
 | meta-llamallama-4-maverick | 6.443 |

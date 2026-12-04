@@ -246,6 +246,7 @@
 | arcee-aitrinity-large-thinking | 8.500 |
 | anthropicclaude-opus-4.1 | 8.486 |
 | googlegemini-4-carbon | 8.471 |
+| minimaxminimax-m4 | 8.471 |
 | gpt-4o-mini-2024-11-05 | 8.457 |
 | upstagesolar-mini-4-5 | 8.457 |
 | z-aiglm-5.1 | 8.443 |
@@ -255,6 +256,7 @@
 | minimaxminimax-m3 | 8.414 |
 | tencenthy3-previewfree | 8.414 |
 | inclusionailing-3.2-air | 8.400 |
+| qwen4-35b-a3b | 8.386 |
 | anthropicclaude-sonnet-5 | 8.386 |
 | poolsidelaguna-xs.2free | 8.386 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 8.371 |

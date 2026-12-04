@@ -35,6 +35,7 @@
 | grok-4.20-multi-agent-experimental-beta-0304 | 8.086 |
 | ministral-3b-2512 | 8.086 |
 | googlegemini-4-neon | 8.071 |
+| minimaxminimax-m4 | 8.057 |
 | Grok-4.1-20251118 | 8.029 |
 | stealthox-alpha | 8.029 |
 | moonshotaikimi-k2.6 | 8.014 |
@@ -76,6 +77,7 @@
 | aion-labsaion-3.5 | 7.629 |
 | tencenthy4-flash | 7.629 |
 | minimaxminimax-m3.1-flash | 7.629 |
+| qwen4-35b-a3b | 7.614 |
 | qwenqwen3.7-max | 7.571 |
 | stepfunstep-5 | 7.571 |
 | arcee-aitrinity-large-thinking | 7.557 |

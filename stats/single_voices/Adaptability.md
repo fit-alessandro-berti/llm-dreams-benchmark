@@ -245,6 +245,7 @@
 | gemini-1.5-flash-8b | 8.571 |
 | allenaiolmo-3-7b-think | 8.571 |
 | claude-3-opus-20240229 | 8.571 |
+| minimaxminimax-m4 | 8.571 |
 | openaigpt-5.6-terra | 8.571 |
 | bytedance-seedseed-2.0-lite | 8.557 |
 | openaigpt-5.6-luna | 8.557 |
@@ -260,6 +261,7 @@
 | tencenthy3-previewfree | 8.443 |
 | gpt-4o-mini-2024-11-05 | 8.429 |
 | z-aiglm-5.4 | 8.414 |
+| qwen4-35b-a3b | 8.414 |
 | meta-llamaLlama-3.2-3B-Instruct | 8.400 |
 | gemma4e4b | 8.386 |
 | inclusionailing-3.2-air | 8.386 |

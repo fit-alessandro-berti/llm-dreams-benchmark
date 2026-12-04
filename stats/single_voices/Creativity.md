@@ -179,6 +179,7 @@
 | metamuse-spark-1.3 | 9.429 |
 | microsoftphi-4 | 9.429 |
 | minimaxminimax-m3 | 9.429 |
+| minimaxminimax-m4 | 9.429 |
 | poolsidelaguna-m.1free | 9.429 |
 | qwen2.5-14b-instruct | 9.429 |
 | xiaomimimo-v2.6-flash | 9.429 |
@@ -203,6 +204,7 @@
 | minimaxminimax-m3.1-flash | 9.400 |
 | openaigpt-5.3-chat | 9.400 |
 | openaigpt-5.6-luna | 9.400 |
+| qwen4-35b-a3b | 9.400 |
 | tencenthy3-previewfree | 9.400 |
 | z-aiglm-5.4 | 9.400 |
 | aion-labsaion-3.5-mini | 9.386 |

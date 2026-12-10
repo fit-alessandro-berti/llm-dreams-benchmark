@@ -279,6 +279,7 @@
 | Grok-3-beta-thinking-20250303 | 9.171 |
 | granite4micro-h | 9.157 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 9.157 |
+| metamuse-ember-1.1free | 9.157 |
 | metamuse-glimmer-30b | 9.129 |
 | qwen2.5-7b-instruct | 9.129 |
 | claude-3-opus-20240229 | 9.114 |

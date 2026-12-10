@@ -13,6 +13,7 @@
 | mistral-small-2603 | 8.100 |
 | gemini-3-pro-preview | 8.086 |
 | meta-llamallama-4-maverick | 8.014 |
+| metamuse-ember-1.1free | 8.014 |
 | z-aiglm-5.3-flash | 8.000 |
 | gemma4e4b | 7.986 |
 | googlegemini-4-neon | 7.886 |

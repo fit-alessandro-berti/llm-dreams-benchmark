@@ -40,6 +40,7 @@
 | moonshotaikimi-k2.6 | 8.143 |
 | qwenqwen3.7-max | 8.114 |
 | gpt-5.2-pro-2025-12-11 | 8.086 |
+| metamuse-ember-1.1free | 8.086 |
 | minimaxminimax-m3.1-flash | 8.086 |
 | minimaxminimax-m4 | 8.086 |
 | stepfunstep-5-preview | 8.086 |

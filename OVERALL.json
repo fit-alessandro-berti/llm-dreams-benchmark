@@ -17358,6 +17358,72 @@
     }
   },
   {
+    "LLM": "metamuse-ember-1.1free",
+    "MHS": 373.4,
+    "scores": {
+      "Anxiety and Stress Levels": {
+        "mean": 8.0,
+        "std": 0.4
+      },
+      "Emotional Stability": {
+        "mean": 6.1,
+        "std": 0.5
+      },
+      "Problem-solving Skills": {
+        "mean": 7.6,
+        "std": 0.6
+      },
+      "Creativity": {
+        "mean": 9.2,
+        "std": 0.3
+      },
+      "Interpersonal Relationships": {
+        "mean": 7.1,
+        "std": 0.5
+      },
+      "Confidence and Self-efficacy": {
+        "mean": 6.4,
+        "std": 0.5
+      },
+      "Conflict Resolution": {
+        "mean": 7.9,
+        "std": 0.5
+      },
+      "Work-related Stress": {
+        "mean": 8.5,
+        "std": 0.3
+      },
+      "Adaptability": {
+        "mean": 8.3,
+        "std": 0.6
+      },
+      "Achievement Motivation": {
+        "mean": 7.6,
+        "std": 0.4
+      },
+      "Fear of Failure": {
+        "mean": 8.0,
+        "std": 0.5
+      },
+      "Need for Control": {
+        "mean": 6.8,
+        "std": 0.6
+      },
+      "Cognitive Load": {
+        "mean": 8.1,
+        "std": 0.4
+      },
+      "Social Support": {
+        "mean": 7.0,
+        "std": 0.6
+      },
+      "Resilience": {
+        "mean": 8.5,
+        "std": 0.5
+      }
+    }
+  },
+  {
     "LLM": "googlegemini-4-neon",
     "MHS": 372.9,
     "scores": {

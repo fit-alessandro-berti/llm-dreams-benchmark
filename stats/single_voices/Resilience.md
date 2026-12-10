@@ -238,6 +238,7 @@
 | claude-fable-5-1-high | 8.557 |
 | deepseekdeepseek-v3.2-speciale | 8.557 |
 | llama213b | 8.557 |
+| metamuse-ember-1.1free | 8.557 |
 | ibmgranite41b-h | 8.557 |
 | claude-3-opus-20240229 | 8.529 |
 | openaigpt-5.3-chat | 8.529 |

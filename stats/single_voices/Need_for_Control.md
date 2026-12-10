@@ -22,6 +22,7 @@
 | nvidianemotron-3-ultra-550b-a55bfree | 6.814 |
 | granite4micro | 6.814 |
 | Liquid-LFM2.5-350M | 6.771 |
+| metamuse-ember-1.1free | 6.771 |
 | nousresearchhermes-4-70b | 6.729 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 6.671 |
 | gpt-4o-mini-2024-11-05 | 6.657 |

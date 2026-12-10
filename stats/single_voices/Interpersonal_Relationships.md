@@ -240,6 +240,7 @@
 | minimaxminimax-m3.1-flash | 7.129 |
 | grok-4.20-multi-agent-experimental-beta-0304 | 7.100 |
 | ibmgranite41b-h | 7.100 |
+| metamuse-ember-1.1free | 7.086 |
 | openaigpt-5.6-terra | 7.086 |
 | qwenqwen3.8-27b | 7.086 |
 | stealthox-alpha | 7.029 |

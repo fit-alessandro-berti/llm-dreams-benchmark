@@ -264,6 +264,7 @@
 | aion-labsaion-3.5 | **360.5** | 7.2 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 7.6 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 5.8 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 6.8 $\pm$ 0.2 | 8.0 $\pm$ 0.0 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | **358.5** | 7.5 $\pm$ 0.0 | 5.4 $\pm$ 0.2 | 7.0 $\pm$ 0.5 | 9.2 $\pm$ 0.2 | 6.8 $\pm$ 0.2 | 6.5 $\pm$ 0.0 | 5.9 $\pm$ 0.2 | 7.9 $\pm$ 0.6 | 7.0 $\pm$ 0.0 | 8.0 $\pm$ 0.0 | 7.0 $\pm$ 0.0 | 6.1 $\pm$ 0.4 | 8.2 $\pm$ 0.2 | 7.4 $\pm$ 0.2 | 7.5 $\pm$ 0.0 |
 | googlegemini-4-argon | **358.0** | 7.2 $\pm$ 0.2 | 5.5 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 8.9 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 6.5 $\pm$ 0.0 | 7.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 7.9 $\pm$ 0.2 | 7.4 $\pm$ 0.4 | 7.5 $\pm$ 0.4 | 6.5 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.9 $\pm$ 0.2 |
+| metamuse-ember-1.1free | **357.5** | 7.5 $\pm$ 0.0 | 5.8 $\pm$ 0.2 | 7.0 $\pm$ 0.0 | 8.6 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.4 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.5 $\pm$ 0.0 | 7.1 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.5 $\pm$ 0.0 | 7.6 $\pm$ 0.2 | 6.5 $\pm$ 0.0 | 8.0 $\pm$ 0.0 |
 | googlegemini-4-carbon | **357.5** | 7.0 $\pm$ 0.0 | 5.8 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 9.0 $\pm$ 0.0 | 6.1 $\pm$ 0.2 | 6.2 $\pm$ 0.2 | 6.0 $\pm$ 0.5 | 7.6 $\pm$ 0.2 | 8.1 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 5.6 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 |
 | claude-opus-4-8 | **356.1** | 6.7 $\pm$ 0.8 | 6.3 $\pm$ 0.8 | 6.0 $\pm$ 0.4 | 9.2 $\pm$ 0.2 | 6.6 $\pm$ 0.6 | 6.0 $\pm$ 1.1 | 5.4 $\pm$ 0.3 | 6.6 $\pm$ 1.1 | 7.8 $\pm$ 0.6 | 5.9 $\pm$ 0.3 | 6.8 $\pm$ 0.5 | 4.8 $\pm$ 0.7 | 7.6 $\pm$ 0.5 | 7.2 $\pm$ 0.8 | 7.6 $\pm$ 0.9 |
 | gemma-4-26b-a4b-it | **356.0** | 7.1 $\pm$ 0.2 | 6.0 $\pm$ 0.0 | 7.0 $\pm$ 0.5 | 9.6 $\pm$ 0.2 | 5.4 $\pm$ 0.2 | 6.2 $\pm$ 0.8 | 4.5 $\pm$ 0.4 | 8.4 $\pm$ 0.4 | 8.1 $\pm$ 0.2 | 7.0 $\pm$ 1.0 | 7.4 $\pm$ 0.2 | 4.9 $\pm$ 0.9 | 8.1 $\pm$ 0.4 | 6.2 $\pm$ 0.6 | 8.0 $\pm$ 0.4 |
@@ -7105,6 +7106,32 @@
 | Cognitive Load | 7.2 $\pm$ 0.2 |
 | Social Support | 6.0 $\pm$ 0.0 |
 | Resilience | 7.9 $\pm$ 0.2 |
+
+
+
+
+
+
+### metamuse-ember-1.1free
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.5 $\pm$ 0.0 |
+| Emotional Stability | 5.8 $\pm$ 0.2 |
+| Problem-solving Skills | 7.0 $\pm$ 0.0 |
+| Creativity | 8.6 $\pm$ 0.2 |
+| Interpersonal Relationships | 6.9 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.0 $\pm$ 0.0 |
+| Conflict Resolution | 7.4 $\pm$ 0.2 |
+| Work-related Stress | 8.0 $\pm$ 0.0 |
+| Adaptability | 7.5 $\pm$ 0.0 |
+| Achievement Motivation | 7.1 $\pm$ 0.2 |
+| Fear of Failure | 7.8 $\pm$ 0.2 |
+| Need for Control | 6.5 $\pm$ 0.0 |
+| Cognitive Load | 7.6 $\pm$ 0.2 |
+| Social Support | 6.5 $\pm$ 0.0 |
+| Resilience | 8.0 $\pm$ 0.0 |
 
 
 

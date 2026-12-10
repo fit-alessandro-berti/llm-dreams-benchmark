@@ -252,6 +252,7 @@
 | ministral-14b-2512 | 7.029 |
 | gemini-3.5-flash | 7.014 |
 | qwenqwen4-max | 7.014 |
+| metamuse-ember-1.1free | 6.986 |
 | gpt-5.2-pro-2025-12-11 | 6.986 |
 | openaigpt-5.3-chat | 6.986 |
 | z-aiglm-5 | 6.986 |

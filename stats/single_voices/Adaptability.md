@@ -267,6 +267,7 @@
 | inclusionailing-3.2-air | 8.386 |
 | phi2.7b | 8.343 |
 | z-aiglm-5.3-flash | 8.329 |
+| metamuse-ember-1.1free | 8.314 |
 | claude-opus-4-7 | 8.300 |
 | meta-llamallama-4-scout | 8.286 |
 | claude-opus-4-8 | 8.271 |

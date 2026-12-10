@@ -10,6 +10,7 @@
 | Grok-4.6-Heavy | 8.543 |
 | mistral-small-2603 | 8.529 |
 | gemma4e2b | 8.529 |
+| metamuse-ember-1.1free | 8.486 |
 | tencenthy3-previewfree | 8.457 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 8.414 |
 | mistral-large-2512 | 8.386 |

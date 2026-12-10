@@ -272,6 +272,7 @@
 | ministral-8b-2512 | 6.643 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 6.571 |
 | qwen4-35b-a3b | 6.500 |
+| metamuse-ember-1.1free | 6.414 |
 | gemma4e4b | 6.386 |
 | gemini-3-pro-preview | 6.343 |
 | Grok-4.6-Heavy | 6.329 |

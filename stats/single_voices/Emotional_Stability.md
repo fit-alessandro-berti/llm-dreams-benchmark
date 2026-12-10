@@ -267,6 +267,7 @@
 | claude-3-opus-20240229 | 6.143 |
 | tencenthy3-previewfree | 6.143 |
 | meta-llamaLlama-3.3-70B-Instruct | 6.129 |
+| metamuse-ember-1.1free | 6.129 |
 | poolsidelaguna-xs-2.1 | 6.114 |
 | googlegemini-4-argon | 6.043 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 6.043 |

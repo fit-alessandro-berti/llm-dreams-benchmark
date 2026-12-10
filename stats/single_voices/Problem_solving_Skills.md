@@ -281,6 +281,7 @@
 | z-aiglm-5.3-flash | 7.700 |
 | claude-opus-4-7 | 7.686 |
 | qwenqwen4-max | 7.657 |
+| metamuse-ember-1.1free | 7.643 |
 | nvidianemotron-3-ultra-550b-a55bfree | 7.643 |
 | googlegemini-4-hydrogen | 7.600 |
 | aion-labsaion-3.5-mini | 7.586 |

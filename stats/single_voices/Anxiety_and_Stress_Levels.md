@@ -16,6 +16,7 @@
 | ministral-3b-2512 | 8.086 |
 | Grok-4.6-Heavy | 8.071 |
 | gemini-3-pro-preview | 8.057 |
+| metamuse-ember-1.1free | 8.029 |
 | llama27b | 7.914 |
 | z-aiglm-5.3-flash | 7.914 |
 | googlegemini-4-argon | 7.871 |

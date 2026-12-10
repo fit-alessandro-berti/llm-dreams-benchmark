@@ -249,6 +249,7 @@
 | anthropicclaude-haiku-5.5 | 7.657 |
 | gpt-5.2-pro-2025-12-11 | 7.643 |
 | minimaxminimax-m3 | 7.643 |
+| metamuse-ember-1.1free | 7.614 |
 | gpt-5.6-sol-XHIGH | 7.600 |
 | ministral-3b-2512 | 7.600 |
 | thinkingmachinesinkling-small | 7.600 |

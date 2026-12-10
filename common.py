@@ -4,7 +4,7 @@ from pathlib import Path
 from file_utils import read_file_with_fallback
 
 
-ANSWERING_MODEL_NAME = "qwen4-35b-a3b"
+ANSWERING_MODEL_NAME = "meta/muse-ember-1.1:free"
 EVALUATING_MODEL_NAME = "gpt-6-astra"
 
 

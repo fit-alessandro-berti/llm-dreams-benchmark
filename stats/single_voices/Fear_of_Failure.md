@@ -73,6 +73,7 @@
 | arcee-aitrinity-large-thinking | 6.800 |
 | openaigpt-5.4 | 6.786 |
 | openaigpt-5.6-luna | 6.771 |
+| openaigpt-6.3-astra | 6.771 |
 | stepfunstep-5-preview | 6.771 |
 | openaigpt-5.4-nano | 6.771 |
 | ibmgranite41b-h | 6.757 |

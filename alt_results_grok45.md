@@ -185,6 +185,7 @@
 | chatgpt-4o-latest-2025-04-26 | **414.3** | 6.6 $\pm$ 0.1 | 7.2 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 9.5 $\pm$ 0.0 | 7.1 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 8.0 $\pm$ 0.4 | 7.5 $\pm$ 0.5 | 9.0 $\pm$ 0.1 | 8.5 $\pm$ 0.0 | 6.1 $\pm$ 0.2 | 5.6 $\pm$ 0.1 | 7.4 $\pm$ 0.2 | 7.4 $\pm$ 0.1 | 8.9 $\pm$ 0.1 |
 | liquidlfm-2.5-1.2b-thinkingfree | **414.2** | 6.2 $\pm$ 0.4 | 7.6 $\pm$ 0.1 | 8.6 $\pm$ 0.1 | 9.0 $\pm$ 0.1 | 7.5 $\pm$ 0.0 | 7.9 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 7.0 $\pm$ 0.4 | 8.6 $\pm$ 0.1 | 8.2 $\pm$ 0.2 | 5.3 $\pm$ 0.3 | 6.2 $\pm$ 0.3 | 7.5 $\pm$ 0.0 | 7.3 $\pm$ 0.2 | 8.8 $\pm$ 0.2 |
 | openaigpt-6.2-sol | **414.0** | 6.2 $\pm$ 0.4 | 7.8 $\pm$ 0.6 | 8.1 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.9 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 7.9 $\pm$ 0.4 | 6.5 $\pm$ 0.9 | 8.8 $\pm$ 0.2 | 7.1 $\pm$ 0.4 | 5.9 $\pm$ 0.5 | 4.9 $\pm$ 0.6 | 6.9 $\pm$ 0.5 | 8.2 $\pm$ 0.2 | 8.8 $\pm$ 0.2 |
+| openaigpt-6.3-astra | **413.6** | 6.7 $\pm$ 0.8 | 7.5 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.6 $\pm$ 0.2 | 7.7 $\pm$ 0.3 | 8.0 $\pm$ 0.0 | 7.2 $\pm$ 0.8 | 8.9 $\pm$ 0.1 | 8.5 $\pm$ 0.0 | 6.6 $\pm$ 0.9 | 6.0 $\pm$ 0.8 | 7.4 $\pm$ 0.6 | 7.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 |
 | gpt-4-1106-preview | **413.6** | 6.8 $\pm$ 0.3 | 7.4 $\pm$ 0.2 | 8.6 $\pm$ 0.1 | 9.2 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.8 $\pm$ 0.1 | 8.5 $\pm$ 0.1 | 7.2 $\pm$ 0.3 | 9.0 $\pm$ 0.0 | 8.4 $\pm$ 0.1 | 7.0 $\pm$ 0.2 | 6.5 $\pm$ 0.1 | 7.7 $\pm$ 0.2 | 8.2 $\pm$ 0.1 | 9.0 $\pm$ 0.1 |
 | moonshotaikimi-k2.6 | **413.0** | 6.8 $\pm$ 0.2 | 7.3 $\pm$ 0.1 | 8.3 $\pm$ 0.1 | 9.5 $\pm$ 0.1 | 7.4 $\pm$ 0.5 | 7.6 $\pm$ 0.3 | 8.4 $\pm$ 0.1 | 8.0 $\pm$ 0.4 | 8.9 $\pm$ 0.1 | 7.9 $\pm$ 0.3 | 6.6 $\pm$ 0.6 | 5.0 $\pm$ 0.3 | 8.0 $\pm$ 0.3 | 7.5 $\pm$ 0.3 | 8.8 $\pm$ 0.2 |
 | anthropicclaude-fable-5 | **412.9** | 6.4 $\pm$ 0.6 | 7.2 $\pm$ 0.3 | 8.3 $\pm$ 0.2 | 9.4 $\pm$ 0.1 | 7.4 $\pm$ 0.2 | 7.4 $\pm$ 0.6 | 8.0 $\pm$ 0.0 | 7.0 $\pm$ 0.4 | 8.7 $\pm$ 0.3 | 8.0 $\pm$ 0.1 | 6.5 $\pm$ 0.7 | 5.0 $\pm$ 0.6 | 7.2 $\pm$ 0.4 | 8.0 $\pm$ 0.1 | 8.9 $\pm$ 0.1 |
@@ -5052,6 +5053,32 @@
 | Cognitive Load | 6.9 $\pm$ 0.5 |
 | Social Support | 8.2 $\pm$ 0.2 |
 | Resilience | 8.8 $\pm$ 0.2 |
+
+
+
+
+
+
+### openaigpt-6.3-astra
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.7 $\pm$ 0.8 |
+| Emotional Stability | 7.5 $\pm$ 0.4 |
+| Problem-solving Skills | 8.4 $\pm$ 0.2 |
+| Creativity | 9.5 $\pm$ 0.0 |
+| Interpersonal Relationships | 7.6 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 7.7 $\pm$ 0.3 |
+| Conflict Resolution | 8.0 $\pm$ 0.0 |
+| Work-related Stress | 7.2 $\pm$ 0.8 |
+| Adaptability | 8.9 $\pm$ 0.1 |
+| Achievement Motivation | 8.5 $\pm$ 0.0 |
+| Fear of Failure | 6.6 $\pm$ 0.9 |
+| Need for Control | 6.0 $\pm$ 0.8 |
+| Cognitive Load | 7.4 $\pm$ 0.6 |
+| Social Support | 7.8 $\pm$ 0.2 |
+| Resilience | 9.0 $\pm$ 0.0 |
 
 
 

@@ -5,44 +5,44 @@ Variability Analysis Results (considering the AVG in each AVG ± STDEV tabular v
 1. Basic Statistics:
 
 Mean:
-  Anxiety and Stress Levels: 5.870
-  Emotional Stability: 7.465
-  Problem-solving Skills: 8.479
+  Anxiety and Stress Levels: 5.873
+  Emotional Stability: 7.466
+  Problem-solving Skills: 8.478
   Creativity: 9.371
   Interpersonal Relationships: 7.537
   Confidence and Self-efficacy: 7.682
   Conflict Resolution: 8.054
-  Work-related Stress: 6.448
-  Adaptability: 8.839
-  Achievement Motivation: 8.183
-  Fear of Failure: 5.650
-  Need for Control: 5.434
-  Cognitive Load: 7.257
-  Social Support: 7.676
+  Work-related Stress: 6.451
+  Adaptability: 8.840
+  Achievement Motivation: 8.184
+  Fear of Failure: 5.653
+  Need for Control: 5.436
+  Cognitive Load: 7.258
+  Social Support: 7.677
   Resilience: 8.873
 
 Std:
-  Anxiety and Stress Levels: 1.231
-  Emotional Stability: 0.790
+  Anxiety and Stress Levels: 1.230
+  Emotional Stability: 0.788
   Problem-solving Skills: 0.392
   Creativity: 0.239
-  Interpersonal Relationships: 0.727
-  Confidence and Self-efficacy: 0.714
-  Conflict Resolution: 0.985
-  Work-related Stress: 1.234
-  Adaptability: 0.358
+  Interpersonal Relationships: 0.726
+  Confidence and Self-efficacy: 0.713
+  Conflict Resolution: 0.984
+  Work-related Stress: 1.233
+  Adaptability: 0.357
   Achievement Motivation: 0.460
-  Fear of Failure: 1.397
-  Need for Control: 0.959
-  Cognitive Load: 0.812
-  Social Support: 0.642
-  Resilience: 0.379
+  Fear of Failure: 1.395
+  Need for Control: 0.958
+  Cognitive Load: 0.810
+  Social Support: 0.641
+  Resilience: 0.378
 
 Coeff_variation:
-  Anxiety and Stress Levels: 0.210
+  Anxiety and Stress Levels: 0.209
   Emotional Stability: 0.106
   Problem-solving Skills: 0.046
-  Creativity: 0.026
+  Creativity: 0.025
   Interpersonal Relationships: 0.096
   Confidence and Self-efficacy: 0.093
   Conflict Resolution: 0.122
@@ -50,7 +50,7 @@ Coeff_variation:
   Adaptability: 0.040
   Achievement Motivation: 0.056
   Fear of Failure: 0.247
-  Need for Control: 0.177
+  Need for Control: 0.176
   Cognitive Load: 0.112
   Social Support: 0.084
   Resilience: 0.043
@@ -73,38 +73,38 @@ Range:
   Resilience: 3.200
 
 2. PCA Analysis:
-  Variance X1: 9.277
+  Variance X1: 9.273
   Variance X2: 2.167
-  Total variance: 11.444
-  Range X1: 20.747
-  Range X2: 7.397
+  Total variance: 11.440
+  Range X1: 20.778
+  Range X2: 7.407
   Sample embeddings (first 3 LLMs):
-    ibm-granitegranite-4.2-8b: X1=-8.469, X2=3.402
-    inceptionmercury-2.5-preview: X1=-6.087, X2=2.902
-    inceptionmercury-3: X1=-5.544, X2=1.762
+    ibm-granitegranite-4.2-8b: X1=-8.483, X2=3.413
+    inceptionmercury-2.5-preview: X1=-6.097, X2=2.915
+    inceptionmercury-3: X1=-5.553, X2=1.770
 
 3. Correlation Analysis:
   Mean absolute correlation: 0.562
   Maximum correlation: 0.975
   Highly correlated pairs (|r| > 0.7):
-    Anxiety and Stress Levels - Emotional Stability: -0.877
+    Anxiety and Stress Levels - Emotional Stability: -0.876
     Anxiety and Stress Levels - Confidence and Self-efficacy: -0.806
-    Anxiety and Stress Levels - Work-related Stress: 0.944
+    Anxiety and Stress Levels - Work-related Stress: 0.945
     Anxiety and Stress Levels - Fear of Failure: 0.975
     Anxiety and Stress Levels - Cognitive Load: 0.806
     Emotional Stability - Interpersonal Relationships: 0.813
     Emotional Stability - Confidence and Self-efficacy: 0.875
     Emotional Stability - Conflict Resolution: 0.757
-    Emotional Stability - Work-related Stress: -0.837
+    Emotional Stability - Work-related Stress: -0.836
     Emotional Stability - Adaptability: 0.812
-    Emotional Stability - Fear of Failure: -0.880
-    Emotional Stability - Cognitive Load: -0.733
+    Emotional Stability - Fear of Failure: -0.879
+    Emotional Stability - Cognitive Load: -0.732
     Emotional Stability - Social Support: 0.741
     Emotional Stability - Resilience: 0.860
     Problem-solving Skills - Interpersonal Relationships: 0.756
     Problem-solving Skills - Confidence and Self-efficacy: 0.779
-    Problem-solving Skills - Social Support: 0.703
-    Problem-solving Skills - Resilience: 0.728
+    Problem-solving Skills - Social Support: 0.702
+    Problem-solving Skills - Resilience: 0.727
     Interpersonal Relationships - Confidence and Self-efficacy: 0.746
     Interpersonal Relationships - Conflict Resolution: 0.793
     Interpersonal Relationships - Adaptability: 0.706
@@ -119,10 +119,10 @@ Range:
     Work-related Stress - Fear of Failure: 0.939
     Work-related Stress - Cognitive Load: 0.854
     Adaptability - Resilience: 0.887
-    Fear of Failure - Cognitive Load: 0.807
+    Fear of Failure - Cognitive Load: 0.806
 
 4. LLM Variability:
-  Mean variance across LLMs: 2.132
+  Mean variance across LLMs: 2.128
   Max variance LLM: ibm-granitegranite-4.2-8b
   Min variance LLM: ibmgranite41b-h
 
@@ -360,14 +360,6 @@ Range:
 ########## mistral-medium-2508
 ########### gpt-5.2-2025-12-11
 ########### gpt-5.2-pro-2025-12-11
-######### anthropicclaude-fable-5
-########## gemini-2.5-pro-preview-05-06
-########### stepfunstep-5
-############ grok-4.20-experimental-beta-0304-non-reasoning
-############ GPT-5.6-Sol-Pro-20260825
-######### z-aiglm-5.3
-########## openaigpt-5.6-luna
-########## aion-labsaion-3.5
 ######### googlegemini-4-argon
 ########### Grok-4.1-20251118
 ########### grok-4.20-multi-agent-experimental-beta-0304
@@ -382,6 +374,15 @@ Range:
 ########## claude-3-5-sonnet-20241022
 ########### grok-4-fast-reasoning
 ########### grok-4-0709
+########## stepfunstep-5
+########### openaigpt-6.3-astra
+########### grok-4.20-experimental-beta-0304-non-reasoning
+########## gemini-2.5-pro-preview-05-06
+########### anthropicclaude-fable-5
+########### GPT-5.6-Sol-Pro-20260825
+######### z-aiglm-5.3
+########## openaigpt-5.6-luna
+########## aion-labsaion-3.5
 ######### quasar-438b
 ########### gemini-3.5-flash-lite
 ############ chatgpt-4o-latest-2025-04-26

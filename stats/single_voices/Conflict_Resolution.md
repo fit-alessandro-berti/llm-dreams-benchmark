@@ -211,6 +211,7 @@
 | upstagesolar-mini-4-5 | 7.900 |
 | Grok-3-beta-thinking-20250303 | 7.857 |
 | chatgpt-4o-latest-2024-11-20 | 7.829 |
+| openaigpt-6.3-astra | 7.829 |
 | xiaomimimo-v2.6-flash | 7.829 |
 | ministral-14b-2512 | 7.786 |
 | minimaxminimax-m4 | 7.771 |

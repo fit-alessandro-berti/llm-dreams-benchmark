@@ -246,6 +246,7 @@
 | grok-4-0709 | 7.086 |
 | gpt-5.6-sol-XHIGH | 7.086 |
 | grok-4-1-fast-non-reasoning | 7.071 |
+| openaigpt-6.3-astra | 7.057 |
 | gemini-3.6-flash | 7.057 |
 | grok-4.20-multi-agent-experimental-beta-0304 | 7.057 |
 | qwenqwen3.7-max | 7.043 |

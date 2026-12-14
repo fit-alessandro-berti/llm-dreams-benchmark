@@ -232,6 +232,7 @@
 | gpt-5.3-codex-spark-low | 9.357 |
 | ministral-14b-2512 | 9.357 |
 | o1-preview-2024-09-12 | 9.357 |
+| openaigpt-6.3-astra | 9.357 |
 | ai21jamba-mini-1.7 | 9.343 |
 | Grok-4.6-Heavy | 9.343 |
 | qwen3.52b | 9.343 |

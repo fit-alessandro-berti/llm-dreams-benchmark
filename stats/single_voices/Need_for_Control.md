@@ -65,6 +65,7 @@
 | googlegemini-4-neon | 6.229 |
 | nvidiaLlama-3.1-Nemotron-70B-Instruct | 6.214 |
 | arcee-aitrinity-large-thinking | 6.200 |
+| openaigpt-6.3-astra | 6.200 |
 | amazonnova-2-lite-v1 | 6.171 |
 | gpt-4-1106-preview | 6.157 |
 | GPT-5.6-Sol-Pro-20260825 | 6.157 |

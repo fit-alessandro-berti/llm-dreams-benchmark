@@ -252,6 +252,7 @@
 | prime-intellectintellect-3 | 8.557 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 8.529 |
 | meta-llamaLlama-3.3-70B-Instruct | 8.514 |
+| openaigpt-6.3-astra | 8.514 |
 | smollm21.7b-instruct-q6_K | 8.500 |
 | z-aiglm-5.1 | 8.500 |
 | grok-build-0.1 | 8.486 |

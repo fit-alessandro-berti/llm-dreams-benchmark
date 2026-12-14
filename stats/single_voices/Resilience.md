@@ -214,6 +214,7 @@
 | qwenqwen3.5-397b-a17b | 8.686 |
 | gemini-1.5-flash-8b | 8.671 |
 | openaigpt-5.6-luna | 8.671 |
+| openaigpt-6.3-astra | 8.671 |
 | z-aiglm-5 | 8.671 |
 | grok-build-0.1 | 8.657 |
 | gemma-3-27b-it | 8.643 |

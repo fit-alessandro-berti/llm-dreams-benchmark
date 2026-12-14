@@ -236,6 +236,7 @@
 | anthropicclaude-opus-5 | 7.071 |
 | quasar-438b | 7.071 |
 | tencenthy4-flash | 7.071 |
+| openaigpt-6.3-astra | 7.071 |
 | gpt-5.6-sol-XHIGH | 7.057 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 7.057 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 7.057 |

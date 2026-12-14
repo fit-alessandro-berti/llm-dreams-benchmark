@@ -99,6 +99,7 @@
 | ai21jamba-large-1.7 | 7.429 |
 | openaigpt-5.4 | 7.414 |
 | z-aiglm-5.2 | 7.414 |
+| openaigpt-6.3-astra | 7.414 |
 | gemini-2.5-pro-preview-05-06 | 7.400 |
 | googlegemini-3.8-flash | 7.386 |
 | liquidlfm-2.5-1.2b-thinkingfree | 7.386 |

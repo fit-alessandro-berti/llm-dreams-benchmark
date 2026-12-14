@@ -5,37 +5,37 @@ Variability Analysis Results (considering the AVG in each AVG ± STDEV tabular v
 1. Basic Statistics:
 
 Mean:
-  Anxiety and Stress Levels: 6.096
-  Emotional Stability: 6.952
-  Problem-solving Skills: 7.678
-  Creativity: 9.391
-  Interpersonal Relationships: 7.415
-  Confidence and Self-efficacy: 7.354
-  Conflict Resolution: 7.692
-  Work-related Stress: 6.742
-  Adaptability: 8.484
-  Achievement Motivation: 7.657
-  Fear of Failure: 5.880
-  Need for Control: 4.872
+  Anxiety and Stress Levels: 6.098
+  Emotional Stability: 6.948
+  Problem-solving Skills: 7.675
+  Creativity: 9.390
+  Interpersonal Relationships: 7.411
+  Confidence and Self-efficacy: 7.351
+  Conflict Resolution: 7.690
+  Work-related Stress: 6.744
+  Adaptability: 8.482
+  Achievement Motivation: 7.656
+  Fear of Failure: 5.884
+  Need for Control: 4.875
   Cognitive Load: 7.224
-  Social Support: 7.616
-  Resilience: 8.580
+  Social Support: 7.611
+  Resilience: 8.578
 
 Std:
-  Anxiety and Stress Levels: 1.287
+  Anxiety and Stress Levels: 1.286
   Emotional Stability: 0.955
-  Problem-solving Skills: 0.750
-  Creativity: 0.266
+  Problem-solving Skills: 0.751
+  Creativity: 0.267
   Interpersonal Relationships: 0.864
   Confidence and Self-efficacy: 0.909
-  Conflict Resolution: 1.206
-  Work-related Stress: 1.374
+  Conflict Resolution: 1.204
+  Work-related Stress: 1.371
   Adaptability: 0.642
-  Achievement Motivation: 0.773
+  Achievement Motivation: 0.772
   Fear of Failure: 1.433
-  Need for Control: 0.989
-  Cognitive Load: 0.781
-  Social Support: 0.824
+  Need for Control: 0.990
+  Cognitive Load: 0.780
+  Social Support: 0.827
   Resilience: 0.608
 
 Coeff_variation:
@@ -46,13 +46,13 @@ Coeff_variation:
   Interpersonal Relationships: 0.117
   Confidence and Self-efficacy: 0.124
   Conflict Resolution: 0.157
-  Work-related Stress: 0.204
+  Work-related Stress: 0.203
   Adaptability: 0.076
   Achievement Motivation: 0.101
-  Fear of Failure: 0.244
+  Fear of Failure: 0.243
   Need for Control: 0.203
   Cognitive Load: 0.108
-  Social Support: 0.108
+  Social Support: 0.109
   Resilience: 0.071
 
 Range:
@@ -73,18 +73,18 @@ Range:
   Resilience: 3.700
 
 2. PCA Analysis:
-  Variance X1: 9.556
-  Variance X2: 2.420
-  Total variance: 11.976
+  Variance X1: 9.563
+  Variance X2: 2.416
+  Total variance: 11.979
   Range X1: 15.233
-  Range X2: 10.619
+  Range X2: 10.626
   Sample embeddings (first 3 LLMs):
-    microsoftPhi-3-medium-4k-instruct: X1=-6.026, X2=-0.593
-    inceptionmercury: X1=-5.742, X2=-0.180
-    granite4small-h: X1=-5.308, X2=-1.165
+    microsoftPhi-3-medium-4k-instruct: X1=-6.038, X2=-0.588
+    inceptionmercury: X1=-5.754, X2=-0.177
+    granite4small-h: X1=-5.320, X2=-1.163
 
 3. Correlation Analysis:
-  Mean absolute correlation: 0.587
+  Mean absolute correlation: 0.588
   Maximum correlation: 0.969
   Highly correlated pairs (|r| > 0.7):
     Anxiety and Stress Levels - Emotional Stability: -0.885
@@ -94,43 +94,43 @@ Range:
     Anxiety and Stress Levels - Fear of Failure: 0.969
     Anxiety and Stress Levels - Need for Control: 0.749
     Anxiety and Stress Levels - Cognitive Load: 0.832
-    Emotional Stability - Problem-solving Skills: 0.737
+    Emotional Stability - Problem-solving Skills: 0.738
     Emotional Stability - Interpersonal Relationships: 0.851
     Emotional Stability - Confidence and Self-efficacy: 0.918
     Emotional Stability - Conflict Resolution: 0.761
     Emotional Stability - Work-related Stress: -0.757
     Emotional Stability - Adaptability: 0.907
     Emotional Stability - Fear of Failure: -0.859
-    Emotional Stability - Social Support: 0.808
-    Emotional Stability - Resilience: 0.888
-    Problem-solving Skills - Interpersonal Relationships: 0.771
+    Emotional Stability - Social Support: 0.809
+    Emotional Stability - Resilience: 0.889
+    Problem-solving Skills - Interpersonal Relationships: 0.772
     Problem-solving Skills - Confidence and Self-efficacy: 0.836
     Problem-solving Skills - Adaptability: 0.799
     Problem-solving Skills - Achievement Motivation: 0.785
-    Problem-solving Skills - Social Support: 0.765
-    Problem-solving Skills - Resilience: 0.844
+    Problem-solving Skills - Social Support: 0.766
+    Problem-solving Skills - Resilience: 0.845
     Interpersonal Relationships - Confidence and Self-efficacy: 0.805
     Interpersonal Relationships - Conflict Resolution: 0.796
-    Interpersonal Relationships - Adaptability: 0.792
+    Interpersonal Relationships - Adaptability: 0.793
     Interpersonal Relationships - Social Support: 0.929
-    Interpersonal Relationships - Resilience: 0.828
+    Interpersonal Relationships - Resilience: 0.829
     Confidence and Self-efficacy - Adaptability: 0.892
-    Confidence and Self-efficacy - Fear of Failure: -0.779
+    Confidence and Self-efficacy - Fear of Failure: -0.780
     Confidence and Self-efficacy - Social Support: 0.806
-    Confidence and Self-efficacy - Resilience: 0.896
+    Confidence and Self-efficacy - Resilience: 0.897
     Conflict Resolution - Adaptability: 0.724
     Conflict Resolution - Resilience: 0.742
     Work-related Stress - Fear of Failure: 0.894
     Work-related Stress - Cognitive Load: 0.783
-    Adaptability - Social Support: 0.759
+    Adaptability - Social Support: 0.760
     Adaptability - Resilience: 0.920
-    Fear of Failure - Need for Control: 0.734
-    Fear of Failure - Cognitive Load: 0.791
-    Need for Control - Cognitive Load: 0.767
+    Fear of Failure - Need for Control: 0.735
+    Fear of Failure - Cognitive Load: 0.790
+    Need for Control - Cognitive Load: 0.765
     Social Support - Resilience: 0.793
 
 4. LLM Variability:
-  Mean variance across LLMs: 2.121
+  Mean variance across LLMs: 2.116
   Max variance LLM: ibm-granitegranite-4.2-8b
   Min variance LLM: metamuse-ember-1.1free
 
@@ -222,8 +222,9 @@ Range:
 ########## gemini-3-pro-preview
 ########## gemma4e4b
 ##### qwen3.50.8b
-######### minimaxminimax-m4
 ######### googlegemini-4-argon
+########## minimaxminimax-m4
+########## openaigpt-6.3-astra
 ########## aion-labsaion-3.5
 ########## googlegemini-4-neon
 ########## googlegemini-4-carbon

@@ -87,6 +87,7 @@
 | baiduernie-4.5-21b-a3b | 7.014 |
 | openaigpt-5.3-chat | 7.000 |
 | openaigpt-5.6-luna | 7.000 |
+| openaigpt-6.3-astra | 7.000 |
 | Liquid-LFM2.5-350M | 6.986 |
 | moonshotaikimi-k2.5 | 6.986 |
 | gemini-1.5-flash-8b | 6.971 |

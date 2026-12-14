@@ -264,6 +264,7 @@
 | qwenqwen3.8-27b | 7.857 |
 | anthropicclaude-opus-4.1 | 7.843 |
 | claude-haiku-4-5-20251001 | 7.843 |
+| openaigpt-6.3-astra | 7.843 |
 | aion-labsaion-3.5 | 7.829 |
 | gemma-4-26b-a4b-it | 7.829 |
 | mistralaimistral-large-4-0 | 7.800 |

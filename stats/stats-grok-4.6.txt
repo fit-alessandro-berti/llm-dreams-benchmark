@@ -5,38 +5,38 @@ Variability Analysis Results (considering the AVG in each AVG ± STDEV tabular v
 1. Basic Statistics:
 
 Mean:
-  Anxiety and Stress Levels: 5.893
-  Emotional Stability: 7.433
-  Problem-solving Skills: 8.293
+  Anxiety and Stress Levels: 5.895
+  Emotional Stability: 7.432
+  Problem-solving Skills: 8.291
   Creativity: 9.370
-  Interpersonal Relationships: 7.525
-  Confidence and Self-efficacy: 7.624
+  Interpersonal Relationships: 7.522
+  Confidence and Self-efficacy: 7.623
   Conflict Resolution: 7.905
-  Work-related Stress: 6.444
-  Adaptability: 8.777
+  Work-related Stress: 6.447
+  Adaptability: 8.776
   Achievement Motivation: 7.993
-  Fear of Failure: 5.808
-  Need for Control: 5.435
-  Cognitive Load: 7.364
-  Social Support: 7.599
+  Fear of Failure: 5.812
+  Need for Control: 5.438
+  Cognitive Load: 7.366
+  Social Support: 7.596
   Resilience: 8.701
 
 Std:
-  Anxiety and Stress Levels: 1.209
-  Emotional Stability: 0.757
-  Problem-solving Skills: 0.426
+  Anxiety and Stress Levels: 1.208
+  Emotional Stability: 0.755
+  Problem-solving Skills: 0.427
   Creativity: 0.265
   Interpersonal Relationships: 0.755
   Confidence and Self-efficacy: 0.716
-  Conflict Resolution: 0.942
-  Work-related Stress: 1.172
+  Conflict Resolution: 0.940
+  Work-related Stress: 1.171
   Adaptability: 0.344
-  Achievement Motivation: 0.568
-  Fear of Failure: 1.355
+  Achievement Motivation: 0.567
+  Fear of Failure: 1.354
   Need for Control: 1.004
-  Cognitive Load: 0.705
+  Cognitive Load: 0.704
   Social Support: 0.696
-  Resilience: 0.382
+  Resilience: 0.381
 
 Coeff_variation:
   Anxiety and Stress Levels: 0.205
@@ -73,15 +73,15 @@ Range:
   Resilience: 3.100
 
 2. PCA Analysis:
-  Variance X1: 9.105
-  Variance X2: 2.401
-  Total variance: 11.506
-  Range X1: 18.393
-  Range X2: 9.635
+  Variance X1: 9.104
+  Variance X2: 2.397
+  Total variance: 11.501
+  Range X1: 18.404
+  Range X2: 9.643
   Sample embeddings (first 3 LLMs):
-    inceptionmercury-2.5-preview: X1=-6.542, X2=3.583
-    ibm-granitegranite-4.2-8b: X1=-6.417, X2=6.296
-    inceptionmercury-3: X1=-5.347, X2=2.323
+    inceptionmercury-2.5-preview: X1=-6.558, X2=3.581
+    ibm-granitegranite-4.2-8b: X1=-6.433, X2=6.297
+    inceptionmercury-3: X1=-5.360, X2=2.322
 
 3. Correlation Analysis:
   Mean absolute correlation: 0.550
@@ -91,7 +91,7 @@ Range:
     Anxiety and Stress Levels - Confidence and Self-efficacy: -0.804
     Anxiety and Stress Levels - Work-related Stress: 0.950
     Anxiety and Stress Levels - Fear of Failure: 0.970
-    Anxiety and Stress Levels - Cognitive Load: 0.811
+    Anxiety and Stress Levels - Cognitive Load: 0.812
     Emotional Stability - Interpersonal Relationships: 0.789
     Emotional Stability - Confidence and Self-efficacy: 0.866
     Emotional Stability - Conflict Resolution: 0.749
@@ -100,24 +100,24 @@ Range:
     Emotional Stability - Fear of Failure: -0.887
     Emotional Stability - Cognitive Load: -0.765
     Emotional Stability - Social Support: 0.730
-    Emotional Stability - Resilience: 0.871
+    Emotional Stability - Resilience: 0.870
     Problem-solving Skills - Confidence and Self-efficacy: 0.736
-    Interpersonal Relationships - Confidence and Self-efficacy: 0.728
-    Interpersonal Relationships - Conflict Resolution: 0.756
+    Interpersonal Relationships - Confidence and Self-efficacy: 0.729
+    Interpersonal Relationships - Conflict Resolution: 0.755
     Interpersonal Relationships - Social Support: 0.955
-    Interpersonal Relationships - Resilience: 0.737
+    Interpersonal Relationships - Resilience: 0.734
     Confidence and Self-efficacy - Work-related Stress: -0.749
     Confidence and Self-efficacy - Adaptability: 0.757
     Confidence and Self-efficacy - Fear of Failure: -0.822
-    Confidence and Self-efficacy - Resilience: 0.791
+    Confidence and Self-efficacy - Resilience: 0.790
     Conflict Resolution - Resilience: 0.742
     Work-related Stress - Fear of Failure: 0.948
     Work-related Stress - Cognitive Load: 0.846
-    Adaptability - Resilience: 0.870
+    Adaptability - Resilience: 0.868
     Fear of Failure - Cognitive Load: 0.822
 
 4. LLM Variability:
-  Mean variance across LLMs: 1.973
+  Mean variance across LLMs: 1.969
   Max variance LLM: ibm-granitegranite-4.2-8b
   Min variance LLM: ibmgranite41b-h
 
@@ -333,13 +333,14 @@ Range:
 ############ phi4-reasoning
 ############# gpt-5.5-2026-04-23
 ############# ChatGPT-5.1-Instant-20251113
-######### anthropicclaude-sonnet-5
-########## qwenqwen3.8-27b
-########## openaigpt-6.1-terra
-########## mistralaimistral-large-4-0
-########## stepfunstep-5-preview
-########## googlegemini-3.1-flash-lite-preview
-########## gemma-4-26b-a4b-it
+######### googlegemini-3.1-flash-lite-preview
+######### gemma-4-26b-a4b-it
+########## anthropicclaude-sonnet-5
+########### qwenqwen3.8-27b
+########### openaigpt-6.1-terra
+########## openaigpt-6.3-astra
+########### mistralaimistral-large-4-0
+########### stepfunstep-5-preview
 ######### aion-labsaion-3.5
 ########## gemini-2.0-pro-exp-02-05
 ########## Gemini-1.5-Pro-Exp-0827

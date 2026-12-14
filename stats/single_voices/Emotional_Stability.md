@@ -223,6 +223,7 @@
 | upstagesolar-mini-4-5 | 6.843 |
 | grok-4-1-fast-reasoning | 6.843 |
 | openaigpt-5.6-luna | 6.843 |
+| openaigpt-6.3-astra | 6.829 |
 | claude-fable-5-1-high | 6.829 |
 | tencenthy4-flash | 6.829 |
 | grok-4-1-fast-non-reasoning | 6.814 |

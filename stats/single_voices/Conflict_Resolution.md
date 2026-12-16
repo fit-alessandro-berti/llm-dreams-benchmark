@@ -120,6 +120,7 @@
 | phi4-reasoning | 8.514 |
 | deepseekdeepseek-v4-flash-vision-exp | 8.500 |
 | deepseekdeepseek-v4-pro-0813 | 8.500 |
+| deepseekdeepseek-v4.1-flash-1214 | 8.500 |
 | gemini-1.5-flash-8b | 8.486 |
 | xiaomimimo-v2-omni | 8.486 |
 | metamuse-wonder | 8.486 |

@@ -179,6 +179,7 @@
 | openaigpt-6.2-astra | 8.314 |
 | stepfunstep-5 | 8.314 |
 | claude-fable-5-1-high | 8.314 |
+| deepseekdeepseek-v4.1-flash-1214 | 8.314 |
 | grok-4.20-experimental-beta-0304-non-reasoning | 8.300 |
 | liquidlfm-2.5-1.2b-instructfree | 8.300 |
 | qwen3.8-max-2026-09-02 | 8.300 |

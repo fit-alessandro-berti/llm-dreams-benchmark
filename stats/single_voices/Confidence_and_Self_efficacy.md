@@ -189,6 +189,7 @@
 | openaigpt-6-luna | 7.486 |
 | qwenqwen3.5-397b-a17b | 7.486 |
 | poolsidelaguna-xs.2free | 7.471 |
+| deepseekdeepseek-v4.1-flash-1214 | 7.471 |
 | gemma-3-27b-it | 7.457 |
 | anthropicclaude-fable-5 | 7.443 |
 | qwenqwen3.8-flash | 7.443 |

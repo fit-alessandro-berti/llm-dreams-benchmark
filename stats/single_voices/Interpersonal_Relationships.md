@@ -204,6 +204,7 @@
 | claude-fable-5-1-high | 7.400 |
 | gpt-5.6-sol-XHIGH | 7.400 |
 | grok-4-fast-reasoning | 7.400 |
+| deepseekdeepseek-v4.1-flash-1214 | 7.386 |
 | gemini-1.5-flash-8b | 7.386 |
 | deepseekdeepseek-v4-pro | 7.371 |
 | liquidlfm-2-24b-a2b | 7.371 |

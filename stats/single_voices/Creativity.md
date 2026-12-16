@@ -186,6 +186,7 @@
 | aion-labsaion-2.0 | 9.414 |
 | allenaiolmo-3-7b-instruct | 9.414 |
 | chatgpt-4o-latest-2025-03-26 | 9.414 |
+| deepseekdeepseek-v4.1-flash-1214 | 9.414 |
 | nvidiaNemotron-3-Nano-Omni-30B-A3B-Reasoning | 9.414 |
 | o1-2024-12-05 | 9.414 |
 | o1-2024-12-17 | 9.414 |

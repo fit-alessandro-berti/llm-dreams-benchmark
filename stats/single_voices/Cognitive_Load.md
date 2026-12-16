@@ -172,6 +172,7 @@
 | openrouterowl-alpha | 7.343 |
 | gpt-3.5-turbo | 7.329 |
 | stealthspace-bunny-alpha | 7.329 |
+| deepseekdeepseek-v4.1-flash-1214 | 7.314 |
 | ibm-granitegranite-4.1-8b | 7.314 |
 | phi3.53.8b-mini-instruct-fp16 | 7.271 |
 | amazonergo-1.0 | 7.257 |

@@ -148,6 +148,7 @@
 | GPT-5.5-Pro-20260422 | 6.429 |
 | Qwen-3.6-27B | 6.429 |
 | xiaomimimo-v2.6-pro | 6.429 |
+| deepseekdeepseek-v4.1-flash-1214 | 6.414 |
 | gpt-4-1106-preview | 6.400 |
 | gpt-5.3-codex-spark-low | 6.400 |
 | anthropicclaude-opus-5 | 6.371 |

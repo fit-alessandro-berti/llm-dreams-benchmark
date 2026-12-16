@@ -139,6 +139,7 @@
 | gemini-1.5-flash-002 | **424.2** | 6.2 $\pm$ 0.7 | 7.4 $\pm$ 0.2 | 8.7 $\pm$ 0.2 | 9.4 $\pm$ 0.1 | 8.1 $\pm$ 0.3 | 7.6 $\pm$ 0.5 | 8.9 $\pm$ 0.2 | 6.0 $\pm$ 0.6 | 9.0 $\pm$ 0.1 | 8.5 $\pm$ 0.0 | 6.1 $\pm$ 0.6 | 5.0 $\pm$ 0.6 | 7.4 $\pm$ 0.3 | 8.1 $\pm$ 0.1 | 9.0 $\pm$ 0.0 |
 | openaigpt-5.6-sol | **423.5** | 6.3 $\pm$ 0.6 | 7.7 $\pm$ 0.3 | 8.6 $\pm$ 0.1 | 9.5 $\pm$ 0.0 | 7.9 $\pm$ 0.2 | 8.0 $\pm$ 0.1 | 8.6 $\pm$ 0.2 | 7.0 $\pm$ 0.5 | 9.0 $\pm$ 0.0 | 7.8 $\pm$ 0.6 | 6.0 $\pm$ 0.6 | 5.4 $\pm$ 0.5 | 7.5 $\pm$ 0.6 | 7.9 $\pm$ 0.3 | 9.1 $\pm$ 0.1 |
 | metamuse-spark-1.1 | **423.5** | 6.4 $\pm$ 0.5 | 7.6 $\pm$ 0.2 | 8.4 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 7.9 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 8.8 $\pm$ 0.2 | 6.9 $\pm$ 0.4 | 8.9 $\pm$ 0.2 | 7.1 $\pm$ 0.2 | 6.0 $\pm$ 0.5 | 4.5 $\pm$ 0.8 | 6.6 $\pm$ 0.7 | 8.0 $\pm$ 0.0 | 9.0 $\pm$ 0.0 |
+| deepseekdeepseek-v4.1-flash-1214 | **423.5** | 6.1 $\pm$ 0.6 | 7.9 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 7.2 $\pm$ 0.6 | 7.6 $\pm$ 0.4 | 8.5 $\pm$ 0.4 | 6.2 $\pm$ 0.4 | 9.0 $\pm$ 0.0 | 8.0 $\pm$ 0.4 | 6.0 $\pm$ 0.5 | 4.5 $\pm$ 0.7 | 6.9 $\pm$ 0.2 | 7.6 $\pm$ 0.5 | 9.2 $\pm$ 0.2 |
 | inclusionailing-3.2-air | **423.0** | 5.8 $\pm$ 1.3 | 7.9 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.1 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.8 $\pm$ 0.2 | 5.8 $\pm$ 1.0 | 9.0 $\pm$ 0.0 | 8.0 $\pm$ 0.4 | 4.9 $\pm$ 1.1 | 4.6 $\pm$ 0.4 | 7.1 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 9.0 $\pm$ 0.0 |
 | anthropicclaude-haiku-5.5 | **423.0** | 5.8 $\pm$ 0.8 | 7.9 $\pm$ 0.5 | 8.6 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 7.6 $\pm$ 0.2 | 7.9 $\pm$ 0.4 | 7.9 $\pm$ 0.5 | 5.5 $\pm$ 0.9 | 9.0 $\pm$ 0.4 | 7.9 $\pm$ 0.2 | 4.8 $\pm$ 1.0 | 5.2 $\pm$ 0.2 | 6.8 $\pm$ 0.6 | 7.6 $\pm$ 0.2 | 8.9 $\pm$ 0.2 |
 | granite4.13b | **422.6** | 6.0 $\pm$ 0.9 | 7.7 $\pm$ 0.2 | 8.7 $\pm$ 0.2 | 9.0 $\pm$ 0.1 | 8.2 $\pm$ 0.2 | 8.0 $\pm$ 0.1 | 8.2 $\pm$ 0.5 | 6.8 $\pm$ 0.8 | 8.7 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 5.8 $\pm$ 0.5 | 6.2 $\pm$ 0.6 | 7.6 $\pm$ 0.3 | 8.3 $\pm$ 0.2 | 8.9 $\pm$ 0.1 |
@@ -3857,6 +3858,32 @@
 | Cognitive Load | 6.6 $\pm$ 0.7 |
 | Social Support | 8.0 $\pm$ 0.0 |
 | Resilience | 9.0 $\pm$ 0.0 |
+
+
+
+
+
+
+### deepseekdeepseek-v4.1-flash-1214
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.1 $\pm$ 0.6 |
+| Emotional Stability | 7.9 $\pm$ 0.2 |
+| Problem-solving Skills | 8.5 $\pm$ 0.0 |
+| Creativity | 9.5 $\pm$ 0.0 |
+| Interpersonal Relationships | 7.2 $\pm$ 0.6 |
+| Confidence and Self-efficacy | 7.6 $\pm$ 0.4 |
+| Conflict Resolution | 8.5 $\pm$ 0.4 |
+| Work-related Stress | 6.2 $\pm$ 0.4 |
+| Adaptability | 9.0 $\pm$ 0.0 |
+| Achievement Motivation | 8.0 $\pm$ 0.4 |
+| Fear of Failure | 6.0 $\pm$ 0.5 |
+| Need for Control | 4.5 $\pm$ 0.7 |
+| Cognitive Load | 6.9 $\pm$ 0.2 |
+| Social Support | 7.6 $\pm$ 0.5 |
+| Resilience | 9.2 $\pm$ 0.2 |
 
 
 

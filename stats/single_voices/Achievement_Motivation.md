@@ -218,6 +218,7 @@
 | xiaomimimo-v2-omni | 7.829 |
 | nvidianemotron-3.5-lightning | 7.829 |
 | openaigpt-5.6-sol | 7.829 |
+| deepseekdeepseek-v4.1-flash-1214 | 7.814 |
 | qwen4-35b-a3b | 7.814 |
 | moonshotaikimi-k3 | 7.800 |
 | moonshotaikimi-k2.5 | 7.800 |

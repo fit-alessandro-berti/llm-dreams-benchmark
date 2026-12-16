@@ -199,6 +199,7 @@
 | moonshotaikimi-k2.6 | 7.500 |
 | gemini-2.5-flash-lite | 7.486 |
 | qwen3.59b | 7.471 |
+| deepseekdeepseek-v4.1-flash-1214 | 7.457 |
 | openaigpt-5.6-sol | 7.457 |
 | chatgpt-4o-latest-2025-04-26 | 7.443 |
 | gemma-4-31b-it | 7.443 |

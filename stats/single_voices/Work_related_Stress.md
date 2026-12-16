@@ -163,6 +163,7 @@
 | metamuse-spark-1.1 | 6.743 |
 | nousresearchhermes-4-70b | 6.729 |
 | openaigpt-6.1-terra | 6.714 |
+| deepseekdeepseek-v4.1-flash-1214 | 6.686 |
 | phi2.7b | 6.686 |
 | metamuse-spark-1.2 | 6.629 |
 | llama213b | 6.600 |

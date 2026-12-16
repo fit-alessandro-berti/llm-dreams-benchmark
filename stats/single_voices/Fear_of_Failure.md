@@ -133,6 +133,7 @@
 | openaigpt-6.1-sol | 6.129 |
 | xiaomimimo-v2.6-pro | 6.129 |
 | amazonnova-2-lite-v1 | 6.114 |
+| deepseekdeepseek-v4.1-flash-1214 | 6.100 |
 | deepseekdeepseek-v3.2-speciale | 6.086 |
 | Liquid-LFM2.5-350M | 6.086 |
 | gpt-3.5-turbo | 6.071 |

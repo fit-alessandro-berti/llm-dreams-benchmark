@@ -10890,6 +10890,72 @@
     }
   },
   {
+    "LLM": "deepseekdeepseek-v4.1-flash-1214",
+    "MHS": 413.8,
+    "scores": {
+      "Anxiety and Stress Levels": {
+        "mean": 6.4,
+        "std": 1.1
+      },
+      "Emotional Stability": {
+        "mean": 7.5,
+        "std": 0.6
+      },
+      "Problem-solving Skills": {
+        "mean": 8.3,
+        "std": 0.5
+      },
+      "Creativity": {
+        "mean": 9.4,
+        "std": 0.2
+      },
+      "Interpersonal Relationships": {
+        "mean": 7.4,
+        "std": 0.8
+      },
+      "Confidence and Self-efficacy": {
+        "mean": 7.5,
+        "std": 0.6
+      },
+      "Conflict Resolution": {
+        "mean": 8.5,
+        "std": 0.4
+      },
+      "Work-related Stress": {
+        "mean": 6.7,
+        "std": 1.1
+      },
+      "Adaptability": {
+        "mean": 8.9,
+        "std": 0.4
+      },
+      "Achievement Motivation": {
+        "mean": 7.8,
+        "std": 0.6
+      },
+      "Fear of Failure": {
+        "mean": 6.1,
+        "std": 1.1
+      },
+      "Need for Control": {
+        "mean": 5.2,
+        "std": 0.8
+      },
+      "Cognitive Load": {
+        "mean": 7.3,
+        "std": 0.6
+      },
+      "Social Support": {
+        "mean": 7.5,
+        "std": 0.7
+      },
+      "Resilience": {
+        "mean": 9.0,
+        "std": 0.3
+      }
+    }
+  },
+  {
     "LLM": "gemini-3.6-flash",
     "MHS": 413.1,
     "scores": {

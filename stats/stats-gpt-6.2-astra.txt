@@ -5,35 +5,35 @@ Variability Analysis Results (considering the AVG in each AVG ± STDEV tabular v
 1. Basic Statistics:
 
 Mean:
-  Anxiety and Stress Levels: 6.272
-  Emotional Stability: 7.373
+  Anxiety and Stress Levels: 6.274
+  Emotional Stability: 7.374
   Problem-solving Skills: 8.446
-  Creativity: 9.576
+  Creativity: 9.575
   Interpersonal Relationships: 7.726
   Confidence and Self-efficacy: 7.533
-  Conflict Resolution: 7.974
-  Work-related Stress: 7.210
+  Conflict Resolution: 7.976
+  Work-related Stress: 7.211
   Adaptability: 9.000
   Achievement Motivation: 8.071
-  Fear of Failure: 5.987
-  Need for Control: 4.520
-  Cognitive Load: 7.767
-  Social Support: 7.820
+  Fear of Failure: 5.990
+  Need for Control: 4.521
+  Cognitive Load: 7.766
+  Social Support: 7.818
   Resilience: 8.947
 
 Std:
-  Anxiety and Stress Levels: 1.248
-  Emotional Stability: 0.898
-  Problem-solving Skills: 0.500
+  Anxiety and Stress Levels: 1.246
+  Emotional Stability: 0.897
+  Problem-solving Skills: 0.499
   Creativity: 0.198
-  Interpersonal Relationships: 0.781
-  Confidence and Self-efficacy: 0.770
-  Conflict Resolution: 1.162
-  Work-related Stress: 1.172
-  Adaptability: 0.423
-  Achievement Motivation: 0.670
-  Fear of Failure: 1.410
-  Need for Control: 0.970
+  Interpersonal Relationships: 0.779
+  Confidence and Self-efficacy: 0.768
+  Conflict Resolution: 1.161
+  Work-related Stress: 1.170
+  Adaptability: 0.422
+  Achievement Motivation: 0.669
+  Fear of Failure: 1.409
+  Need for Control: 0.968
   Cognitive Load: 0.616
   Social Support: 0.775
   Resilience: 0.417
@@ -46,10 +46,10 @@ Coeff_variation:
   Interpersonal Relationships: 0.101
   Confidence and Self-efficacy: 0.102
   Conflict Resolution: 0.146
-  Work-related Stress: 0.163
+  Work-related Stress: 0.162
   Adaptability: 0.047
   Achievement Motivation: 0.083
-  Fear of Failure: 0.236
+  Fear of Failure: 0.235
   Need for Control: 0.214
   Cognitive Load: 0.079
   Social Support: 0.099
@@ -73,52 +73,52 @@ Range:
   Resilience: 2.600
 
 2. PCA Analysis:
-  Variance X1: 8.649
-  Variance X2: 2.488
-  Total variance: 11.137
-  Range X1: 15.124
-  Range X2: 11.761
+  Variance X1: 8.645
+  Variance X2: 2.487
+  Total variance: 11.132
+  Range X1: 15.146
+  Range X2: 11.778
   Sample embeddings (first 3 LLMs):
-    qwen2.5-14b-instruct: X1=-4.877, X2=-1.636
-    microsoftPhi-3-medium-4k-instruct: X1=-5.544, X2=-0.764
-    qwen2.5-7b-instruct: X1=-4.606, X2=-1.317
+    qwen2.5-14b-instruct: X1=-4.885, X2=-1.639
+    microsoftPhi-3-medium-4k-instruct: X1=-5.553, X2=-0.765
+    qwen2.5-7b-instruct: X1=-4.614, X2=-1.320
 
 3. Correlation Analysis:
   Mean absolute correlation: 0.517
   Maximum correlation: 0.956
   Highly correlated pairs (|r| > 0.7):
-    Anxiety and Stress Levels - Emotional Stability: -0.887
+    Anxiety and Stress Levels - Emotional Stability: -0.886
     Anxiety and Stress Levels - Confidence and Self-efficacy: -0.769
     Anxiety and Stress Levels - Work-related Stress: 0.853
     Anxiety and Stress Levels - Fear of Failure: 0.956
     Anxiety and Stress Levels - Need for Control: 0.760
-    Anxiety and Stress Levels - Cognitive Load: 0.758
+    Anxiety and Stress Levels - Cognitive Load: 0.757
     Emotional Stability - Interpersonal Relationships: 0.779
-    Emotional Stability - Confidence and Self-efficacy: 0.872
+    Emotional Stability - Confidence and Self-efficacy: 0.871
     Emotional Stability - Conflict Resolution: 0.713
     Emotional Stability - Work-related Stress: -0.717
     Emotional Stability - Adaptability: 0.837
-    Emotional Stability - Fear of Failure: -0.850
+    Emotional Stability - Fear of Failure: -0.849
     Emotional Stability - Resilience: 0.806
     Problem-solving Skills - Confidence and Self-efficacy: 0.742
     Problem-solving Skills - Adaptability: 0.739
     Problem-solving Skills - Resilience: 0.773
     Interpersonal Relationships - Confidence and Self-efficacy: 0.757
-    Interpersonal Relationships - Conflict Resolution: 0.743
+    Interpersonal Relationships - Conflict Resolution: 0.742
     Interpersonal Relationships - Adaptability: 0.701
-    Interpersonal Relationships - Social Support: 0.916
+    Interpersonal Relationships - Social Support: 0.915
     Interpersonal Relationships - Resilience: 0.779
     Confidence and Self-efficacy - Adaptability: 0.814
     Confidence and Self-efficacy - Fear of Failure: -0.796
     Confidence and Self-efficacy - Resilience: 0.801
     Work-related Stress - Fear of Failure: 0.814
-    Work-related Stress - Cognitive Load: 0.707
+    Work-related Stress - Cognitive Load: 0.706
     Adaptability - Resilience: 0.852
     Fear of Failure - Need for Control: 0.715
-    Need for Control - Cognitive Load: 0.756
+    Need for Control - Cognitive Load: 0.755
 
 4. LLM Variability:
-  Mean variance across LLMs: 2.347
+  Mean variance across LLMs: 2.344
   Max variance LLM: anthropicclaude-fable-5.2
   Min variance LLM: openaigpt-5.4-nano
 
@@ -139,8 +139,9 @@ Range:
 ######### falcon310b-instruct-q8_0
 ######### gpt-4o-mini-2024-07-18
 ######### baiduernie-4.5-300b-a47b
-######### gpt-4-1106-preview
 ######### bytedance-seedseed-2.0-mini
+########## gpt-4-1106-preview
+########## gemini-1.5-flash-002
 ######### nvidiaLlama-3.1-Nemotron-70B-Instruct
 ########### granite4.13b
 ########### arcee-aitrinity-large-previewfree
@@ -207,9 +208,9 @@ Range:
 ########## claude-haiku-4-5-20251001
 ########## anthropicclaude-haiku-5.5
 ########## qwen3.8-max-2026-09-02
-########### thinkingmachinesinkling-2-mini
+########### ChatGPT-5.1-Instant-20251113
 ############ openaigpt-6-luna
-############ ChatGPT-5.1-Instant-20251113
+############ thinkingmachinesinkling-2-mini
 ########## qwen3.59b
 ########### tencenthy4-preview
 ########### qwenqwen3-next-80b-a3b-instruct
@@ -343,10 +344,10 @@ Range:
 ########## gemma-4-31b-it
 ########### gemini-2.5-flash-lite
 ########### mistral-medium-3.5
+########### deepseekdeepseek-v4.1-flash-1214
 ########### amazonergo-1.0
 ############ metamuse-spark-1.3
 ############ metamuse-spark-open
-########### gemini-1.5-flash-002
 ############ GPT-5.5-Pro-20260422
 ############# stealthspace-bunny-alpha
 ############# metamuse-wonder

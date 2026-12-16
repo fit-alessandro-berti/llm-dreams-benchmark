@@ -161,6 +161,7 @@
 | poolsidelaguna-m.1free | 8.871 |
 | anthropicclaude-fable-5 | 8.871 |
 | anthropicclaude-opus-4.1 | 8.871 |
+| deepseekdeepseek-v4.1-flash-1214 | 8.871 |
 | amazonergo-1.0 | 8.857 |
 | ChatGPT-5.1-Instant-20251113 | 8.857 |
 | deepseekdeepseek-v4.1-flash | 8.857 |

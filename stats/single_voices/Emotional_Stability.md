@@ -134,6 +134,7 @@
 | liquidlfm-2.5-1.2b-instructfree | 7.557 |
 | anthropicclaude-opus-5 | 7.543 |
 | gpt-5-chat-latest-2025-08-19 | 7.543 |
+| deepseekdeepseek-v4.1-flash-1214 | 7.543 |
 | moonshotaikimi-k3.1-pro | 7.543 |
 | qwenqwen3.5-27b | 7.543 |
 | gpt-4-1106-preview | 7.529 |

@@ -171,6 +171,7 @@
 | gemini-1.5-flash-002 | 5.214 |
 | deepseekdeepseek-v4.1-flash-1017 | 5.214 |
 | phi33.8b | 5.200 |
+| deepseekdeepseek-v4.1-flash-1214 | 5.186 |
 | gemini-2.5-pro-preview-05-06 | 5.186 |
 | Grok-4-fast-20251111 | 5.186 |
 | openrouterowl-alpha | 5.171 |

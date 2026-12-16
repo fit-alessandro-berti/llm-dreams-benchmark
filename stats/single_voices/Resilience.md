@@ -109,6 +109,7 @@
 | qwen3.59b | 9.014 |
 | gpt-5.5-2026-04-23 | 9.000 |
 | amazonergo-1.0 | 8.986 |
+| deepseekdeepseek-v4.1-flash-1214 | 8.986 |
 | o1-2024-12-17 | 8.986 |
 | thinkingmachinesinkling-small | 8.986 |
 | metamuse-spark-1.3 | 8.986 |

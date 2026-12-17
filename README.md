@@ -78,11 +78,12 @@ The following table collect the average results over all the judges LLMs:
 * [OVERALL_RANK](OVERALL_RANK.md)
 
 The following tables collect results evaluated by the same judge LLM:
-* [gpt-6.2-astra](results_gpt62astra.md)
+* [gpt-6.3-astra](results_gpt63astra.md)
 * [gpt-6-astra](alt_results_gpt6astra.md)
 
 Alternative leaderboards (maintaned and updated less frequently):
 
+* [gpt-6.2-astra](alt_results_gpt62astra.md)
 * [grok-4.6](alt_results_grok46.md)
 * [grok-4.5](alt_results_grok45.md)
 * [gemini-3.7-flash](alt_results_gemini37flash.md)

@@ -79,7 +79,6 @@ The following table collect the average results over all the judges LLMs:
 
 The following tables collect results evaluated by the same judge LLM:
 * [gpt-6.3-astra](results_gpt63astra.md)
-* [gpt-6-astra](alt_results_gpt6astra.md)
 
 Alternative leaderboards (maintaned and updated less frequently):
 

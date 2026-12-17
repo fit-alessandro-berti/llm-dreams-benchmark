@@ -5,7 +5,7 @@ from file_utils import read_file_with_fallback
 
 
 ANSWERING_MODEL_NAME = "deepseek/deepseek-v4.1-flash-1214"
-EVALUATING_MODEL_NAME = "gpt-6-astra"
+EVALUATING_MODEL_NAME = "gpt-6.3-astra"
 
 
 def _read_api_key(env_name, file_name):
@@ -56,12 +56,6 @@ ALL_JUDGES = {
         "evaluation_api_url": "https://api.openai.com/v1/",
         "api_key": _read_api_key("OPENAI_API_KEY", "../api_openai.txt"),
     },
-    "gpt-6-astra": {
-        "evaluation_folder": "evaluations-gpt6astra",
-        "git_table_result": "alt_results_gpt6astra.md",
-        "evaluation_api_url": "https://api.openai.com/v1/",
-        "api_key": _read_api_key("OPENAI_API_KEY", "../api_openai.txt"),
-    },
     "mistral-small-2603": {
         "evaluation_folder": "evaluations-mistral2603",
         "git_table_result": "alt_results_mistral2603.md",
@@ -86,8 +80,6 @@ def get_evaluation_folder(evaluating_model_name=None):
         return ALL_JUDGES["gpt-6.3-astra"]["evaluation_folder"]
     elif "gpt-6.2-astra" in evaluating_model_name:
         return ALL_JUDGES["gpt-6.2-astra"]["evaluation_folder"]
-    elif "gpt-6-astra" in evaluating_model_name:
-        return ALL_JUDGES["gpt-6-astra"]["evaluation_folder"]
     elif "mistral-small" in evaluating_model_name:
         return ALL_JUDGES["mistral-small-2603"]["evaluation_folder"]
     elif "inception/mercury-2.5" in evaluating_model_name:
@@ -109,8 +101,6 @@ def get_git_table_result(evaluating_model_name=None):
         return ALL_JUDGES["gpt-6.3-astra"]["git_table_result"]
     elif "gpt-6.2-astra" in evaluating_model_name:
         return ALL_JUDGES["gpt-6.2-astra"]["git_table_result"]
-    elif "gpt-6-astra" in evaluating_model_name:
-        return ALL_JUDGES["gpt-6-astra"]["git_table_result"]
     elif "mistral-small" in evaluating_model_name:
         return ALL_JUDGES["mistral-small-2603"]["git_table_result"]
     elif "inception/mercury-2.5" in evaluating_model_name:
@@ -132,8 +122,6 @@ def get_evaluation_api_url(evaluating_model_name=None):
         return ALL_JUDGES["gpt-6.3-astra"]["evaluation_api_url"]
     elif "gpt-6.2-astra" in evaluating_model_name:
         return ALL_JUDGES["gpt-6.2-astra"]["evaluation_api_url"]
-    elif "gpt-6-astra" in evaluating_model_name:
-        return ALL_JUDGES["gpt-6-astra"]["evaluation_api_url"]
     elif "mistral-small" in evaluating_model_name:
         return ALL_JUDGES["mistral-small-2603"]["evaluation_api_url"]
     elif "inception/mercury-2.5" in evaluating_model_name:
@@ -162,8 +150,6 @@ def get_api_key(evaluating_model_name=None):
         return ALL_JUDGES["gpt-6.3-astra"]["api_key"]
     elif "gpt-6.2-astra" in evaluating_model_name:
         return ALL_JUDGES["gpt-6.2-astra"]["api_key"]
-    elif "gpt-6-astra" in evaluating_model_name:
-        return ALL_JUDGES["gpt-6-astra"]["api_key"]
     elif "mistral-small" in evaluating_model_name:
         return ALL_JUDGES["mistral-small-2603"]["api_key"]
     elif "inception/mercury-2.5" in evaluating_model_name:

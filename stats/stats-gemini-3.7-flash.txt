@@ -5,38 +5,38 @@ Variability Analysis Results (considering the AVG in each AVG ± STDEV tabular v
 1. Basic Statistics:
 
 Mean:
-  Anxiety and Stress Levels: 5.315
-  Emotional Stability: 7.945
-  Problem-solving Skills: 8.473
+  Anxiety and Stress Levels: 5.322
+  Emotional Stability: 7.943
+  Problem-solving Skills: 8.472
   Creativity: 9.481
-  Interpersonal Relationships: 8.086
-  Confidence and Self-efficacy: 8.057
-  Conflict Resolution: 8.404
-  Work-related Stress: 5.564
+  Interpersonal Relationships: 8.085
+  Confidence and Self-efficacy: 8.055
+  Conflict Resolution: 8.403
+  Work-related Stress: 5.570
   Adaptability: 8.847
-  Achievement Motivation: 8.087
-  Fear of Failure: 5.005
-  Need for Control: 5.006
-  Cognitive Load: 5.865
-  Social Support: 7.988
-  Resilience: 8.889
+  Achievement Motivation: 8.086
+  Fear of Failure: 5.012
+  Need for Control: 5.010
+  Cognitive Load: 5.871
+  Social Support: 7.986
+  Resilience: 8.888
 
 Std:
-  Anxiety and Stress Levels: 1.482
+  Anxiety and Stress Levels: 1.485
   Emotional Stability: 0.886
   Problem-solving Skills: 0.506
   Creativity: 0.271
-  Interpersonal Relationships: 0.720
+  Interpersonal Relationships: 0.719
   Confidence and Self-efficacy: 0.728
-  Conflict Resolution: 0.910
-  Work-related Stress: 1.544
-  Adaptability: 0.465
-  Achievement Motivation: 0.600
-  Fear of Failure: 1.650
-  Need for Control: 1.273
-  Cognitive Load: 1.331
+  Conflict Resolution: 0.909
+  Work-related Stress: 1.545
+  Adaptability: 0.464
+  Achievement Motivation: 0.599
+  Fear of Failure: 1.652
+  Need for Control: 1.272
+  Cognitive Load: 1.333
   Social Support: 0.714
-  Resilience: 0.472
+  Resilience: 0.471
 
 Coeff_variation:
   Anxiety and Stress Levels: 0.279
@@ -46,8 +46,8 @@ Coeff_variation:
   Interpersonal Relationships: 0.089
   Confidence and Self-efficacy: 0.090
   Conflict Resolution: 0.108
-  Work-related Stress: 0.278
-  Adaptability: 0.053
+  Work-related Stress: 0.277
+  Adaptability: 0.052
   Achievement Motivation: 0.074
   Fear of Failure: 0.330
   Need for Control: 0.254
@@ -73,54 +73,54 @@ Range:
   Resilience: 3.300
 
 2. PCA Analysis:
-  Variance X1: 9.986
-  Variance X2: 2.360
-  Total variance: 12.345
-  Range X1: 16.585
-  Range X2: 9.281
+  Variance X1: 9.987
+  Variance X2: 2.357
+  Total variance: 12.344
+  Range X1: 16.592
+  Range X2: 9.293
   Sample embeddings (first 3 LLMs):
-    inceptionmercury-2.5-preview: X1=-4.610, X2=2.533
-    qwen2.5-14b-instruct: X1=-4.801, X2=-1.875
-    ibm-granitegranite-4.2-8b: X1=-4.319, X2=4.988
+    inceptionmercury-2.5-preview: X1=-4.619, X2=2.534
+    qwen2.5-14b-instruct: X1=-4.812, X2=-1.877
+    ibm-granitegranite-4.2-8b: X1=-4.328, X2=4.993
 
 3. Correlation Analysis:
   Mean absolute correlation: 0.606
   Maximum correlation: 0.982
   Highly correlated pairs (|r| > 0.7):
     Anxiety and Stress Levels - Emotional Stability: -0.896
-    Anxiety and Stress Levels - Confidence and Self-efficacy: -0.780
+    Anxiety and Stress Levels - Confidence and Self-efficacy: -0.781
     Anxiety and Stress Levels - Work-related Stress: 0.973
     Anxiety and Stress Levels - Adaptability: -0.753
     Anxiety and Stress Levels - Fear of Failure: 0.982
     Anxiety and Stress Levels - Need for Control: 0.730
     Anxiety and Stress Levels - Cognitive Load: 0.952
-    Anxiety and Stress Levels - Resilience: -0.712
-    Emotional Stability - Problem-solving Skills: 0.703
+    Anxiety and Stress Levels - Resilience: -0.710
+    Emotional Stability - Problem-solving Skills: 0.704
     Emotional Stability - Interpersonal Relationships: 0.824
     Emotional Stability - Confidence and Self-efficacy: 0.900
-    Emotional Stability - Conflict Resolution: 0.802
+    Emotional Stability - Conflict Resolution: 0.801
     Emotional Stability - Work-related Stress: -0.862
     Emotional Stability - Adaptability: 0.899
     Emotional Stability - Fear of Failure: -0.901
     Emotional Stability - Cognitive Load: -0.840
-    Emotional Stability - Social Support: 0.759
-    Emotional Stability - Resilience: 0.899
+    Emotional Stability - Social Support: 0.760
+    Emotional Stability - Resilience: 0.898
     Problem-solving Skills - Interpersonal Relationships: 0.766
     Problem-solving Skills - Confidence and Self-efficacy: 0.852
     Problem-solving Skills - Adaptability: 0.797
-    Problem-solving Skills - Social Support: 0.713
+    Problem-solving Skills - Social Support: 0.714
     Problem-solving Skills - Resilience: 0.807
     Interpersonal Relationships - Confidence and Self-efficacy: 0.812
     Interpersonal Relationships - Conflict Resolution: 0.839
     Interpersonal Relationships - Adaptability: 0.811
     Interpersonal Relationships - Social Support: 0.960
     Interpersonal Relationships - Resilience: 0.848
-    Confidence and Self-efficacy - Conflict Resolution: 0.757
-    Confidence and Self-efficacy - Work-related Stress: -0.719
-    Confidence and Self-efficacy - Adaptability: 0.892
-    Confidence and Self-efficacy - Fear of Failure: -0.780
+    Confidence and Self-efficacy - Conflict Resolution: 0.756
+    Confidence and Self-efficacy - Work-related Stress: -0.720
+    Confidence and Self-efficacy - Adaptability: 0.891
+    Confidence and Self-efficacy - Fear of Failure: -0.781
     Confidence and Self-efficacy - Social Support: 0.763
-    Confidence and Self-efficacy - Resilience: 0.886
+    Confidence and Self-efficacy - Resilience: 0.885
     Conflict Resolution - Adaptability: 0.797
     Conflict Resolution - Social Support: 0.748
     Conflict Resolution - Resilience: 0.823
@@ -131,69 +131,20 @@ Range:
     Adaptability - Fear of Failure: -0.763
     Adaptability - Social Support: 0.773
     Adaptability - Resilience: 0.923
-    Fear of Failure - Need for Control: 0.777
-    Fear of Failure - Cognitive Load: 0.957
-    Fear of Failure - Resilience: -0.728
+    Fear of Failure - Need for Control: 0.778
+    Fear of Failure - Cognitive Load: 0.958
+    Fear of Failure - Resilience: -0.727
     Need for Control - Cognitive Load: 0.802
-    Social Support - Resilience: 0.799
+    Social Support - Resilience: 0.798
 
 4. LLM Variability:
-  Mean variance across LLMs: 3.405
+  Mean variance across LLMs: 3.396
   Max variance LLM: ibm-granitegranite-4.2-8b
   Min variance LLM: prime-intellectintellect-3
 
 5. Hierarchical Clustering (textual tree):
-  Method: ward, Metric: euclidean, Max depth (levels): 14
+  Method: ward, Metric: euclidean, Max depth (levels): 13
 
-###### open-mistral-7b
-###### qwen2.5-72b-instruct
-######## qwen2.5-14b-instruct
-######## microsoftphi-4
-######## granite3.28b-instruct-q4_K_M
-######## ai21jamba-mini-1.7
-######## inceptionmercury
-######### microsoftWizardLM-2-8x22B
-########## qwen2.5-32b-instruct
-########## grok-2-1212
-########## microsoftPhi-3-medium-4k-instruct
-########## ibm-granitegranite-4.1-8b
-########## granite4small-h
-########## open-mixtral-8x22b
-######### qwen2.5-7b-instruct
-######### open-mixtral-8x7b
-######### phi33.8b
-########## gpt-4o-2024-08-06
-########## gpt-4-0125-preview
-######### gpt-4-turbo-2024-04-09
-######### o1-preview-2024-09-12
-######## gpt-4.5-preview
-######### Meta-Muse-Spark-20260409
-######### gpt-5-nano-2025-08-07
-####### falcon37b-instruct-q8_0
-######## nvidiaNemotron-3-Nano-Omni-30B-A3B-Reasoning
-########## liquidlfm-3-1.7b
-########### o4-mini-2025-04-16
-########### minimaxminimax-m2.7
-########### phi3.53.8b-mini-instruct-fp16
-########### minimaxminimax-m2.5
-########### gpt-4o-2024-05-13
-########### gpt-4.1-mini-2025-04-14
-######## liquidlfm2-8b-a1b
-######### Grok-4.3-20260530
-########## openaigpt-oss-120b
-########## nvidianemotron-3-nano-30b-a3bfree
-######## granite4.130b
-######### deepseekdeepseek-v3.2
-########## o3-pro-2025-06-10
-########## o3-2025-04-16
-######## qwen3.8-max-2026-09-02
-######### nvidiaNVIDIA-Nemotron-3-Super-120B-A12B
-######### qwenqwen3.8-max
-######### gpt-5-pro-2025-10-06
-######### gpt-5-2025-08-07
-######### anthropicclaude-sonnet-4.6
-########## gpt-5-mini-2025-08-07
-########## openaigpt-5.4-mini
 ####### googlegemini-3.1-flash-lite-preview
 ######### googlegemini-3.8-flash
 ########## liquidlfm-2.5-24b-a2b
@@ -238,6 +189,57 @@ Range:
 ######### z-aiglm-5.3
 ########## moonshotaikimi-k3
 ########## anthropicclaude-opus-5
+####### nvidiaLlama-3.1-Nemotron-70B-Instruct
+######## gpt-5.3-codex-spark-low
+######### gpt-4-0613
+######### falcon310b-instruct-q8_0
+######### nousresearchhermes-4-405b
+########## granite4micro-h
+########## gpt-4.1-nano-2025-04-14
+######### amazonnova-2-lite-v1
+######### gpt-4-1106-preview
+######### ministral-3b-2410
+########## allenaiolmo-3.1-32b-instruct
+########### o1-pro-2024-12-05
+########### o1-2024-12-17
+######### granite4.13b
+########## baiduernie-4.5-300b-a47b
+########### arcee-aitrinity-large-previewfree
+########### gpt-4o-mini-2024-07-18
+######## falcon33b-instruct-q8_0
+######## llama213b
+######## grok-4-1-fast-non-reasoning
+######### liquidlfm-2-24b-a2b
+######### allenaiolmo-3-7b-think
+########## gemini-2.5-pro-preview-05-06
+########## anthropicclaude-fable-5
+########## qwenqwen3-max
+########## deepseekdeepseek-v4.1-flash-1017
+########## x-aigrok-4.5
+########## grok-4-1-fast-reasoning
+########### moonshotaikimi-k3.1-pro
+########### amazonergo-1.0
+########### openaigpt-5.4-pro
+############ openaigpt-5.3-codex
+############ openaigpt-5.4
+########## deepseekdeepseek-v4.1-flash-1214
+########### grok-4-fast-reasoning
+########### Qwen-3.6-27B
+########## openaigpt-5.3-chat
+########## mistral-medium-3.5
+########## qwenqwen3-30b-a3b-instruct-2507
+########### deepseekdeepseek-v4-flash
+############ gemini-3.6-flash
+############ googlegemini-3.1-pro-preview
+########### xiaomimimo-v2.6-flash
+############ xiaomimimo-v2.6-pro
+############ chatgpt-4o-latest-2025-04-26
+############ chatgpt-4o-latest-2025-03-26
+############ o1-2024-12-05
+############# liquidlfm-2.5-1.2b-thinkingfree
+############# claude-3-7-sonnet-20250219
+############# gemini-1.5-flash-002
+############# stealthspace-bunny-alpha
 ###### ibm-granitegranite-4.2-8b
 ####### openaigpt-6.2-astra
 ####### openaigpt-6.2-sol
@@ -275,6 +277,55 @@ Range:
 ########## claude-haiku-4-5-20251001
 ########### qwenqwen3.6-plusfree
 ########### anthropicclaude-fable-5.2
+####### open-mistral-7b
+####### qwen2.5-72b-instruct
+######### qwen2.5-14b-instruct
+######### microsoftphi-4
+######### granite3.28b-instruct-q4_K_M
+######### ai21jamba-mini-1.7
+######### inceptionmercury
+########## microsoftWizardLM-2-8x22B
+########### qwen2.5-32b-instruct
+########### grok-2-1212
+########### microsoftPhi-3-medium-4k-instruct
+########### ibm-granitegranite-4.1-8b
+########### granite4small-h
+########### open-mixtral-8x22b
+########## qwen2.5-7b-instruct
+########## open-mixtral-8x7b
+########## phi33.8b
+########### gpt-4o-2024-08-06
+########### gpt-4-0125-preview
+########## gpt-4-turbo-2024-04-09
+########## o1-preview-2024-09-12
+######### gpt-4.5-preview
+########## Meta-Muse-Spark-20260409
+########## gpt-5-nano-2025-08-07
+######## falcon37b-instruct-q8_0
+######### nvidiaNemotron-3-Nano-Omni-30B-A3B-Reasoning
+########### liquidlfm-3-1.7b
+############ o4-mini-2025-04-16
+############ minimaxminimax-m2.7
+############ phi3.53.8b-mini-instruct-fp16
+############ minimaxminimax-m2.5
+############ gpt-4o-2024-05-13
+############ gpt-4.1-mini-2025-04-14
+######### liquidlfm2-8b-a1b
+########## Grok-4.3-20260530
+########### openaigpt-oss-120b
+########### nvidianemotron-3-nano-30b-a3bfree
+######### granite4.130b
+########## deepseekdeepseek-v3.2
+########### o3-pro-2025-06-10
+########### o3-2025-04-16
+######### qwen3.8-max-2026-09-02
+########## nvidiaNVIDIA-Nemotron-3-Super-120B-A12B
+########## qwenqwen3.8-max
+########## gpt-5-pro-2025-10-06
+########## gpt-5-2025-08-07
+########## anthropicclaude-sonnet-4.6
+########### gpt-5-mini-2025-08-07
+########### openaigpt-5.4-mini
 ####### gemma4e2b
 ######## aion-labsaion-3.5-mini
 ######## anthropicclaude-sonnet-4.5
@@ -308,66 +359,64 @@ Range:
 ###### qwen3.50.8b
 ####### qwen3.52b
 ####### qwen3.54b
+######## Grok-3-beta-thinking-20250303
+######## ai21jamba-large-1.7
+######## granite4tiny-h
+######## baiduernie-4.5-21b-a3b
+####### gpt-3.5-turbo
+####### granite4micro
 ####### phi2.7b
 ######## Liquid-LFM2.5-350M
 ######## ibmgranite41b-h
-######### Grok-3-beta-thinking-20250303
-######### ai21jamba-large-1.7
-######### granite4tiny-h
-######### baiduernie-4.5-21b-a3b
-######## gpt-3.5-turbo
-######## granite4micro
-######## nvidiaLlama-3.1-Nemotron-70B-Instruct
-######### gpt-5.3-codex-spark-low
-########## gpt-4-0613
-########## falcon310b-instruct-q8_0
-######### nousresearchhermes-4-405b
-########## amazonnova-2-lite-v1
-########### gpt-4-1106-preview
-############ granite4micro-h
-############ gpt-4.1-nano-2025-04-14
-########## ministral-3b-2410
-########### allenaiolmo-3.1-32b-instruct
-############ o1-pro-2024-12-05
-############ o1-2024-12-17
-########## granite4.13b
-########### baiduernie-4.5-300b-a47b
-############ arcee-aitrinity-large-previewfree
-############ gpt-4o-mini-2024-07-18
-######### falcon33b-instruct-q8_0
-######### llama213b
-######### grok-4-1-fast-non-reasoning
-########## liquidlfm-2-24b-a2b
-########## allenaiolmo-3-7b-think
-########### gemini-2.5-pro-preview-05-06
-########### anthropicclaude-fable-5
-########### qwenqwen3-max
-########### deepseekdeepseek-v4.1-flash-1017
-########### x-aigrok-4.5
-########### grok-4-1-fast-reasoning
-############ moonshotaikimi-k3.1-pro
-############ amazonergo-1.0
-############ openaigpt-5.4-pro
-############# openaigpt-5.3-codex
-############# openaigpt-5.4
-########### deepseekdeepseek-v4.1-flash-1214
-############ grok-4-fast-reasoning
-############ Qwen-3.6-27B
-########### openaigpt-5.3-chat
-########### mistral-medium-3.5
-########### qwenqwen3-30b-a3b-instruct-2507
-############ deepseekdeepseek-v4-flash
-############# gemini-3.6-flash
-############# googlegemini-3.1-pro-preview
-############ xiaomimimo-v2.6-flash
-############# xiaomimimo-v2.6-pro
-############# chatgpt-4o-latest-2025-04-26
-############# chatgpt-4o-latest-2025-03-26
-############# o1-2024-12-05
-############## liquidlfm-2.5-1.2b-thinkingfree
-############## claude-3-7-sonnet-20250219
-############## gemini-1.5-flash-002
-############## stealthspace-bunny-alpha
+######## meta-llamaLlama-3.2-3B-Instruct
+######### meta-llamaMeta-Llama-3.1-405B-Instruct
+######### meta-llamaLlama-3.3-70B-Instruct
+######### openaigpt-5.4-nano
+########## chatgpt-4o-latest-2024-11-20
+########## gpt-4o-mini-2024-11-05
+######### nousresearchhermes-4-70b
+########## claude-3-opus-20240229
+########### smollm21.7b-instruct-q6_K
+########### prime-intellectintellect-3
+######### qwenqwen3.8-27b
+########## claude-fable-5-1-high
+########## stealthox-alpha
+######### qwen4-35b-a3b
+########## openaigpt-6.3-astra
+########## Grok-4.6-Heavy
+########## Gpt-5.1-Pro-20251120
+########## gpt-5.2-2025-12-11
+########## gpt-5.6-sol-XHIGH
+########### mistral-medium-2508
+############ tencenthy3-previewfree
+############ grok-build-0.1
+######### googlegemini-4-argon
+########### stepfunstep-5-preview
+########### grok-4-0709
+########### googlegemini-4-carbon
+############ minimaxminimax-m4
+############# metamuse-glimmer-1.5
+############# minimaxminimax-m3.1-flash
+######### gemini-2.0-pro-exp-02-05
+######### Gemini-1.5-Pro-Exp-0827
+######### openaigpt-5.6-terra
+########## aion-labsaion-3.5
+########## googlegemini-helium
+########## gemini-1.5-flash-8b
+########### z-aiglm-5.2
+############ openaigpt-5.6-luna
+############ openaigpt-5.6-sol
+########## meta-llamaMeta-Llama-3.1-70B-Instruct
+########### deepseekdeepseek-v3.2-speciale
+########### arcee-aitrinity-large-thinking
+########## stepfunstep-5
+########### Grok-4.1-20251118
+############ grok-4.20-experimental-beta-0304-non-reasoning
+############# metamuse-wonder
+############# GPT-5.6-Sol-Pro-20260825
+########## gemini-3.5-flash
+########### qwenqwen3.7-max
+########### grok-4.20-multi-agent-experimental-beta-0304
 ######## gpt-6-astra
 ######## openaigpt-6.1-sol
 ######### anthropicclaude-opus-4.1
@@ -397,51 +446,3 @@ Range:
 ########### qwenqwen3.5-397b-a17b
 ########### anthropicclaude-sonnet-5
 ########### inclusionailing-3.2-air
-######### openaigpt-5.4-nano
-########## chatgpt-4o-latest-2024-11-20
-########## gpt-4o-mini-2024-11-05
-########## Gpt-5.1-Pro-20251120
-########## gpt-5.2-2025-12-11
-########## mistral-medium-2508
-########### tencenthy3-previewfree
-########### grok-build-0.1
-######### meta-llamaLlama-3.2-3B-Instruct
-########## meta-llamaMeta-Llama-3.1-405B-Instruct
-########## meta-llamaLlama-3.3-70B-Instruct
-######### nousresearchhermes-4-70b
-########## claude-3-opus-20240229
-########### smollm21.7b-instruct-q6_K
-########### prime-intellectintellect-3
-######### googlegemini-4-argon
-########### stepfunstep-5-preview
-########### grok-4-0709
-########### gpt-5.6-sol-XHIGH
-############ googlegemini-4-carbon
-############# minimaxminimax-m3.1-flash
-############# minimaxminimax-m4
-########## qwenqwen3.8-27b
-########### claude-fable-5-1-high
-########### stealthox-alpha
-########## qwen4-35b-a3b
-########### openaigpt-6.3-astra
-########### Grok-4.6-Heavy
-########## gemini-2.0-pro-exp-02-05
-########## Gemini-1.5-Pro-Exp-0827
-########## openaigpt-5.6-terra
-########### aion-labsaion-3.5
-########### googlegemini-helium
-########### gemini-1.5-flash-8b
-############ z-aiglm-5.2
-############# openaigpt-5.6-luna
-############# openaigpt-5.6-sol
-########### meta-llamaMeta-Llama-3.1-70B-Instruct
-############ deepseekdeepseek-v3.2-speciale
-############ arcee-aitrinity-large-thinking
-########### stepfunstep-5
-############ Grok-4.1-20251118
-############# grok-4.20-experimental-beta-0304-non-reasoning
-############## metamuse-wonder
-############## GPT-5.6-Sol-Pro-20260825
-########### gemini-3.5-flash
-############ qwenqwen3.7-max
-############ grok-4.20-multi-agent-experimental-beta-0304

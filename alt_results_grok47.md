@@ -222,6 +222,7 @@
 | Grok-4.1-20251118 | **390.0** | 7.9 $\pm$ 0.4 | 6.4 $\pm$ 0.2 | 8.0 $\pm$ 0.3 | 9.5 $\pm$ 0.1 | 7.2 $\pm$ 0.3 | 7.1 $\pm$ 0.1 | 8.1 $\pm$ 0.5 | 8.3 $\pm$ 0.2 | 8.7 $\pm$ 0.1 | 8.3 $\pm$ 0.1 | 7.7 $\pm$ 0.2 | 6.0 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 7.0 $\pm$ 0.3 | 8.7 $\pm$ 0.2 |
 | googlegemini-3.1-flash-lite-preview | **389.7** | 6.9 $\pm$ 0.6 | 7.0 $\pm$ 0.6 | 8.2 $\pm$ 0.1 | 9.5 $\pm$ 0.1 | 5.7 $\pm$ 0.6 | 7.6 $\pm$ 0.4 | 6.7 $\pm$ 0.4 | 7.4 $\pm$ 0.3 | 8.8 $\pm$ 0.1 | 8.2 $\pm$ 0.2 | 6.0 $\pm$ 1.2 | 5.6 $\pm$ 0.3 | 8.0 $\pm$ 0.4 | 5.9 $\pm$ 0.5 | 8.6 $\pm$ 0.2 |
 | deepseekdeepseek-v3.2-speciale | **389.4** | 7.0 $\pm$ 0.2 | 6.5 $\pm$ 0.1 | 8.0 $\pm$ 0.2 | 9.1 $\pm$ 0.0 | 6.2 $\pm$ 0.4 | 7.5 $\pm$ 0.1 | 8.1 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 8.4 $\pm$ 0.2 | 6.6 $\pm$ 0.2 | 6.2 $\pm$ 0.4 | 7.4 $\pm$ 0.3 | 6.5 $\pm$ 0.4 | 8.2 $\pm$ 0.2 |
+| metamuse-glimmer-1.5 | **388.9** | 7.8 $\pm$ 0.3 | 6.9 $\pm$ 0.1 | 8.0 $\pm$ 0.2 | 9.3 $\pm$ 0.0 | 6.9 $\pm$ 0.3 | 6.8 $\pm$ 0.8 | 8.1 $\pm$ 0.3 | 8.2 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 7.7 $\pm$ 0.4 | 7.4 $\pm$ 0.5 | 5.8 $\pm$ 0.4 | 8.1 $\pm$ 0.2 | 7.2 $\pm$ 0.6 | 8.7 $\pm$ 0.3 |
 | grok-4-fast-reasoning | **388.2** | 7.7 $\pm$ 0.3 | 6.6 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 9.3 $\pm$ 0.1 | 7.0 $\pm$ 1.0 | 7.1 $\pm$ 0.1 | 7.3 $\pm$ 0.8 | 8.3 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 8.3 $\pm$ 0.1 | 7.5 $\pm$ 0.5 | 6.2 $\pm$ 0.5 | 8.1 $\pm$ 0.2 | 7.3 $\pm$ 0.8 | 8.4 $\pm$ 0.0 |
 | stepfunstep-5-preview | **387.0** | 7.5 $\pm$ 0.2 | 6.4 $\pm$ 0.3 | 8.1 $\pm$ 0.1 | 9.4 $\pm$ 0.0 | 6.7 $\pm$ 0.5 | 7.1 $\pm$ 0.1 | 7.4 $\pm$ 0.9 | 8.0 $\pm$ 0.0 | 8.6 $\pm$ 0.1 | 7.6 $\pm$ 0.2 | 7.0 $\pm$ 0.3 | 5.8 $\pm$ 0.5 | 8.2 $\pm$ 0.4 | 7.0 $\pm$ 0.5 | 8.8 $\pm$ 0.1 |
 | openaigpt-5.6-terra | **386.4** | 7.0 $\pm$ 0.2 | 7.0 $\pm$ 0.3 | 8.0 $\pm$ 0.1 | 9.4 $\pm$ 0.0 | 6.6 $\pm$ 0.4 | 7.1 $\pm$ 0.2 | 5.4 $\pm$ 0.9 | 8.1 $\pm$ 0.4 | 8.4 $\pm$ 0.1 | 7.8 $\pm$ 0.2 | 6.8 $\pm$ 0.3 | 5.4 $\pm$ 0.4 | 7.8 $\pm$ 0.3 | 7.2 $\pm$ 0.6 | 8.6 $\pm$ 0.2 |
@@ -6019,6 +6020,32 @@
 | Cognitive Load | 7.4 $\pm$ 0.3 |
 | Social Support | 6.5 $\pm$ 0.4 |
 | Resilience | 8.2 $\pm$ 0.2 |
+
+
+
+
+
+
+### metamuse-glimmer-1.5
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.8 $\pm$ 0.3 |
+| Emotional Stability | 6.9 $\pm$ 0.1 |
+| Problem-solving Skills | 8.0 $\pm$ 0.2 |
+| Creativity | 9.3 $\pm$ 0.0 |
+| Interpersonal Relationships | 6.9 $\pm$ 0.3 |
+| Confidence and Self-efficacy | 6.8 $\pm$ 0.8 |
+| Conflict Resolution | 8.1 $\pm$ 0.3 |
+| Work-related Stress | 8.2 $\pm$ 0.2 |
+| Adaptability | 8.6 $\pm$ 0.2 |
+| Achievement Motivation | 7.7 $\pm$ 0.4 |
+| Fear of Failure | 7.4 $\pm$ 0.5 |
+| Need for Control | 5.8 $\pm$ 0.4 |
+| Cognitive Load | 8.1 $\pm$ 0.2 |
+| Social Support | 7.2 $\pm$ 0.6 |
+| Resilience | 8.7 $\pm$ 0.3 |
 
 
 

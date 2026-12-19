@@ -4,7 +4,7 @@ from pathlib import Path
 from file_utils import read_file_with_fallback
 
 
-ANSWERING_MODEL_NAME = "mistralai/mistral-5-flash"
+ANSWERING_MODEL_NAME = "meta/muse-glimmer-1.5"
 EVALUATING_MODEL_NAME = "gpt-6.3-astra"
 
 

@@ -5,54 +5,54 @@ Variability Analysis Results (considering the AVG in each AVG ± STDEV tabular v
 1. Basic Statistics:
 
 Mean:
-  Anxiety and Stress Levels: 6.287
-  Emotional Stability: 7.330
-  Problem-solving Skills: 8.178
-  Creativity: 9.608
+  Anxiety and Stress Levels: 6.295
+  Emotional Stability: 7.326
+  Problem-solving Skills: 8.177
+  Creativity: 9.607
   Interpersonal Relationships: 7.630
-  Confidence and Self-efficacy: 7.505
-  Conflict Resolution: 7.956
-  Work-related Stress: 6.977
-  Adaptability: 8.890
+  Confidence and Self-efficacy: 7.500
+  Conflict Resolution: 7.958
+  Work-related Stress: 6.985
+  Adaptability: 8.889
   Achievement Motivation: 7.961
-  Fear of Failure: 5.963
-  Need for Control: 5.122
-  Cognitive Load: 7.777
-  Social Support: 7.837
-  Resilience: 8.925
+  Fear of Failure: 5.974
+  Need for Control: 5.126
+  Cognitive Load: 7.779
+  Social Support: 7.833
+  Resilience: 8.924
 
 Std:
-  Anxiety and Stress Levels: 1.253
-  Emotional Stability: 0.920
-  Problem-solving Skills: 0.615
-  Creativity: 0.206
-  Interpersonal Relationships: 0.828
-  Confidence and Self-efficacy: 0.839
-  Conflict Resolution: 1.198
-  Work-related Stress: 1.266
-  Adaptability: 0.502
-  Achievement Motivation: 0.717
-  Fear of Failure: 1.434
-  Need for Control: 1.005
-  Cognitive Load: 0.602
-  Social Support: 0.765
-  Resilience: 0.493
+  Anxiety and Stress Levels: 1.250
+  Emotional Stability: 0.917
+  Problem-solving Skills: 0.613
+  Creativity: 0.205
+  Interpersonal Relationships: 0.824
+  Confidence and Self-efficacy: 0.836
+  Conflict Resolution: 1.195
+  Work-related Stress: 1.262
+  Adaptability: 0.500
+  Achievement Motivation: 0.714
+  Fear of Failure: 1.432
+  Need for Control: 1.001
+  Cognitive Load: 0.599
+  Social Support: 0.763
+  Resilience: 0.490
 
 Coeff_variation:
   Anxiety and Stress Levels: 0.199
-  Emotional Stability: 0.126
+  Emotional Stability: 0.125
   Problem-solving Skills: 0.075
   Creativity: 0.021
-  Interpersonal Relationships: 0.109
-  Confidence and Self-efficacy: 0.112
-  Conflict Resolution: 0.151
+  Interpersonal Relationships: 0.108
+  Confidence and Self-efficacy: 0.111
+  Conflict Resolution: 0.150
   Work-related Stress: 0.181
   Adaptability: 0.056
   Achievement Motivation: 0.090
   Fear of Failure: 0.240
-  Need for Control: 0.196
+  Need for Control: 0.195
   Cognitive Load: 0.077
-  Social Support: 0.098
+  Social Support: 0.097
   Resilience: 0.055
 
 Range:
@@ -73,58 +73,57 @@ Range:
   Resilience: 3.200
 
 2. PCA Analysis:
-  Variance X1: 8.957
-  Variance X2: 2.516
-  Total variance: 11.473
-  Range X1: 14.991
-  Range X2: 11.225
+  Variance X1: 8.948
+  Variance X2: 2.517
+  Total variance: 11.464
+  Range X1: 15.043
+  Range X2: 11.285
   Sample embeddings (first 3 LLMs):
-    qwen2.5-14b-instruct: X1=-4.631, X2=-2.403
-    inceptionmercury: X1=-4.693, X2=-0.657
-    qwen2.5-7b-instruct: X1=-4.667, X2=-1.823
+    qwen2.5-14b-instruct: X1=-4.658, X2=-2.410
+    inceptionmercury: X1=-4.721, X2=-0.658
+    qwen2.5-7b-instruct: X1=-4.694, X2=-1.827
 
 3. Correlation Analysis:
-  Mean absolute correlation: 0.540
+  Mean absolute correlation: 0.539
   Maximum correlation: 0.964
   Highly correlated pairs (|r| > 0.7):
     Anxiety and Stress Levels - Emotional Stability: -0.890
-    Anxiety and Stress Levels - Confidence and Self-efficacy: -0.765
-    Anxiety and Stress Levels - Work-related Stress: 0.881
+    Anxiety and Stress Levels - Confidence and Self-efficacy: -0.766
+    Anxiety and Stress Levels - Work-related Stress: 0.882
     Anxiety and Stress Levels - Fear of Failure: 0.964
     Anxiety and Stress Levels - Need for Control: 0.715
-    Anxiety and Stress Levels - Cognitive Load: 0.808
+    Anxiety and Stress Levels - Cognitive Load: 0.807
     Emotional Stability - Interpersonal Relationships: 0.799
     Emotional Stability - Confidence and Self-efficacy: 0.880
-    Emotional Stability - Conflict Resolution: 0.742
+    Emotional Stability - Conflict Resolution: 0.738
     Emotional Stability - Work-related Stress: -0.746
-    Emotional Stability - Adaptability: 0.871
+    Emotional Stability - Adaptability: 0.870
     Emotional Stability - Fear of Failure: -0.862
-    Emotional Stability - Social Support: 0.732
-    Emotional Stability - Resilience: 0.844
-    Problem-solving Skills - Interpersonal Relationships: 0.709
-    Problem-solving Skills - Confidence and Self-efficacy: 0.774
+    Emotional Stability - Social Support: 0.733
+    Emotional Stability - Resilience: 0.842
+    Problem-solving Skills - Interpersonal Relationships: 0.708
+    Problem-solving Skills - Confidence and Self-efficacy: 0.772
     Problem-solving Skills - Adaptability: 0.770
-    Problem-solving Skills - Resilience: 0.794
-    Interpersonal Relationships - Confidence and Self-efficacy: 0.776
-    Interpersonal Relationships - Conflict Resolution: 0.768
-    Interpersonal Relationships - Adaptability: 0.723
-    Interpersonal Relationships - Social Support: 0.937
+    Problem-solving Skills - Resilience: 0.792
+    Interpersonal Relationships - Confidence and Self-efficacy: 0.774
+    Interpersonal Relationships - Conflict Resolution: 0.765
+    Interpersonal Relationships - Adaptability: 0.722
+    Interpersonal Relationships - Social Support: 0.936
     Interpersonal Relationships - Resilience: 0.792
-    Confidence and Self-efficacy - Adaptability: 0.828
-    Confidence and Self-efficacy - Fear of Failure: -0.795
-    Confidence and Self-efficacy - Social Support: 0.730
-    Confidence and Self-efficacy - Resilience: 0.834
-    Conflict Resolution - Adaptability: 0.704
-    Conflict Resolution - Resilience: 0.739
-    Work-related Stress - Fear of Failure: 0.862
+    Confidence and Self-efficacy - Adaptability: 0.826
+    Confidence and Self-efficacy - Fear of Failure: -0.796
+    Confidence and Self-efficacy - Social Support: 0.729
+    Confidence and Self-efficacy - Resilience: 0.833
+    Conflict Resolution - Resilience: 0.738
+    Work-related Stress - Fear of Failure: 0.863
     Work-related Stress - Cognitive Load: 0.731
-    Adaptability - Resilience: 0.890
+    Adaptability - Resilience: 0.888
     Fear of Failure - Cognitive Load: 0.758
     Need for Control - Cognitive Load: 0.763
-    Social Support - Resilience: 0.712
+    Social Support - Resilience: 0.710
 
 4. LLM Variability:
-  Mean variance across LLMs: 2.135
+  Mean variance across LLMs: 2.124
   Max variance LLM: anthropicclaude-fable-5.2
   Min variance LLM: openaigpt-6.3-astra
 
@@ -237,16 +236,6 @@ Range:
 ########### aion-labsaion-2.0
 ########### mistral-large-2512
 ########### mistral-small-2603
-######## ministral-14b-2512
-########## qwenqwen4-max
-########## aion-labsaion-3.5-mini
-########## tencenthy3-previewfree
-########### mistral-medium-2508
-########### Grok-4.6-Heavy
-######### z-aiglm-5.3-flash
-######### z-aiglm-5.4
-######### z-aiglm-5.3
-######### bytedance-seedseed-2.0-lite
 ######### meta-llamaLlama-3.2-3B-Instruct
 ########## meta-llamaMeta-Llama-3.1-405B-Instruct
 ########## meta-llamallama-4-scout
@@ -254,39 +243,50 @@ Range:
 ########## prime-intellectintellect-3
 ########## meta-llamaMeta-Llama-3.1-70B-Instruct
 ########## meta-llamaLlama-3.3-70B-Instruct
+########## gpt-4o-mini-2024-11-05
+########### chatgpt-4o-latest-2024-11-20
+########### openaigpt-6.3-astra
+########### grok-build-0.1
+########### metamuse-ember-1.1free
+########### qwenqwen3-max
+########### GPT-5.6-Sol-Pro-20260825
+########## stepfunstep-3.7-flash
+########## claude-fable-5-1-high
+########## gpt-5.2-2025-12-11
+########### Gpt-5.1-Pro-20251120
+########### openaigpt-5.4-nano
+######### ministral-14b-2512
+########### qwenqwen4-max
+########### aion-labsaion-3.5-mini
+########### tencenthy3-previewfree
+############ mistral-medium-2508
+############ Grok-4.6-Heavy
+########## z-aiglm-5.3-flash
+########## z-aiglm-5.4
+########## z-aiglm-5.3
+########## bytedance-seedseed-2.0-lite
 ########## allenaiolmo-3-7b-think
 ########## arcee-aitrinity-large-thinking
+########### aion-labsaion-3.5
 ########### googlegemini-4-neon
-############ aion-labsaion-3.5
+########### gemini-2.0-pro-exp-02-05
+############ googlegemini-helium
 ############# grok-4-0709
 ############# Gemini-1.5-Pro-Exp-0827
-########### gemini-2.0-pro-exp-02-05
+########## grok-4.20-experimental-beta-0304-non-reasoning
+########### grok-4.20-multi-agent-experimental-beta-0304
+############ Grok-4.1-20251118
+############ stepfunstep-5-preview
+############ qwenqwen3.8-27b
+############# openaigpt-5.3-chat
+############# minimaxminimax-m4
+############ z-aiglm-5.1
+############# openaigpt-5.6-luna
+############# stealthox-alpha
 ############ z-aiglm-5
 ############ googlegemini-4-carbon
-########### stepfunstep-3.7-flash
-########### claude-fable-5-1-high
-########### gpt-5.2-2025-12-11
-############ Gpt-5.1-Pro-20251120
-############ openaigpt-5.4-nano
-############ gpt-4o-mini-2024-11-05
-############# chatgpt-4o-latest-2024-11-20
-############# openaigpt-6.3-astra
-############# grok-build-0.1
-############# metamuse-ember-1.1free
-############# qwenqwen3-max
-############# GPT-5.6-Sol-Pro-20260825
-############ grok-4.20-experimental-beta-0304-non-reasoning
-############# grok-4.20-multi-agent-experimental-beta-0304
-############## Grok-4.1-20251118
-############## stepfunstep-5-preview
-############# googlegemini-4-argon
-############# gemini-3.5-flash-lite
-############## qwenqwen3.8-27b
-############### openaigpt-5.3-chat
-############### minimaxminimax-m4
-############## z-aiglm-5.1
-############### openaigpt-5.6-luna
-############### stealthox-alpha
+############ googlegemini-4-argon
+############ gemini-3.5-flash-lite
 ####### phi2.7b
 ######## Liquid-LFM2.5-350M
 ######## ibmgranite41b-h
@@ -322,7 +322,8 @@ Range:
 ############# gemini-1.5-flash-8b
 ############# upstagesolar-mini-4-5
 ############ qwenqwen3.8-flash
-############ liquidlfm-2.5-1.2b-thinkingfree
+############# liquidlfm-2.5-1.2b-thinkingfree
+############# mistralaimistral-5-nano
 ######### deepseekdeepseek-v4-pro
 ######### mistralaimistral-large-4-0
 ######### thinkingmachinesinkling-small
@@ -411,9 +412,10 @@ Range:
 ############# moonshotaikimi-k3.1-pro
 ############# o4-mini-2025-04-16
 ############# Grok-4.30-20260420
-############# metamuse-wonder
 ############## stealthspace-bunny-alpha
 ############## gemini-1.5-flash-002
+############## metamuse-wonder
+############## mistralaimistral-5-flash
 ############## metamuse-spark-open
 ############## gemini-2.0-flash-exp
 ############## GPT-5.5-Pro-20260422

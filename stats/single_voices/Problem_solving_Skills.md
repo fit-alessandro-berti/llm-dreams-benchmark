@@ -210,6 +210,7 @@
 | openaigpt-5.6-terra | 8.286 |
 | z-aiglm-5.1 | 8.286 |
 | Grok-4.1-20251118 | 8.271 |
+| metamuse-glimmer-1.5 | 8.271 |
 | metamuse-spark-open | 8.271 |
 | moonshotaikimi-k3 | 8.271 |
 | qwenqwen3.6-plusfree | 8.271 |
@@ -234,7 +235,9 @@
 | o3-mini-20250131-HIGH | 8.214 |
 | thinkingmachinesinkling-small | 8.214 |
 | tencenthy4-flash | 8.200 |
+| anthropicclaude-opus-5.6 | 8.186 |
 | openaigpt-6.2-sol | 8.171 |
+| anthropicclaude-sonnet-5.6 | 8.157 |
 | openaigpt-6-luna | 8.157 |
 | ibmgranite41b-h | 8.143 |
 | qwen3.59b | 8.143 |

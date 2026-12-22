@@ -170,6 +170,7 @@
 | Qwen-3.6-Max-Preview | 8.071 |
 | qwenqwen3.8-2.4t-a95b | 8.071 |
 | ChatGPT-5.5-Instant-20260530 | 8.057 |
+| metamuse-glimmer-1.5 | 8.057 |
 | ministral-14b-2512 | 8.057 |
 | stepfunstep-5 | 8.057 |
 | xiaomimimo-v2.5 | 8.057 |
@@ -266,6 +267,7 @@
 | xiaomimimo-v2-pro | 7.586 |
 | anthropicclaude-sonnet-4.5 | 7.571 |
 | gemini-2.5-pro-preview-06-05 | 7.571 |
+| anthropicclaude-sonnet-5.6 | 7.543 |
 | deepseekdeepseek-v4-pro-0813 | 7.543 |
 | claude-opus-4-5-20251101 | 7.500 |
 | anthropicclaude-sonnet-5 | 7.486 |
@@ -287,6 +289,7 @@
 | qwenqwen4-max | 7.243 |
 | thinkingmachinesinkling | 7.229 |
 | claude-opus-4-7 | 7.214 |
+| anthropicclaude-opus-5.6 | 7.200 |
 | qwenqwen3.5-122b-a10b | 7.200 |
 | bytedance-seedseed-2.0-lite | 7.171 |
 | anthropicclaude-opus-4.1 | 7.100 |

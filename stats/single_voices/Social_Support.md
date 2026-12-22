@@ -106,6 +106,7 @@
 | metamuse-spark-1.2 | 8.129 |
 | minimaxminimax-m2.5 | 8.129 |
 | openaigpt-6.1-sol | 8.129 |
+| anthropicclaude-opus-5.6 | 8.114 |
 | o3-2025-04-16 | 8.100 |
 | upstagesolar-pro4 | 8.100 |
 | deepseekdeepseek-v4-flash-vision-exp | 8.086 |
@@ -260,11 +261,13 @@
 | grok-4.20-multi-agent-experimental-beta-0304 | 7.057 |
 | qwenqwen3.7-max | 7.057 |
 | gemini-3.5-flash | 7.043 |
+| metamuse-glimmer-1.5 | 7.029 |
 | ministral-14b-2512 | 7.014 |
 | openaigpt-5.3-chat | 7.000 |
 | aion-labsaion-3.5-mini | 6.986 |
 | z-aiglm-5 | 6.986 |
 | z-aiglm-5.1 | 6.986 |
+| anthropicclaude-sonnet-5.6 | 6.971 |
 | arcee-aitrinity-large-thinking | 6.971 |
 | mistralaimistral-large-4-0 | 6.957 |
 | qwenqwen3.8-27b | 6.943 |

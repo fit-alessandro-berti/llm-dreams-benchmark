@@ -160,6 +160,7 @@
 | poolsidelaguna-m.1free | 8.943 |
 | stealthspace-bunny-alpha | 8.943 |
 | anthropicclaude-fable-5 | 8.929 |
+| anthropicclaude-opus-5.6 | 8.929 |
 | deepseekdeepseek-v4-pro-0813 | 8.929 |
 | googlegemini-helium | 8.929 |
 | gpt-4.1-nano-2025-04-14 | 8.929 |
@@ -187,6 +188,7 @@
 | openaigpt-5.4-nano | 8.886 |
 | openaigpt-5.4-pro | 8.886 |
 | phi4-reasoning | 8.871 |
+| anthropicclaude-sonnet-5.6 | 8.871 |
 | qwenqwen3-max | 8.871 |
 | openaigpt-6.1-sol | 8.857 |
 | z-aiglm-5 | 8.857 |
@@ -207,6 +209,7 @@
 | Gpt-5.1-Pro-20251120 | 8.814 |
 | grok-4-0709 | 8.814 |
 | Grok-4.1-20251118 | 8.814 |
+| metamuse-glimmer-1.5 | 8.814 |
 | openaigpt-6.2-sol | 8.814 |
 | baiduernie-4.5-21b-a3b | 8.800 |
 | gpt-5-chat-latest-2025-08-19 | 8.800 |

@@ -152,6 +152,7 @@
 | openaigpt-5.6-sol | 8.929 |
 | stepfunstep-5 | 8.929 |
 | thinkingmachinesinkling-2-mini | 8.929 |
+| metamuse-glimmer-1.5 | 8.929 |
 | allenaiolmo-3.1-32b-instruct | 8.914 |
 | claude-3-7-sonnet-20250219 | 8.914 |
 | gemini-3-flash-preview | 8.914 |
@@ -189,6 +190,7 @@
 | googlegemini-3.1-pro-preview | 8.829 |
 | mistralaimistral-5-flash | 8.829 |
 | openrouterowl-alpha | 8.829 |
+| anthropicclaude-opus-5.6 | 8.814 |
 | baiduernie-4.5-21b-a3b | 8.814 |
 | gpt-6-astra | 8.814 |
 | openaigpt-6.3-astra | 8.814 |
@@ -271,6 +273,7 @@
 | meta-llamaLlama-3.2-3B-Instruct | 8.386 |
 | qwenqwen4-max | 8.371 |
 | z-aiglm-5.3-flash | 8.371 |
+| anthropicclaude-sonnet-5.6 | 8.357 |
 | claude-3-5-sonnet-20241022 | 8.343 |
 | quasar-438b | 8.343 |
 | googlegemini-4-neon | 8.314 |

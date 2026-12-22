@@ -45,6 +45,8 @@
 | ministral-14b-2512 | 8.171 |
 | minimaxminimax-m4 | 8.171 |
 | googlegemini-4-hydrogen | 8.157 |
+| anthropicclaude-sonnet-5.6 | 8.143 |
+| metamuse-glimmer-1.5 | 8.129 |
 | allenaiolmo-3-7b-think | 8.129 |
 | grok-4-1-fast-reasoning | 8.114 |
 | gemini-1.5-flash-8b | 8.100 |
@@ -203,6 +205,7 @@
 | anthropicclaude-haiku-5.5 | 7.171 |
 | deepseekdeepseek-v4.1-flash | 7.171 |
 | allenaiolmo-3.1-32b-instruct | 7.157 |
+| anthropicclaude-opus-5.6 | 7.157 |
 | ministral-3b-2410 | 7.143 |
 | liquidlfm-2.5-24b-a2b | 7.129 |
 | phi33.8b | 7.129 |

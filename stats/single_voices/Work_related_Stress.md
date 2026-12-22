@@ -50,9 +50,11 @@
 | aion-labsaion-2.0 | 7.971 |
 | z-aiglm-5.3 | 7.971 |
 | z-aiglm-5 | 7.929 |
+| anthropicclaude-sonnet-5.6 | 7.914 |
 | gpt-5.2-2025-12-11 | 7.886 |
 | claude-opus-4-7 | 7.871 |
 | Gemini-1.5-Pro-Exp-0827 | 7.871 |
+| metamuse-glimmer-1.5 | 7.871 |
 | z-aiglm-5.1 | 7.843 |
 | grok-4-fast-reasoning | 7.814 |
 | stepfunstep-5-preview | 7.814 |
@@ -188,6 +190,7 @@
 | liquidlfm-2.5-24b-a2b | 6.471 |
 | qwenqwen3-30b-a3b-instruct-2507 | 6.443 |
 | openaigpt-5.2-codex | 6.429 |
+| anthropicclaude-opus-5.6 | 6.414 |
 | allenaiolmo-3.1-32b-instruct | 6.400 |
 | anthropicclaude-haiku-5.5 | 6.371 |
 | openaigpt-6-sol | 6.371 |

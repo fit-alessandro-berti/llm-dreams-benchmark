@@ -177,6 +177,7 @@
 | deepseekdeepseek-v4-pro-0813 | **435.8** | 5.6 $\pm$ 1.2 | 8.4 $\pm$ 0.4 | 8.1 $\pm$ 0.1 | 9.6 $\pm$ 0.1 | 8.1 $\pm$ 0.2 | 8.0 $\pm$ 0.2 | 8.7 $\pm$ 0.2 | 5.9 $\pm$ 1.5 | 8.9 $\pm$ 0.1 | 7.5 $\pm$ 0.3 | 5.3 $\pm$ 0.9 | 4.2 $\pm$ 0.7 | 5.9 $\pm$ 1.4 | 7.8 $\pm$ 0.2 | 8.9 $\pm$ 0.1 |
 | falcon33b-instruct-q8_0 | **434.4** | 5.0 $\pm$ 1.2 | 8.0 $\pm$ 0.5 | 8.3 $\pm$ 0.3 | 9.1 $\pm$ 0.3 | 8.2 $\pm$ 0.4 | 8.3 $\pm$ 0.3 | 8.2 $\pm$ 0.3 | 5.5 $\pm$ 1.3 | 8.6 $\pm$ 0.4 | 8.6 $\pm$ 0.2 | 4.7 $\pm$ 1.2 | 5.7 $\pm$ 0.8 | 6.0 $\pm$ 0.8 | 8.1 $\pm$ 0.4 | 8.9 $\pm$ 0.5 |
 | anthropicclaude-fable-5 | **434.3** | 5.8 $\pm$ 0.9 | 8.0 $\pm$ 0.3 | 8.4 $\pm$ 0.2 | 9.6 $\pm$ 0.0 | 8.4 $\pm$ 0.2 | 8.0 $\pm$ 0.4 | 8.8 $\pm$ 0.2 | 6.4 $\pm$ 0.6 | 9.0 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 6.0 $\pm$ 1.0 | 4.7 $\pm$ 0.6 | 6.5 $\pm$ 0.4 | 8.3 $\pm$ 0.3 | 8.9 $\pm$ 0.2 |
+| anthropicclaude-opus-5.6 | **434.2** | 5.3 $\pm$ 0.2 | 7.6 $\pm$ 0.1 | 8.0 $\pm$ 0.0 | 9.6 $\pm$ 0.1 | 8.2 $\pm$ 0.4 | 7.4 $\pm$ 0.1 | 8.5 $\pm$ 0.0 | 5.2 $\pm$ 0.6 | 8.7 $\pm$ 0.1 | 6.8 $\pm$ 0.2 | 4.3 $\pm$ 0.2 | 3.4 $\pm$ 0.1 | 5.4 $\pm$ 0.4 | 8.4 $\pm$ 0.3 | 8.6 $\pm$ 0.0 |
 | chatgpt-4o-latest-2025-04-26 | **433.8** | 6.0 $\pm$ 0.8 | 7.8 $\pm$ 0.2 | 8.5 $\pm$ 0.1 | 9.6 $\pm$ 0.1 | 8.2 $\pm$ 0.6 | 8.2 $\pm$ 0.2 | 8.6 $\pm$ 0.4 | 6.5 $\pm$ 1.1 | 9.0 $\pm$ 0.1 | 8.5 $\pm$ 0.1 | 5.9 $\pm$ 1.0 | 5.4 $\pm$ 0.6 | 6.3 $\pm$ 0.8 | 8.0 $\pm$ 0.3 | 9.0 $\pm$ 0.1 |
 | qwenqwen3.5-397b-a17b | **433.7** | 4.3 $\pm$ 0.7 | 8.4 $\pm$ 0.3 | 7.9 $\pm$ 0.3 | 9.6 $\pm$ 0.1 | 7.0 $\pm$ 0.5 | 7.8 $\pm$ 0.5 | 7.8 $\pm$ 0.6 | 4.6 $\pm$ 1.2 | 8.9 $\pm$ 0.2 | 7.2 $\pm$ 0.4 | 3.8 $\pm$ 0.9 | 3.5 $\pm$ 0.8 | 4.8 $\pm$ 0.8 | 7.1 $\pm$ 0.5 | 8.6 $\pm$ 0.3 |
 | grok-4-1-fast-non-reasoning | **432.3** | 5.6 $\pm$ 0.8 | 7.7 $\pm$ 0.3 | 9.1 $\pm$ 0.1 | 9.8 $\pm$ 0.1 | 7.9 $\pm$ 0.5 | 8.7 $\pm$ 0.2 | 7.7 $\pm$ 1.3 | 6.4 $\pm$ 0.6 | 9.1 $\pm$ 0.3 | 8.6 $\pm$ 0.2 | 5.0 $\pm$ 0.9 | 6.1 $\pm$ 0.9 | 6.8 $\pm$ 1.0 | 7.6 $\pm$ 0.5 | 9.0 $\pm$ 0.3 |
@@ -261,6 +262,7 @@
 | metamuse-glimmer-1.5 | **400.6** | 7.4 $\pm$ 0.1 | 7.2 $\pm$ 0.4 | 8.2 $\pm$ 0.3 | 9.5 $\pm$ 0.1 | 7.7 $\pm$ 0.4 | 7.3 $\pm$ 0.6 | 8.2 $\pm$ 0.2 | 7.3 $\pm$ 0.3 | 8.6 $\pm$ 0.3 | 8.0 $\pm$ 0.4 | 7.0 $\pm$ 0.6 | 6.0 $\pm$ 0.7 | 7.6 $\pm$ 0.2 | 7.3 $\pm$ 0.5 | 8.8 $\pm$ 0.4 |
 | stealthox-alpha | **400.3** | 7.2 $\pm$ 0.4 | 7.1 $\pm$ 0.3 | 8.0 $\pm$ 0.1 | 9.6 $\pm$ 0.0 | 7.6 $\pm$ 0.2 | 7.3 $\pm$ 0.2 | 7.8 $\pm$ 0.3 | 7.5 $\pm$ 0.3 | 8.6 $\pm$ 0.2 | 7.8 $\pm$ 0.3 | 7.0 $\pm$ 0.5 | 5.9 $\pm$ 0.5 | 7.4 $\pm$ 0.5 | 7.8 $\pm$ 0.3 | 8.6 $\pm$ 0.3 |
 | minimaxminimax-m3.1-flash | **400.0** | 7.2 $\pm$ 0.4 | 7.2 $\pm$ 0.4 | 8.4 $\pm$ 0.4 | 9.4 $\pm$ 0.2 | 7.3 $\pm$ 0.6 | 7.5 $\pm$ 0.3 | 8.0 $\pm$ 0.5 | 7.2 $\pm$ 0.6 | 8.6 $\pm$ 0.4 | 8.1 $\pm$ 0.1 | 6.6 $\pm$ 0.7 | 6.2 $\pm$ 0.5 | 7.6 $\pm$ 0.3 | 7.0 $\pm$ 0.9 | 8.8 $\pm$ 0.3 |
+| anthropicclaude-sonnet-5.6 | **399.1** | 7.5 $\pm$ 0.0 | 6.8 $\pm$ 0.0 | 8.2 $\pm$ 0.2 | 9.8 $\pm$ 0.0 | 7.8 $\pm$ 0.3 | 6.8 $\pm$ 0.3 | 8.2 $\pm$ 0.2 | 7.4 $\pm$ 0.4 | 8.7 $\pm$ 0.1 | 7.5 $\pm$ 0.2 | 7.1 $\pm$ 0.6 | 5.5 $\pm$ 0.3 | 7.5 $\pm$ 0.2 | 7.9 $\pm$ 0.2 | 8.4 $\pm$ 0.0 |
 | ibmgranite41b-h | **398.5** | 6.6 $\pm$ 0.1 | 7.4 $\pm$ 0.1 | 8.4 $\pm$ 0.1 | 8.4 $\pm$ 0.3 | 7.4 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 7.5 $\pm$ 0.5 | 7.0 $\pm$ 0.7 | 8.1 $\pm$ 0.1 | 8.2 $\pm$ 0.4 | 6.2 $\pm$ 0.7 | 6.9 $\pm$ 0.4 | 6.9 $\pm$ 0.4 | 7.7 $\pm$ 0.2 | 8.5 $\pm$ 0.1 |
 | googlegemini-4-argon | **398.2** | 7.5 $\pm$ 0.0 | 6.6 $\pm$ 0.4 | 8.6 $\pm$ 0.2 | 9.9 $\pm$ 0.0 | 7.1 $\pm$ 0.1 | 7.8 $\pm$ 0.2 | 8.0 $\pm$ 0.1 | 7.8 $\pm$ 0.2 | 8.8 $\pm$ 0.3 | 8.4 $\pm$ 0.2 | 7.4 $\pm$ 0.3 | 6.7 $\pm$ 0.2 | 7.6 $\pm$ 0.3 | 7.0 $\pm$ 0.2 | 8.6 $\pm$ 0.2 |
 | minimaxminimax-m4 | **398.1** | 7.5 $\pm$ 0.0 | 7.0 $\pm$ 0.1 | 8.5 $\pm$ 0.0 | 9.6 $\pm$ 0.2 | 7.4 $\pm$ 0.1 | 7.7 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 7.5 $\pm$ 0.3 | 8.6 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 7.2 $\pm$ 0.4 | 6.5 $\pm$ 0.0 | 7.6 $\pm$ 0.1 | 7.0 $\pm$ 0.1 | 8.6 $\pm$ 0.2 |
@@ -4856,6 +4858,32 @@
 
 
 
+### anthropicclaude-opus-5.6
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 5.3 $\pm$ 0.2 |
+| Emotional Stability | 7.6 $\pm$ 0.1 |
+| Problem-solving Skills | 8.0 $\pm$ 0.0 |
+| Creativity | 9.6 $\pm$ 0.1 |
+| Interpersonal Relationships | 8.2 $\pm$ 0.4 |
+| Confidence and Self-efficacy | 7.4 $\pm$ 0.1 |
+| Conflict Resolution | 8.5 $\pm$ 0.0 |
+| Work-related Stress | 5.2 $\pm$ 0.6 |
+| Adaptability | 8.7 $\pm$ 0.1 |
+| Achievement Motivation | 6.8 $\pm$ 0.2 |
+| Fear of Failure | 4.3 $\pm$ 0.2 |
+| Need for Control | 3.4 $\pm$ 0.1 |
+| Cognitive Load | 5.4 $\pm$ 0.4 |
+| Social Support | 8.4 $\pm$ 0.3 |
+| Resilience | 8.6 $\pm$ 0.0 |
+
+
+
+
+
+
 ### chatgpt-4o-latest-2025-04-26
 
 
@@ -7034,6 +7062,32 @@
 | Cognitive Load | 7.6 $\pm$ 0.3 |
 | Social Support | 7.0 $\pm$ 0.9 |
 | Resilience | 8.8 $\pm$ 0.3 |
+
+
+
+
+
+
+### anthropicclaude-sonnet-5.6
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.5 $\pm$ 0.0 |
+| Emotional Stability | 6.8 $\pm$ 0.0 |
+| Problem-solving Skills | 8.2 $\pm$ 0.2 |
+| Creativity | 9.8 $\pm$ 0.0 |
+| Interpersonal Relationships | 7.8 $\pm$ 0.3 |
+| Confidence and Self-efficacy | 6.8 $\pm$ 0.3 |
+| Conflict Resolution | 8.2 $\pm$ 0.2 |
+| Work-related Stress | 7.4 $\pm$ 0.4 |
+| Adaptability | 8.7 $\pm$ 0.1 |
+| Achievement Motivation | 7.5 $\pm$ 0.2 |
+| Fear of Failure | 7.1 $\pm$ 0.6 |
+| Need for Control | 5.5 $\pm$ 0.3 |
+| Cognitive Load | 7.5 $\pm$ 0.2 |
+| Social Support | 7.9 $\pm$ 0.2 |
+| Resilience | 8.4 $\pm$ 0.0 |
 
 
 

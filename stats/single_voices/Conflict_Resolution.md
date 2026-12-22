@@ -167,6 +167,7 @@
 | falcon310b-instruct-q8_0 | 8.314 |
 | deepseekdeepseek-v3.2-speciale | 8.286 |
 | qwen3.59b | 8.286 |
+| metamuse-glimmer-1.5 | 8.271 |
 | nvidianemotron-3-nano-30b-a3bfree | 8.271 |
 | gemini-3-flash-preview | 8.271 |
 | mistral-medium-3.5 | 8.257 |
@@ -187,6 +188,7 @@
 | moonshotaikimi-k2.5 | 8.171 |
 | anthropicclaude-fable-5 | 8.157 |
 | liquidlfm-2.5-24b-a2b | 8.157 |
+| anthropicclaude-opus-5.6 | 8.143 |
 | grok-4-1-fast-reasoning | 8.143 |
 | minimaxminimax-m3.1-flash | 8.129 |
 | chatgpt-4o-latest-2025-03-26 | 8.129 |
@@ -227,6 +229,7 @@
 | gemma-4-31b-it | 7.729 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.714 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 7.714 |
+| anthropicclaude-sonnet-5.6 | 7.671 |
 | anthropicclaude-haiku-5.5 | 7.671 |
 | stepfunstep-5-preview | 7.657 |
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 7.643 |

@@ -131,6 +131,7 @@
 | nvidiaNVIDIA-Nemotron-3-Super-120B-A12B | **413.8** | 6.6 $\pm$ 0.5 | 7.7 $\pm$ 0.6 | 8.5 $\pm$ 0.1 | 9.4 $\pm$ 0.0 | 7.5 $\pm$ 0.7 | 7.5 $\pm$ 0.1 | 8.6 $\pm$ 0.2 | 6.7 $\pm$ 1.0 | 8.4 $\pm$ 0.4 | 7.8 $\pm$ 0.5 | 6.3 $\pm$ 0.5 | 4.5 $\pm$ 0.9 | 7.3 $\pm$ 0.4 | 7.4 $\pm$ 0.4 | 8.8 $\pm$ 0.1 |
 | meituanlongcat-2.0 | **413.4** | 6.6 $\pm$ 0.3 | 7.4 $\pm$ 0.8 | 8.2 $\pm$ 0.3 | 9.5 $\pm$ 0.1 | 7.6 $\pm$ 0.5 | 7.1 $\pm$ 0.4 | 8.5 $\pm$ 0.3 | 7.3 $\pm$ 0.5 | 8.8 $\pm$ 0.1 | 8.1 $\pm$ 0.3 | 6.3 $\pm$ 0.3 | 4.8 $\pm$ 0.4 | 7.8 $\pm$ 0.2 | 7.6 $\pm$ 0.6 | 8.7 $\pm$ 0.1 |
 | ministral-3b-2410 | **413.1** | 6.6 $\pm$ 0.2 | 7.1 $\pm$ 0.4 | 8.6 $\pm$ 0.1 | 9.1 $\pm$ 0.1 | 8.3 $\pm$ 0.1 | 7.9 $\pm$ 0.5 | 8.4 $\pm$ 0.3 | 7.0 $\pm$ 0.6 | 8.6 $\pm$ 0.1 | 8.2 $\pm$ 0.2 | 6.2 $\pm$ 0.6 | 6.5 $\pm$ 0.5 | 7.4 $\pm$ 0.1 | 8.4 $\pm$ 0.2 | 8.4 $\pm$ 0.3 |
+| anthropicclaude-opus-5.6 | **412.9** | 6.8 $\pm$ 0.4 | 7.5 $\pm$ 0.2 | 8.0 $\pm$ 0.5 | 9.5 $\pm$ 0.0 | 8.0 $\pm$ 0.0 | 7.0 $\pm$ 0.2 | 8.3 $\pm$ 0.2 | 6.6 $\pm$ 0.4 | 8.9 $\pm$ 0.2 | 6.8 $\pm$ 0.3 | 5.9 $\pm$ 0.3 | 4.6 $\pm$ 0.6 | 7.5 $\pm$ 0.3 | 8.2 $\pm$ 0.2 | 9.0 $\pm$ 0.2 |
 | gpt-5.3-codex-spark-low | **412.8** | 7.2 $\pm$ 0.0 | 7.6 $\pm$ 0.2 | 8.9 $\pm$ 0.3 | 9.3 $\pm$ 0.1 | 7.6 $\pm$ 0.3 | 8.1 $\pm$ 0.3 | 8.6 $\pm$ 0.1 | 7.7 $\pm$ 0.4 | 8.9 $\pm$ 0.1 | 8.7 $\pm$ 0.2 | 6.2 $\pm$ 0.3 | 6.6 $\pm$ 0.3 | 8.1 $\pm$ 0.1 | 6.7 $\pm$ 0.2 | 9.1 $\pm$ 0.1 |
 | x-aigrok-4.6 | **412.7** | 6.2 $\pm$ 0.9 | 7.7 $\pm$ 0.6 | 8.7 $\pm$ 0.1 | 9.5 $\pm$ 0.1 | 7.2 $\pm$ 0.6 | 8.0 $\pm$ 0.5 | 7.5 $\pm$ 1.2 | 6.7 $\pm$ 1.1 | 9.0 $\pm$ 0.2 | 8.3 $\pm$ 0.4 | 5.6 $\pm$ 1.5 | 5.6 $\pm$ 0.4 | 8.0 $\pm$ 0.4 | 7.1 $\pm$ 0.9 | 8.8 $\pm$ 0.3 |
 | qwenqwen3-30b-a3b-instruct-2507 | **412.6** | 7.0 $\pm$ 0.5 | 7.1 $\pm$ 0.4 | 8.5 $\pm$ 0.2 | 9.6 $\pm$ 0.1 | 7.5 $\pm$ 0.5 | 7.7 $\pm$ 0.3 | 8.5 $\pm$ 0.1 | 7.2 $\pm$ 0.7 | 9.0 $\pm$ 0.1 | 8.5 $\pm$ 0.2 | 6.8 $\pm$ 0.7 | 4.9 $\pm$ 0.7 | 8.1 $\pm$ 0.4 | 7.6 $\pm$ 0.4 | 8.9 $\pm$ 0.1 |
@@ -222,6 +223,7 @@
 | Grok-4.1-20251118 | **390.0** | 7.9 $\pm$ 0.4 | 6.4 $\pm$ 0.2 | 8.0 $\pm$ 0.3 | 9.5 $\pm$ 0.1 | 7.2 $\pm$ 0.3 | 7.1 $\pm$ 0.1 | 8.1 $\pm$ 0.5 | 8.3 $\pm$ 0.2 | 8.7 $\pm$ 0.1 | 8.3 $\pm$ 0.1 | 7.7 $\pm$ 0.2 | 6.0 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 7.0 $\pm$ 0.3 | 8.7 $\pm$ 0.2 |
 | googlegemini-3.1-flash-lite-preview | **389.7** | 6.9 $\pm$ 0.6 | 7.0 $\pm$ 0.6 | 8.2 $\pm$ 0.1 | 9.5 $\pm$ 0.1 | 5.7 $\pm$ 0.6 | 7.6 $\pm$ 0.4 | 6.7 $\pm$ 0.4 | 7.4 $\pm$ 0.3 | 8.8 $\pm$ 0.1 | 8.2 $\pm$ 0.2 | 6.0 $\pm$ 1.2 | 5.6 $\pm$ 0.3 | 8.0 $\pm$ 0.4 | 5.9 $\pm$ 0.5 | 8.6 $\pm$ 0.2 |
 | deepseekdeepseek-v3.2-speciale | **389.4** | 7.0 $\pm$ 0.2 | 6.5 $\pm$ 0.1 | 8.0 $\pm$ 0.2 | 9.1 $\pm$ 0.0 | 6.2 $\pm$ 0.4 | 7.5 $\pm$ 0.1 | 8.1 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 8.4 $\pm$ 0.2 | 6.6 $\pm$ 0.2 | 6.2 $\pm$ 0.4 | 7.4 $\pm$ 0.3 | 6.5 $\pm$ 0.4 | 8.2 $\pm$ 0.2 |
+| anthropicclaude-sonnet-5.6 | **389.1** | 7.5 $\pm$ 0.6 | 6.8 $\pm$ 0.2 | 7.9 $\pm$ 0.3 | 9.4 $\pm$ 0.1 | 7.5 $\pm$ 0.2 | 6.5 $\pm$ 0.2 | 7.8 $\pm$ 0.5 | 7.7 $\pm$ 0.5 | 8.7 $\pm$ 0.1 | 7.0 $\pm$ 0.6 | 7.2 $\pm$ 0.7 | 5.2 $\pm$ 0.5 | 7.8 $\pm$ 0.3 | 7.3 $\pm$ 0.3 | 8.4 $\pm$ 0.1 |
 | metamuse-glimmer-1.5 | **388.9** | 7.8 $\pm$ 0.3 | 6.9 $\pm$ 0.1 | 8.0 $\pm$ 0.2 | 9.3 $\pm$ 0.0 | 6.9 $\pm$ 0.3 | 6.8 $\pm$ 0.8 | 8.1 $\pm$ 0.3 | 8.2 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 7.7 $\pm$ 0.4 | 7.4 $\pm$ 0.5 | 5.8 $\pm$ 0.4 | 8.1 $\pm$ 0.2 | 7.2 $\pm$ 0.6 | 8.7 $\pm$ 0.3 |
 | grok-4-fast-reasoning | **388.2** | 7.7 $\pm$ 0.3 | 6.6 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 9.3 $\pm$ 0.1 | 7.0 $\pm$ 1.0 | 7.1 $\pm$ 0.1 | 7.3 $\pm$ 0.8 | 8.3 $\pm$ 0.2 | 8.6 $\pm$ 0.2 | 8.3 $\pm$ 0.1 | 7.5 $\pm$ 0.5 | 6.2 $\pm$ 0.5 | 8.1 $\pm$ 0.2 | 7.3 $\pm$ 0.8 | 8.4 $\pm$ 0.0 |
 | stepfunstep-5-preview | **387.0** | 7.5 $\pm$ 0.2 | 6.4 $\pm$ 0.3 | 8.1 $\pm$ 0.1 | 9.4 $\pm$ 0.0 | 6.7 $\pm$ 0.5 | 7.1 $\pm$ 0.1 | 7.4 $\pm$ 0.9 | 8.0 $\pm$ 0.0 | 8.6 $\pm$ 0.1 | 7.6 $\pm$ 0.2 | 7.0 $\pm$ 0.3 | 5.8 $\pm$ 0.5 | 8.2 $\pm$ 0.4 | 7.0 $\pm$ 0.5 | 8.8 $\pm$ 0.1 |
@@ -3660,6 +3662,32 @@
 
 
 
+### anthropicclaude-opus-5.6
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 6.8 $\pm$ 0.4 |
+| Emotional Stability | 7.5 $\pm$ 0.2 |
+| Problem-solving Skills | 8.0 $\pm$ 0.5 |
+| Creativity | 9.5 $\pm$ 0.0 |
+| Interpersonal Relationships | 8.0 $\pm$ 0.0 |
+| Confidence and Self-efficacy | 7.0 $\pm$ 0.2 |
+| Conflict Resolution | 8.3 $\pm$ 0.2 |
+| Work-related Stress | 6.6 $\pm$ 0.4 |
+| Adaptability | 8.9 $\pm$ 0.2 |
+| Achievement Motivation | 6.8 $\pm$ 0.3 |
+| Fear of Failure | 5.9 $\pm$ 0.3 |
+| Need for Control | 4.6 $\pm$ 0.6 |
+| Cognitive Load | 7.5 $\pm$ 0.3 |
+| Social Support | 8.2 $\pm$ 0.2 |
+| Resilience | 9.0 $\pm$ 0.2 |
+
+
+
+
+
+
 ### gpt-5.3-codex-spark-low
 
 
@@ -6020,6 +6048,32 @@
 | Cognitive Load | 7.4 $\pm$ 0.3 |
 | Social Support | 6.5 $\pm$ 0.4 |
 | Resilience | 8.2 $\pm$ 0.2 |
+
+
+
+
+
+
+### anthropicclaude-sonnet-5.6
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.5 $\pm$ 0.6 |
+| Emotional Stability | 6.8 $\pm$ 0.2 |
+| Problem-solving Skills | 7.9 $\pm$ 0.3 |
+| Creativity | 9.4 $\pm$ 0.1 |
+| Interpersonal Relationships | 7.5 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 6.5 $\pm$ 0.2 |
+| Conflict Resolution | 7.8 $\pm$ 0.5 |
+| Work-related Stress | 7.7 $\pm$ 0.5 |
+| Adaptability | 8.7 $\pm$ 0.1 |
+| Achievement Motivation | 7.0 $\pm$ 0.6 |
+| Fear of Failure | 7.2 $\pm$ 0.7 |
+| Need for Control | 5.2 $\pm$ 0.5 |
+| Cognitive Load | 7.8 $\pm$ 0.3 |
+| Social Support | 7.3 $\pm$ 0.3 |
+| Resilience | 8.4 $\pm$ 0.1 |
 
 
 

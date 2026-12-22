@@ -177,6 +177,7 @@
 | openaigpt-5.4-pro | 7.271 |
 | x-aigrok-4.5 | 7.271 |
 | chatgpt-4o-latest-2025-03-26 | 7.243 |
+| anthropicclaude-opus-5.6 | 7.243 |
 | gemma-3-27b-it | 7.243 |
 | gpt-6-astra | 7.229 |
 | openaigpt-5.4-nano | 7.229 |
@@ -233,6 +234,7 @@
 | mistralaimistral-5-flash | 6.857 |
 | openaigpt-5.6-luna | 6.857 |
 | grok-4-1-fast-reasoning | 6.843 |
+| metamuse-glimmer-1.5 | 6.843 |
 | gemma-4-26b-a4b-it | 6.829 |
 | gpt-4o-mini-2024-11-05 | 6.814 |
 | minimaxminimax-m3.1-flash | 6.814 |
@@ -260,6 +262,7 @@
 | quasar-438b | 6.443 |
 | grok-build-0.1 | 6.357 |
 | gemini-2.0-pro-exp-02-05 | 6.314 |
+| anthropicclaude-sonnet-5.6 | 6.314 |
 | prime-intellectintellect-3 | 6.286 |
 | claude-opus-4-7 | 6.271 |
 | z-aiglm-5.4 | 6.257 |

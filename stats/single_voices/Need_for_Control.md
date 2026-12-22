@@ -109,6 +109,7 @@
 | openaigpt-5.4-pro | 5.814 |
 | quasar-438b | 5.814 |
 | aion-labsaion-3.5 | 5.800 |
+| metamuse-glimmer-1.5 | 5.786 |
 | qwenqwen3.7-max | 5.786 |
 | gpt-4-0613 | 5.771 |
 | phi2.7b | 5.771 |
@@ -116,6 +117,7 @@
 | claude-3-5-sonnet-20241022 | 5.757 |
 | granite3.28b-instruct-q4_K_M | 5.743 |
 | z-aiglm-5.1 | 5.743 |
+| anthropicclaude-sonnet-5.6 | 5.743 |
 | microsoftWizardLM-2-8x22B | 5.729 |
 | open-mistral-7b | 5.714 |
 | chatgpt-4o-latest-2025-04-26 | 5.714 |
@@ -231,6 +233,7 @@
 | ChatGPT-5.5-Instant-20260530 | 4.729 |
 | gpt-5-pro-2025-10-06 | 4.729 |
 | Grok-4.30-20260420 | 4.729 |
+| anthropicclaude-opus-5.6 | 4.714 |
 | anthropicclaude-sonnet-5 | 4.700 |
 | qwen3.52b | 4.671 |
 | gpt-4.1-2025-04-14 | 4.657 |

@@ -137,6 +137,7 @@
 | gemini-2.5-pro-preview-05-06 | 7.957 |
 | o1-pro-2024-12-05 | 7.957 |
 | liquidlfm-3-1.7b | 7.957 |
+| anthropicclaude-opus-5.6 | 7.943 |
 | deepseekdeepseek-v4.1-flash | 7.929 |
 | deepseekdeepseek-v4-pro-0813 | 7.914 |
 | liquidlfm-2.5-1.2b-thinkingfree | 7.914 |
@@ -221,9 +222,11 @@
 | gemini-2.0-pro-exp-02-05 | 7.371 |
 | poolsidelaguna-xs.2free | 7.371 |
 | qwen3.59b | 7.357 |
+| metamuse-glimmer-1.5 | 7.343 |
 | gemma-4-31b-it | 7.329 |
 | gpt-5.2-pro-2025-12-11 | 7.329 |
 | mistral-medium-3.5 | 7.329 |
+| anthropicclaude-sonnet-5.6 | 7.314 |
 | llama213b | 7.314 |
 | Qwen-3.6-27B | 7.314 |
 | Gemini-1.5-Pro-Exp-0827 | 7.314 |

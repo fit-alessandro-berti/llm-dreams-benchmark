@@ -232,6 +232,7 @@
 | googlegemini-4-argon | 7.171 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.143 |
 | openaigpt-5.3-chat | 7.143 |
+| anthropicclaude-opus-5.6 | 7.129 |
 | minimaxminimax-m3 | 7.129 |
 | quasar-438b | 7.129 |
 | openaigpt-6.3-astra | 7.129 |
@@ -258,6 +259,7 @@
 | grok-build-0.1 | 6.986 |
 | talkie-1930-13b-it | 6.986 |
 | openaigpt-6.2-sol | 6.957 |
+| metamuse-glimmer-1.5 | 6.943 |
 | aion-labsaion-3.5 | 6.929 |
 | meta-llamaLlama-3.3-70B-Instruct | 6.929 |
 | stealthox-alpha | 6.914 |
@@ -278,6 +280,7 @@
 | qwen4-35b-a3b | 6.643 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 6.571 |
 | metamuse-ember-1.1free | 6.471 |
+| anthropicclaude-sonnet-5.6 | 6.443 |
 | Grok-4.6-Heavy | 6.386 |
 | gemini-3-pro-preview | 6.371 |
 | gemma4e4b | 6.371 |

@@ -51,6 +51,7 @@
 | qwenqwen3.7-flash | 9.629 |
 | deepseekdeepseek-v4-flash-0731 | 9.614 |
 | nvidianemotron-3-nano-30b-a3bfree | 9.614 |
+| anthropicclaude-sonnet-5.6 | 9.614 |
 | gpt-5-2025-08-07 | 9.614 |
 | grok-4-1-fast-non-reasoning | 9.614 |
 | moonshotaikimi-k2.7-code | 9.614 |
@@ -90,6 +91,7 @@
 | gpt-6-astra | 9.557 |
 | stepfunstep-5 | 9.557 |
 | amazonergo-1.0 | 9.543 |
+| anthropicclaude-opus-5.6 | 9.543 |
 | claude-fable-5-1-high | 9.543 |
 | gemini-3.5-flash-lite | 9.543 |
 | grok-4.20-experimental-beta-0304-non-reasoning | 9.543 |
@@ -171,6 +173,7 @@
 | gpt-4-0613 | 9.471 |
 | gpt-4.1-2025-04-14 | 9.471 |
 | liquidlfm-2.2-6b | 9.471 |
+| metamuse-glimmer-1.5 | 9.471 |
 | openaigpt-6-luna | 9.471 |
 | x-aigrok-4.7 | 9.471 |
 | gemini-1.5-flash-8b | 9.471 |

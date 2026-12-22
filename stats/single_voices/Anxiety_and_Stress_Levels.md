@@ -33,6 +33,7 @@
 | ministral-14b-2512 | 7.757 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 7.729 |
 | gpt-5.2-2025-12-11 | 7.700 |
+| anthropicclaude-sonnet-5.6 | 7.671 |
 | grok-4.20-multi-agent-experimental-beta-0304 | 7.671 |
 | meta-llamaLlama-3.3-70B-Instruct | 7.671 |
 | minimaxminimax-m4 | 7.657 |
@@ -42,6 +43,7 @@
 | meta-llamaMeta-Llama-3.1-405B-Instruct | 7.571 |
 | googlegemini-4-carbon | 7.557 |
 | meta-llamaMeta-Llama-3.1-70B-Instruct | 7.557 |
+| metamuse-glimmer-1.5 | 7.529 |
 | z-aiglm-5.4 | 7.529 |
 | gpt-5.2-pro-2025-12-11 | 7.500 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.500 |
@@ -157,6 +159,7 @@
 | bytedance-seedseed-2.0-lite | 6.386 |
 | deepseekdeepseek-v4.1-flash-1214 | 6.386 |
 | anthropicclaude-opus-5 | 6.371 |
+| anthropicclaude-opus-5.6 | 6.371 |
 | thinkingmachinesinkling-2-mini | 6.357 |
 | openrouterowl-alpha | 6.300 |
 | gpt-3.5-turbo | 6.286 |

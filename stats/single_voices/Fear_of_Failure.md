@@ -34,6 +34,7 @@
 | googlegemini-4-carbon | 7.529 |
 | ministral-14b-2512 | 7.500 |
 | minimaxminimax-m4 | 7.486 |
+| anthropicclaude-sonnet-5.6 | 7.471 |
 | grok-build-0.1 | 7.471 |
 | meta-llamaMeta-Llama-3.1-8B-Instruct | 7.471 |
 | mistral-medium-2508 | 7.457 |
@@ -48,6 +49,7 @@
 | grok-4.20-experimental-beta-0304-non-reasoning | 7.271 |
 | Grok-4.1-20251118 | 7.243 |
 | claude-opus-4-7 | 7.229 |
+| metamuse-glimmer-1.5 | 7.214 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.200 |
 | gemini-3.5-flash-lite | 7.186 |
 | GPT-5.6-Sol-Pro-20260825 | 7.186 |
@@ -158,6 +160,7 @@
 | mistralaimistral-large-4-0 | 5.914 |
 | metamuse-spark-1.1 | 5.900 |
 | x-aigrok-4.5 | 5.871 |
+| anthropicclaude-opus-5.6 | 5.829 |
 | openaigpt-6.1-terra | 5.814 |
 | qwenqwen3.5-27b | 5.814 |
 | gemma-4-31b-it | 5.800 |

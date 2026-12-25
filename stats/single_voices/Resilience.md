@@ -211,6 +211,7 @@
 | grok-4-1-fast-reasoning | 8.757 |
 | liquidlfm-2-24b-a2b | 8.757 |
 | nvidiaLlama-3.1-Nemotron-70B-Instruct | 8.743 |
+| tencenthy4.1-flash | 8.743 |
 | claude-opus-4-5-20251101 | 8.743 |
 | gemma-4-31b-it | 8.743 |
 | grok-4-1-fast-non-reasoning | 8.743 |

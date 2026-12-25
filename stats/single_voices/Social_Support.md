@@ -199,6 +199,7 @@
 | x-aigrok-4.6 | 7.529 |
 | gpt-5.3-codex-spark-low | 7.514 |
 | moonshotaikimi-k2.6 | 7.514 |
+| tencenthy4.1-flash | 7.514 |
 | Liquid-LFM2.5-350M | 7.514 |
 | openaigpt-5.4-nano | 7.514 |
 | qwen3.59b | 7.514 |

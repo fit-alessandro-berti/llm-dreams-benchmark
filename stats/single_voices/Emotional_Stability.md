@@ -207,6 +207,7 @@
 | z-aiglm-5.2 | 7.071 |
 | nousresearchhermes-4-70b | 7.057 |
 | chatgpt-4o-latest-2025-04-26 | 7.043 |
+| tencenthy4.1-flash | 7.043 |
 | anthropicclaude-opus-4.1 | 7.029 |
 | mistralaimistral-5-nano | 7.029 |
 | anthropicclaude-sonnet-5 | 7.014 |

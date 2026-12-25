@@ -271,6 +271,7 @@
 | deepseekdeepseek-v4-pro-0813 | 7.543 |
 | claude-opus-4-5-20251101 | 7.500 |
 | anthropicclaude-sonnet-5 | 7.486 |
+| tencenthy4.1-flash | 7.486 |
 | thinkingmachinesinkling-2-mini | 7.486 |
 | deepseekdeepseek-v4-pro | 7.486 |
 | inclusionailing-3.2-air | 7.457 |

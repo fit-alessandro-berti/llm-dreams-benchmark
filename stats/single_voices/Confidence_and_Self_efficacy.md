@@ -222,6 +222,7 @@
 | anthropicclaude-opus-5.5 | 7.243 |
 | openaigpt-6.1-terra | 7.243 |
 | stepfunstep-5 | 7.229 |
+| tencenthy4.1-flash | 7.229 |
 | grok-4-0709 | 7.229 |
 | tencenthy4-flash | 7.214 |
 | Gpt-5.1-Pro-20251120 | 7.200 |

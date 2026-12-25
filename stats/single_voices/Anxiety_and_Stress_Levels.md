@@ -91,6 +91,7 @@
 | qwenqwen3.8-27b | 7.043 |
 | moonshotaikimi-k2.6 | 7.014 |
 | openaigpt-5.4 | 7.014 |
+| tencenthy4.1-flash | 7.014 |
 | moonshotaikimi-k2.5 | 7.000 |
 | openaigpt-5.3-chat | 7.000 |
 | baiduernie-4.5-21b-a3b | 7.000 |

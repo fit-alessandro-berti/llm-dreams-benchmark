@@ -191,6 +191,7 @@
 | anthropicclaude-sonnet-5.6 | 8.871 |
 | qwenqwen3-max | 8.871 |
 | openaigpt-6.1-sol | 8.857 |
+| tencenthy4.1-flash | 8.857 |
 | z-aiglm-5 | 8.857 |
 | allenaiolmo-3-7b-instruct | 8.857 |
 | stepfunstep-5-preview | 8.857 |

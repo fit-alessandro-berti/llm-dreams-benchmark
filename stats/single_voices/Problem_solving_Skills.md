@@ -177,6 +177,7 @@
 | anthropicclaude-opus-5 | 8.400 |
 | inceptionmercury-3 | 8.400 |
 | openaigpt-6.2-astra | 8.400 |
+| tencenthy4.1-flash | 8.400 |
 | gemini-3-flash-preview | 8.386 |
 | nvidianemotron-3.5-lightning | 8.386 |
 | xiaomimimo-v2.6-pro | 8.386 |

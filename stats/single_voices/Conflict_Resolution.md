@@ -204,6 +204,7 @@
 | gpt-5.2-2025-12-11 | 8.029 |
 | openaigpt-5.4-pro | 8.029 |
 | googlegemini-3.8-flash | 8.014 |
+| tencenthy4.1-flash | 8.014 |
 | tencenthy3-previewfree | 8.000 |
 | x-aigrok-4.5 | 8.000 |
 | x-aigrok-4.6 | 7.986 |

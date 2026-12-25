@@ -108,6 +108,7 @@
 | z-aiglm-5.1 | 7.757 |
 | upstagesolar-mini-4-5 | 7.757 |
 | googlegemini-helium | 7.743 |
+| tencenthy4.1-flash | 7.743 |
 | amazonnova-2-lite-v1 | 7.743 |
 | qwenqwen3-max | 7.743 |
 | claude-3-5-sonnet-20241022 | 7.743 |

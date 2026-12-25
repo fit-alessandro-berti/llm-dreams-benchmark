@@ -218,6 +218,7 @@
 | stealthox-alpha | **396.0** | 7.5 $\pm$ 0.0 | 6.6 $\pm$ 0.8 | 8.6 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 7.2 $\pm$ 0.4 | 7.1 $\pm$ 0.8 | 7.8 $\pm$ 0.2 | 8.1 $\pm$ 0.5 | 8.9 $\pm$ 0.2 | 8.1 $\pm$ 0.6 | 6.5 $\pm$ 0.5 | 6.5 $\pm$ 0.5 | 8.2 $\pm$ 0.2 | 7.2 $\pm$ 0.4 | 8.6 $\pm$ 0.4 |
 | googlegemini-helium | **396.0** | 7.5 $\pm$ 0.0 | 6.1 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 9.5 $\pm$ 0.0 | 7.5 $\pm$ 0.5 | 7.5 $\pm$ 0.5 | 7.0 $\pm$ 0.5 | 8.0 $\pm$ 0.0 | 9.0 $\pm$ 0.0 | 8.6 $\pm$ 0.2 | 5.9 $\pm$ 0.5 | 6.9 $\pm$ 0.5 | 8.6 $\pm$ 0.4 | 7.2 $\pm$ 0.9 | 8.9 $\pm$ 0.2 |
 | anthropicclaude-opus-4.1 | **396.0** | 8.0 $\pm$ 0.5 | 6.2 $\pm$ 0.4 | 8.8 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 8.0 $\pm$ 0.0 | 7.0 $\pm$ 0.4 | 8.4 $\pm$ 0.2 | 7.5 $\pm$ 0.4 | 9.0 $\pm$ 0.0 | 8.2 $\pm$ 0.2 | 6.6 $\pm$ 0.4 | 5.9 $\pm$ 0.6 | 9.2 $\pm$ 0.2 | 7.5 $\pm$ 0.0 | 8.6 $\pm$ 0.2 |
+| tencenthy4.1-flash | **395.0** | 7.8 $\pm$ 0.4 | 6.1 $\pm$ 0.2 | 8.8 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 8.1 $\pm$ 0.2 | 7.1 $\pm$ 0.2 | 7.9 $\pm$ 0.5 | 7.9 $\pm$ 0.4 | 9.0 $\pm$ 0.0 | 8.2 $\pm$ 0.2 | 6.9 $\pm$ 0.6 | 6.8 $\pm$ 0.2 | 8.4 $\pm$ 0.4 | 7.2 $\pm$ 0.2 | 8.6 $\pm$ 0.4 |
 | stepfunstep-5 | **395.0** | 8.0 $\pm$ 0.5 | 6.1 $\pm$ 0.2 | 8.8 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 8.0 $\pm$ 0.0 | 7.2 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 7.4 $\pm$ 0.4 | 9.0 $\pm$ 0.0 | 8.4 $\pm$ 0.2 | 7.0 $\pm$ 0.4 | 7.1 $\pm$ 0.7 | 8.6 $\pm$ 0.4 | 7.9 $\pm$ 0.4 | 8.9 $\pm$ 0.2 |
 | openaigpt-6.1-sol | **395.0** | 7.5 $\pm$ 0.0 | 6.0 $\pm$ 0.0 | 8.8 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 8.0 $\pm$ 0.6 | 6.9 $\pm$ 0.2 | 8.1 $\pm$ 0.2 | 8.0 $\pm$ 0.5 | 9.0 $\pm$ 0.0 | 8.0 $\pm$ 0.0 | 6.4 $\pm$ 0.2 | 7.2 $\pm$ 0.2 | 8.5 $\pm$ 0.0 | 7.5 $\pm$ 0.4 | 8.8 $\pm$ 0.2 |
 | meta-llamaLlama-3.2-3B-Instruct | **395.0** | 8.2 $\pm$ 0.4 | 6.4 $\pm$ 0.2 | 8.9 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 7.8 $\pm$ 0.4 | 7.5 $\pm$ 0.0 | 7.5 $\pm$ 1.1 | 8.6 $\pm$ 0.4 | 8.9 $\pm$ 0.2 | 9.4 $\pm$ 0.2 | 6.9 $\pm$ 0.2 | 7.8 $\pm$ 0.4 | 8.5 $\pm$ 0.0 | 7.4 $\pm$ 0.2 | 8.5 $\pm$ 0.5 |
@@ -5918,6 +5919,32 @@
 | Cognitive Load | 9.2 $\pm$ 0.2 |
 | Social Support | 7.5 $\pm$ 0.0 |
 | Resilience | 8.6 $\pm$ 0.2 |
+
+
+
+
+
+
+### tencenthy4.1-flash
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.8 $\pm$ 0.4 |
+| Emotional Stability | 6.1 $\pm$ 0.2 |
+| Problem-solving Skills | 8.8 $\pm$ 0.2 |
+| Creativity | 9.5 $\pm$ 0.0 |
+| Interpersonal Relationships | 8.1 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 7.1 $\pm$ 0.2 |
+| Conflict Resolution | 7.9 $\pm$ 0.5 |
+| Work-related Stress | 7.9 $\pm$ 0.4 |
+| Adaptability | 9.0 $\pm$ 0.0 |
+| Achievement Motivation | 8.2 $\pm$ 0.2 |
+| Fear of Failure | 6.9 $\pm$ 0.6 |
+| Need for Control | 6.8 $\pm$ 0.2 |
+| Cognitive Load | 8.4 $\pm$ 0.4 |
+| Social Support | 7.2 $\pm$ 0.2 |
+| Resilience | 8.6 $\pm$ 0.4 |
 
 
 

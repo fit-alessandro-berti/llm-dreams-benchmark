@@ -104,6 +104,7 @@
 | granite4micro | 7.443 |
 | googlegemini-3.8-flash | 7.429 |
 | quasar-438b | 7.429 |
+| tencenthy4.1-flash | 7.429 |
 | z-aiglm-5.2 | 7.429 |
 | liquidlfm-2.5-1.2b-thinkingfree | 7.414 |
 | upstagesolar-mini-4-5 | 7.414 |

@@ -106,6 +106,7 @@
 | GPT-5.5-Pro-20260422 | 9.543 |
 | o4-mini-2025-04-16 | 9.543 |
 | Qwen-3.6-27B | 9.543 |
+| tencenthy4.1-flash | 9.543 |
 | z-aiglm-5v-turbo | 9.543 |
 | granite3.28b-instruct-q4_K_M | 9.529 |
 | gemma-3-27b-it | 9.529 |

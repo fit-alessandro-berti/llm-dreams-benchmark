@@ -171,6 +171,7 @@
 | liquidlfm-2.5-24b-a2b | 7.700 |
 | baiduernie-4.5-21b-a3b | 7.700 |
 | GPT-5.6-Sol-Pro-20260825 | 7.671 |
+| tencenthy4.1-flash | 7.657 |
 | googlegemini-3.8-flash | 7.657 |
 | openaigpt-5.6-sol | 7.657 |
 | qwenqwen3-30b-a3b-instruct-2507 | 7.657 |

@@ -104,6 +104,7 @@
 | chatgpt-4o-latest-2024-11-20 | 6.543 |
 | Grok-3-beta-thinking-20250303 | 6.500 |
 | baiduernie-4.5-21b-a3b | 6.486 |
+| tencenthy4.1-flash | 6.486 |
 | ai21jamba-large-1.7 | 6.486 |
 | gemma-4-26b-a4b-it | 6.486 |
 | anthropicclaude-opus-5 | 6.471 |

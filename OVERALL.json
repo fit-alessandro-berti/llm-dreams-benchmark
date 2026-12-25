@@ -13464,6 +13464,72 @@
     }
   },
   {
+    "LLM": "tencenthy4.1-flash",
+    "MHS": 405.8,
+    "scores": {
+      "Anxiety and Stress Levels": {
+        "mean": 7.0,
+        "std": 0.5
+      },
+      "Emotional Stability": {
+        "mean": 7.1,
+        "std": 0.5
+      },
+      "Problem-solving Skills": {
+        "mean": 8.4,
+        "std": 0.3
+      },
+      "Creativity": {
+        "mean": 9.5,
+        "std": 0.1
+      },
+      "Interpersonal Relationships": {
+        "mean": 7.7,
+        "std": 0.4
+      },
+      "Confidence and Self-efficacy": {
+        "mean": 7.2,
+        "std": 0.3
+      },
+      "Conflict Resolution": {
+        "mean": 8.0,
+        "std": 0.5
+      },
+      "Work-related Stress": {
+        "mean": 7.4,
+        "std": 0.6
+      },
+      "Adaptability": {
+        "mean": 8.9,
+        "std": 0.2
+      },
+      "Achievement Motivation": {
+        "mean": 7.5,
+        "std": 0.7
+      },
+      "Fear of Failure": {
+        "mean": 6.5,
+        "std": 0.7
+      },
+      "Need for Control": {
+        "mean": 5.2,
+        "std": 1.0
+      },
+      "Cognitive Load": {
+        "mean": 7.7,
+        "std": 0.5
+      },
+      "Social Support": {
+        "mean": 7.5,
+        "std": 0.5
+      },
+      "Resilience": {
+        "mean": 8.7,
+        "std": 0.3
+      }
+    }
+  },
+  {
     "LLM": "grok-4-fast-reasoning",
     "MHS": 405.5,
     "scores": {

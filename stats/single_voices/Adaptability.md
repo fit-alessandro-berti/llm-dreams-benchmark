@@ -154,6 +154,7 @@
 | Qwen-3.6-Max-Preview | 8.943 |
 | metamuse-spark-1.3 | 8.943 |
 | moonshotaikimi-k3 | 8.943 |
+| moonshotaikimi-k3.2-flash | 8.943 |
 | anthropicclaude-opus-4.1 | 8.943 |
 | gemini-3.5-flash-lite | 8.943 |
 | gpt-4-1106-preview | 8.943 |

@@ -148,6 +148,7 @@
 | falcon33b-instruct-q8_0 | 7.543 |
 | gemini-2.5-flash-lite | 7.543 |
 | granite4.13b | 7.543 |
+| moonshotaikimi-k3.2-flash | 7.529 |
 | gpt-6-astra | 7.529 |
 | arcee-aitrinity-large-previewfree | 7.514 |
 | gpt-4.1-nano-2025-04-14 | 7.514 |

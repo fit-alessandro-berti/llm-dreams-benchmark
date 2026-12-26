@@ -98,6 +98,7 @@
 | gpt-6-astra | 8.157 |
 | o3-pro-2025-06-10 | 8.157 |
 | metamuse-spark-1.1 | 8.143 |
+| moonshotaikimi-k3.2-flash | 8.143 |
 | openaigpt-5.4-mini | 8.143 |
 | o4-mini-2025-04-16 | 8.129 |
 | thinkingmachinesinkling | 8.129 |

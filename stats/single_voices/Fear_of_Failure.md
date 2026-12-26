@@ -123,6 +123,7 @@
 | moonshotaikimi-k2.5 | 6.371 |
 | gemini-3-flash-preview | 6.357 |
 | minimaxminimax-m3 | 6.357 |
+| moonshotaikimi-k3.2-flash | 6.357 |
 | nousresearchhermes-4-405b | 6.329 |
 | nousresearchhermes-4-70b | 6.314 |
 | claude-3-7-sonnet-20250219 | 6.300 |

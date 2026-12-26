@@ -99,6 +99,7 @@
 | mistralaimistral-5-flash | 6.971 |
 | openaigpt-5.6-sol | 6.971 |
 | grok-4-fast-reasoning | 6.943 |
+| moonshotaikimi-k3.2-flash | 6.943 |
 | nousresearchhermes-4-70b | 6.943 |
 | upstagesolar-mini-4-5 | 6.914 |
 | gemini-3-flash-preview | 6.900 |

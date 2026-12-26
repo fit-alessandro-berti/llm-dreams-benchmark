@@ -208,6 +208,7 @@
 | deepseekdeepseek-v3.2-speciale | 8.286 |
 | Gemini-1.5-Pro-Exp-0827 | 8.286 |
 | metamuse-spark-1.3 | 8.286 |
+| moonshotaikimi-k3.2-flash | 8.286 |
 | openaigpt-5.6-terra | 8.286 |
 | z-aiglm-5.1 | 8.286 |
 | Grok-4.1-20251118 | 8.271 |

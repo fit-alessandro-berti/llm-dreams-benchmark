@@ -140,6 +140,7 @@
 | gpt-6-astra | 7.057 |
 | Qwen-3.6-Max-Preview | 7.057 |
 | qwen3.50.8b | 7.057 |
+| moonshotaikimi-k3.2-flash | 7.043 |
 | gpt-3.5-turbo | 7.029 |
 | moonshotaikimi-k3 | 7.029 |
 | stepfunstep-3.7-flash | 7.000 |

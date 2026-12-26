@@ -119,6 +119,7 @@
 | metamuse-spark-1.3 | 9.014 |
 | minimaxminimax-m2.5 | 9.014 |
 | thinkingmachinesinkling-small | 9.014 |
+| moonshotaikimi-k3.2-flash | 9.000 |
 | qwenqwen3.7-plus | 9.000 |
 | x-aigrok-4.6 | 9.000 |
 | xiaomimimo-v2.6-flash | 9.000 |

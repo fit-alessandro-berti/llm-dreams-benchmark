@@ -162,6 +162,7 @@
 | googlegemini-3.1-flash-lite-preview | 7.400 |
 | anthropicclaude-haiku-5.5 | 7.386 |
 | liquidlfm-2.5-1.2b-thinkingfree | 7.386 |
+| moonshotaikimi-k3.2-flash | 7.371 |
 | deepseekdeepseek-v4-pro | 7.371 |
 | xiaomimimo-v2.6-pro | 7.357 |
 | qwenqwen3-30b-a3b-instruct-2507 | 7.343 |

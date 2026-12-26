@@ -231,6 +231,7 @@
 | GPT-5.6-Sol-Pro-20260825 | 7.200 |
 | anthropicclaude-sonnet-5 | 7.186 |
 | googlegemini-4-argon | 7.171 |
+| moonshotaikimi-k3.2-flash | 7.171 |
 | meta-llamaLlama-3.2-3B-Instruct | 7.143 |
 | openaigpt-5.3-chat | 7.143 |
 | anthropicclaude-opus-5.6 | 7.129 |

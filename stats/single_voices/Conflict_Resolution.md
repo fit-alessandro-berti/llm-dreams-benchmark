@@ -86,6 +86,7 @@
 | open-mixtral-8x7b | 8.686 |
 | gpt-5-mini-2025-08-07 | 8.686 |
 | granite4micro-h | 8.686 |
+| moonshotaikimi-k3.2-flash | 8.686 |
 | thinkingmachinesinkling | 8.686 |
 | stealthspace-bunny-alpha | 8.671 |
 | baiduernie-4.5-300b-a47b | 8.657 |

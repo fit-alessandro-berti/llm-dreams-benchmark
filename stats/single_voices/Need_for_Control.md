@@ -178,6 +178,7 @@
 | Grok-4-fast-20251111 | 5.257 |
 | Qwen-3.6-27B | 5.257 |
 | tencenthy4.1-flash | 5.257 |
+| moonshotaikimi-k3.2-flash | 5.243 |
 | x-aigrok-4.6 | 5.243 |
 | bytedance-seedseed-2.0-lite | 5.243 |
 | minimaxminimax-m2.7 | 5.243 |

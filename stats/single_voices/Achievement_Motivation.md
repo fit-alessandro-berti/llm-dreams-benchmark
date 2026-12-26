@@ -280,6 +280,7 @@
 | openaigpt-6-sol | 7.443 |
 | stepfunstep-3.7-flash | 7.429 |
 | z-aiglm-5.3-flash | 7.414 |
+| moonshotaikimi-k3.2-flash | 7.414 |
 | qwenqwen3.5-27b | 7.386 |
 | claude-fable-5-1-high | 7.357 |
 | qwenqwen3.5-397b-a17b | 7.329 |

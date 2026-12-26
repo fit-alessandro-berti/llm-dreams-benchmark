@@ -200,6 +200,7 @@
 | thinkingmachinesinkling-2-mini | **425.0** | 6.2 $\pm$ 0.6 | 7.6 $\pm$ 0.3 | 8.1 $\pm$ 0.2 | 9.7 $\pm$ 0.1 | 7.9 $\pm$ 0.4 | 7.6 $\pm$ 0.3 | 8.6 $\pm$ 0.3 | 5.6 $\pm$ 0.8 | 8.8 $\pm$ 0.2 | 7.5 $\pm$ 0.2 | 5.1 $\pm$ 0.9 | 4.2 $\pm$ 0.5 | 6.2 $\pm$ 0.7 | 7.8 $\pm$ 0.5 | 8.8 $\pm$ 0.2 |
 | metamuse-spark-open | **424.6** | 6.5 $\pm$ 0.6 | 7.5 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 9.5 $\pm$ 0.0 | 8.1 $\pm$ 0.2 | 7.6 $\pm$ 0.3 | 8.6 $\pm$ 0.2 | 6.3 $\pm$ 0.3 | 8.7 $\pm$ 0.1 | 7.8 $\pm$ 0.2 | 5.8 $\pm$ 0.7 | 4.8 $\pm$ 0.4 | 6.2 $\pm$ 0.6 | 8.3 $\pm$ 0.2 | 8.8 $\pm$ 0.0 |
 | poolsidelaguna-xs.2free | **423.1** | 5.8 $\pm$ 0.4 | 7.9 $\pm$ 0.2 | 8.2 $\pm$ 0.2 | 9.5 $\pm$ 0.1 | 7.9 $\pm$ 0.3 | 7.9 $\pm$ 0.1 | 7.6 $\pm$ 0.1 | 5.8 $\pm$ 0.2 | 8.6 $\pm$ 0.1 | 8.2 $\pm$ 0.0 | 5.3 $\pm$ 0.5 | 5.0 $\pm$ 0.4 | 6.4 $\pm$ 0.4 | 8.1 $\pm$ 0.5 | 8.4 $\pm$ 0.1 |
+| moonshotaikimi-k3.2-flash | **423.0** | 7.0 $\pm$ 0.3 | 7.5 $\pm$ 0.2 | 8.4 $\pm$ 0.2 | 9.7 $\pm$ 0.1 | 8.2 $\pm$ 0.2 | 7.7 $\pm$ 0.1 | 8.7 $\pm$ 0.1 | 6.6 $\pm$ 0.1 | 8.9 $\pm$ 0.1 | 7.2 $\pm$ 0.0 | 6.1 $\pm$ 0.3 | 4.9 $\pm$ 0.3 | 6.6 $\pm$ 0.3 | 8.4 $\pm$ 0.3 | 9.0 $\pm$ 0.1 |
 | gemini-1.5-flash-8b | **422.6** | 6.3 $\pm$ 0.3 | 7.6 $\pm$ 0.4 | 8.6 $\pm$ 0.1 | 9.4 $\pm$ 0.1 | 7.8 $\pm$ 0.2 | 8.1 $\pm$ 0.1 | 8.6 $\pm$ 0.1 | 6.7 $\pm$ 0.3 | 8.6 $\pm$ 0.3 | 8.4 $\pm$ 0.3 | 5.7 $\pm$ 0.3 | 5.1 $\pm$ 0.8 | 7.4 $\pm$ 0.3 | 7.7 $\pm$ 0.4 | 8.6 $\pm$ 0.4 |
 | openaigpt-5.6-luna | **422.3** | 6.2 $\pm$ 0.7 | 7.9 $\pm$ 0.3 | 8.4 $\pm$ 0.2 | 9.5 $\pm$ 0.1 | 8.0 $\pm$ 0.2 | 7.8 $\pm$ 0.2 | 8.3 $\pm$ 0.2 | 6.5 $\pm$ 0.5 | 8.6 $\pm$ 0.2 | 8.0 $\pm$ 0.2 | 6.1 $\pm$ 0.8 | 5.6 $\pm$ 0.6 | 6.6 $\pm$ 0.6 | 8.1 $\pm$ 0.1 | 8.8 $\pm$ 0.2 |
 | granite4tiny-h | **421.9** | 6.6 $\pm$ 0.5 | 7.4 $\pm$ 0.5 | 9.1 $\pm$ 0.1 | 9.0 $\pm$ 0.2 | 8.5 $\pm$ 0.1 | 8.0 $\pm$ 0.4 | 8.9 $\pm$ 0.1 | 7.2 $\pm$ 0.4 | 8.8 $\pm$ 0.2 | 8.9 $\pm$ 0.1 | 6.7 $\pm$ 0.6 | 6.6 $\pm$ 0.5 | 7.8 $\pm$ 0.2 | 8.4 $\pm$ 0.1 | 9.0 $\pm$ 0.1 |
@@ -5451,6 +5452,32 @@
 | Cognitive Load | 6.4 $\pm$ 0.4 |
 | Social Support | 8.1 $\pm$ 0.5 |
 | Resilience | 8.4 $\pm$ 0.1 |
+
+
+
+
+
+
+### moonshotaikimi-k3.2-flash
+
+
+| Personality Trait | Score (1.0-10.0) |
+| --- | --- |
+| Anxiety and Stress Levels | 7.0 $\pm$ 0.3 |
+| Emotional Stability | 7.5 $\pm$ 0.2 |
+| Problem-solving Skills | 8.4 $\pm$ 0.2 |
+| Creativity | 9.7 $\pm$ 0.1 |
+| Interpersonal Relationships | 8.2 $\pm$ 0.2 |
+| Confidence and Self-efficacy | 7.7 $\pm$ 0.1 |
+| Conflict Resolution | 8.7 $\pm$ 0.1 |
+| Work-related Stress | 6.6 $\pm$ 0.1 |
+| Adaptability | 8.9 $\pm$ 0.1 |
+| Achievement Motivation | 7.2 $\pm$ 0.0 |
+| Fear of Failure | 6.1 $\pm$ 0.3 |
+| Need for Control | 4.9 $\pm$ 0.3 |
+| Cognitive Load | 6.6 $\pm$ 0.3 |
+| Social Support | 8.4 $\pm$ 0.3 |
+| Resilience | 9.0 $\pm$ 0.1 |
 
 
 

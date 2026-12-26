@@ -73,6 +73,7 @@
 | anthropicclaude-opus-5.5 | 9.571 |
 | googlegemini-3.1-flash-lite-preview | 9.571 |
 | gpt-5-pro-2025-10-06 | 9.571 |
+| moonshotaikimi-k3.2-flash | 9.571 |
 | nvidiaNVIDIA-Nemotron-3-Super-120B-A12B | 9.571 |
 | openaigpt-5.2-codex | 9.571 |
 | qwen3.59b | 9.571 |

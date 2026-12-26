@@ -84,6 +84,7 @@
 | gpt-4-1106-preview | 8.171 |
 | Grok-4.30-20260420 | 8.171 |
 | Grok-4.5-Heavy-20260720 | 8.171 |
+| moonshotaikimi-k3.2-flash | 8.171 |
 | googlegemini-3.7-flash | 8.171 |
 | phi4-reasoningplus | 8.157 |
 | stealthspace-bunny-alpha | 8.157 |
